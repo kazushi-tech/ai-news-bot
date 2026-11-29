@@ -175908,3 +175908,73 @@
 - [ ] 2026-11-28 [Lean と TLA+ の再調査: 形式手法はソフトウェア開発にどう役立ちそうか](https://zenn.dev/shoyataguchi/articles/a5f99862f29e7f) *(Zenn – トピック LLM)*
 - [ ] 2026-11-28 [Parallel の設定、効くものと効かないもの](https://zenn.dev/mt_yutto/articles/a83ed85dcd6cd7) *(Zenn – トピック LLM)*
 - [ ] 2026-11-28 [Parallel を使うと検索はどう変わる？10クエリで正面対決した結果](https://zenn.dev/mt_yutto/articles/ba71f0ec87e0b2) *(Zenn – トピック LLM)*
+
+## Collected on 2026-11-29T14:37:11.400Z
+- [ ] 2026-11-29 [I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket \| Emily Bell](https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-11-29 [Who will reap the riches of the AI Gilded Age?](https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-11-29 [Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions](https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-11-29 [This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer](https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs) *(Analytics India Magazine)*
+- [ ] 2026-11-29 [UK Streaming Services Viewers to Pay BBC License Fee, Times Says](https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says) *(Bloomberg Technology)*
+- [ ] 2026-11-29 [6 downsides of switching from Microsoft to Google](https://www.engadget.com/2326084/downsides-switching-from-microsoft-to-google/) *(Engadget)*
+- [ ] 2026-11-29 [Monitoring your car's performance with CarPlay is easier than you think](https://www.engadget.com/2326083/how-to-monitor-car-performance-with-carplay/) *(Engadget)*
+- [ ] 2026-11-29 [Is it cheaper to build or buy a gaming PC? Here's what you should know](https://www.engadget.com/2326082/gaming-pc-cheaper-to-build-or-buy/) *(Engadget)*
+- [ ] 2026-11-29 [What you should check if Gmail isn't working on your Android phone](https://www.engadget.com/2326079/gmail-not-working-on-android-what-check/) *(Engadget)*
+- [ ] 2026-11-29 [9 ways to get Spotify Premium for free (or much cheaper)](https://www.engadget.com/2324756/ways-get-spotify-premium-free-cheap/) *(Engadget)*
+- [ ] 2026-11-29 [How to free up space in your Microsoft OneDrive storage](https://www.engadget.com/2326076/how-to-free-space-microsoft-onedrive-storage/) *(Engadget)*
+- [ ] 2026-11-29 [ソフトウェアファクトリーを構築する Mastra Factory を試してみた](https://azukiazusa.dev/blog/mastra-factory-software-factory/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び - 日本経済新聞](https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [日本人女性のファッションで『北欧・丁寧な暮らし系』ってあるけど、北欧在住の日本人でそういう服の人を見たことがない…どこから作り出されたテイストなんだろう？](https://togetter.com/li/2776312) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [ソフトウェアファクトリーと信頼 - every Tech Blog](https://tech.every.tv/entry/2026/11/28/090000) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [5年後の世界はどうなる？ 「AIの父」の懸念を追って \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261126de81901) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [ローカルAIと人間同士のように会話できる「Haru-4B」を試す【使ってわかるAI PC】](https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」](https://posfie.com/@kalofollow/p/A3KLKTQ) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [HTTPの更なる高速化を支える新しい輻輳制御技術](https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [持続可能なコミュニティとはなにか](https://speakerdeck.com/yosuke_furukawa/jizoku-kanouna-komyuniti-toha-nanika) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [AWS でのマルウェア解析: 安全な環境の構築 \| Amazon Web Services](https://aws.amazon.com/jp/blogs/news/malware-analysis-on-aws-setting-up-a-secure-environment/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜](https://zenn.dev/algomatic/articles/ece749a7e3cb24) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [Apple container で docker compose を動かす（DNS 名と SSH で簡単になった）](https://zenn.dev/7kaji/articles/a9e056ced5f0c1) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos](https://github.com/google-gemini/demolab) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [Browser tabs as a container runtime](https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists](https://www.nature.com/articles/d41586-026-03875-6?utm_source=x&utm_medium=social&utm_campaign=nature&linkId=64515430) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists](https://www.nature.com/articles/d41586-026-03875-6) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [JR新宿・秋葉原駅、山手線の発車メロディが「ヨドバシカメラの歌」に](https://www.watch.impress.co.jp/docs/news/2160222.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [rustyfiles: a file manager for Windows and macOS that never freezes](https://rustyfiles.com/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [2026-11-11 Tamachi.sre#7 PaCにインフラリソースの命を救われました。 / PaC saves the infra resource life](https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [プロ漫画家はみんなとっくにAIを使っている？「プロ漫画家だけど使ってないです」「紙原稿の人もいるし」 - posfie](https://posfie.com/@s1yu/p/su8s3eg) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.](https://github.com/Root0ne/gguf-radar) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [I started using NFC tags at home and they changed everything](https://www.makeuseof.com/nfc-tags-home-automation/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [Electronを捨ててTauri v2 + Rust物理安全境界でローカルAIエージェントGUI「Cage」を作った話](https://zenn.dev/latencius/articles/2188bcb596ed03) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [解けない課題でテストを特別扱いしたコーディングエージェントは、システムプロンプトへの1文で大きく減った（論文解説）](https://zenn.dev/alu_programming/articles/paper-2611-23335-truthgate) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [コーディングエージェントに「いま変えた関数の複雑さ」を毎ターン伝えると、複雑さが集中したコードが減り、正しさには差が出なかった（論文解説）](https://zenn.dev/alu_programming/articles/paper-2611-23817-metrics-in-the-loop) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [ChatGPT・Claude・Geminiに同じ4タスクを頼んで実測比較した](https://zenn.dev/aitool_times/articles/a2d348cfb9cddc) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [再現性のあるAI開発環境構築 #4 ―― 会話を短く切り、起動時に読む量を削る](https://zenn.dev/circularuins/articles/reproducible-ai-env-token-budget) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [再現性のあるAI開発環境構築 #5 ―― 叱ったことを覚えさせる: Claude Code のメモリの育て方](https://zenn.dev/circularuins/articles/reproducible-ai-env-memory) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [16GBのローカルLLM×Geminiの分担を実測。伏せ字リレーは36件中15件漏れ、「振り分け」に行き着いた](https://zenn.dev/evofauna/articles/z03b-hybrid-llm-contest) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [Pythonとpytestで組むLLMエージェント自動評価・脆弱性ガードレール実装ガイド](https://zenn.dev/hadayalab/books/llm-eval-and-kev-guardrails-py) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [quantGAIクオンツプラットフォームの更新日記-2026-11-28](https://zenn.dev/gzh1994/articles/quantg-diary-20261128) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [quantGAIクオンツプラットフォームの更新日記-2026-11-27](https://zenn.dev/gzh1994/articles/quantg-diary-20261127) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [Knowledge Studio を試してみました:GitHub を正本にしたまま使う](https://zenn.dev/yuji_sakurai/articles/ba2ef43f734d27) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [Ollamaの使い方と関連知識の整理：ローカルLLMを始めるためのメモ](https://zenn.dev/972697325291316/articles/6d7fa8942a443f) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [手を動かして学ぶ LLMアプリの評価と本番運用 ― eval 設計・ガードレール・コスト最適化・可観測性](https://zenn.dev/pakku8914/books/llm_app_evaluation_operations) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [さくらのVPSとAI Engineで、Issueからステージング反映まで自動化する小さなソフトウェアファクトリーを作って動かしてみた](https://zenn.dev/coxlessspcond/articles/75a54599f10884) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [Minecraft AI Mod（Verity JE 6.0.0）のNode.js静的解析とAPIキー脱敏設計](https://zenn.dev/yanliuvoce/articles/e848921af23d99) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [LongMemEval-M（約150万Token）92.4%とZeroOS RBAC即時401撤権：書き込み時LLMゼロの実装記録](https://zenn.dev/zeroos_fidwell/articles/c30873ddb94b62) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [自動化を小さく始める — AIエージェントに任せてよい仕事・いけない仕事の見分け方](https://zenn.dev/temanashi_kobo/articles/e08e0937e18c9c) *(Zenn – トピック LLM)*
+- [ ] 2026-11-28 [Qwenで作ったスイッチを学習ゼロでGemma 4へ移植する - 0%全滅から逆転したkestrom bridge](https://zenn.dev/caphtech/articles/kestrom-bridge) *(Zenn – トピック LLM)*
+- [ ] 2026-11-28 [延期のお知らせが来ても、前の予定は消えなかった：Gemini 4 Neon に「直す・消す」を任せられるか試した](https://zenn.dev/hiroyamayu/articles/gemini-4-neon-change-notice) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [Codex Cloudの環境設定入門：Publish・別チャット・Republishの使い分け](https://zenn.dev/makfield/articles/8ab0d0bd49febf) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [モデルが違うと、AIの攻撃者は囮にどう触れるのか――Llama・Qwen・Gemmaで10回ずつ比べてみた](https://zenn.dev/masuda_masuo/articles/2026-11-24-ai-deception-lab-3models) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [Claude Code の予約49本で小さな会社を回す｜失敗から足した決まり5つ](https://zenn.dev/aijitsuyolab/articles/4a9842545c4e40) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [AIに任せずに同意を取る：MCPの確認画面（elicitation）を使った実装と注意点](https://zenn.dev/fd2025/articles/ea4061b13ce4c4) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [Claude Code に issue 作りから実装、クロスレビュー、merge まで任せる強力なハーネス Centaur を公開しました](https://zenn.dev/singularity/articles/centaur-claude-code-plugin) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [ローカルLLMにとって無名のSF長編「地球連邦の興亡」に8.5点を付けた理由（第1章）【Muse交換ノート】](https://zenn.dev/mii_mii/articles/dokushokai-sato-vol1-ch1) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [UnityからComfyUIのAPIを利用してローカル画像生成アプリを作ってみた](https://zenn.dev/yorumunnnnnn/articles/3aa362ba91abdf) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [Claude Code の仕事を Copilot と Antigravity で分担できるか──自己診断させ、受け渡しを1件試した](https://zenn.dev/pepe_3_go/articles/ai-agents-split-local-m365-handoff) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [Zettelkasten に意味検索を足すのを 4 回やめた ── Claude Code は grep で困っていなかった](https://zenn.dev/koheiwada/articles/zettelkasten-semantic-search-not-needed) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [90万行の旧システムを2〜3人・3か月で作り直す——テンセントが「AIに旧コードを移植させなかった」理由と4つの門番](https://zenn.dev/soliperse/articles/efe62b86a3cd4e) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [PRは見つかった。なぜこの設計にしたんだっけ？](https://zenn.dev/kaguraai/articles/keep-the-why-beyond-github) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [Museの招待コード「KQE65O」— 10億トークンの受け取り方と、私の実際の使い方](https://zenn.dev/felix8686/articles/f8679eb3a4e55d) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [AI に Cisco Modeling Labs を自律操作させ、ネットワーク障害の原因究明・問題解決を行う仕組み](https://zenn.dev/moko_nw/articles/ai-cml-network-troubleshooting) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [AIは、個人情報漏えいを防げるのか？──OpenAI・Anthropic・Googleが進める、AI時代のサイバーセキュリティ対策の最前線](https://zenn.dev/leading_ai/articles/ai-labs-cyber-defense-japan-breach) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [n8nとAntigravityスキルで実現する、事実と感情を融合したブログ自動生成パイプライン](https://zenn.dev/nuns_hanne/articles/reiko-2026-11-05-n8n-antigravity-blog-pipeline) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [データの漏れを「見える形」にする設計：交差検証と本番を、同じ種・同じモデルで並べる](https://zenn.dev/takayuki0127/articles/0ead35876ab175) *(Zenn – トピック 機械学習)*
