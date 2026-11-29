@@ -175878,3 +175878,33 @@
 - [ ] 2026-11-28 [AIエージェントに個人サイト群を無人運用させる実装ガイド](https://zenn.dev/asakura_daimaoh/books/3528223449ec71) *(Zenn – トピック AI)*
 - [ ] 2026-11-28 [Claude Codeと作る競馬予測システム開発記(14) 評価の切り方編](https://zenn.dev/teruyotasaki/articles/horse-racing-ml-dev-14-data-split) *(Zenn – トピック 機械学習)*
 - [ ] 2026-11-28 [公式ツールでQwen2-VLを書き出したら、ネット上に存在しないエラーで死んだ話：行き止まり4つと検索不能のエラー1つ](https://zenn.dev/anguoyang/articles/3b30f0695fef78) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-11-29T04:03:09.180Z
+- [ ] 2026-11-29 [5 charging mistakes that could ruin your phone's battery life](https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/) *(Engadget)*
+- [ ] 2026-11-29 [The pros and cons of using mechanical vs. membrane keyboards](https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/) *(Engadget)*
+- [ ] 2026-11-29 [How long is a new smart TV actually supposed to last?](https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/) *(Engadget)*
+- [ ] 2026-11-29 [Are Intel Arc GPUs still worth buying in 2026?](https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/) *(Engadget)*
+- [ ] 2026-11-29 [11 handy ways you can reuse your old iPad](https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/) *(Engadget)*
+- [ ] 2026-11-29 [Here's how much it would cost to build a PC similar to the PlayStation 5 Pro](https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/) *(Engadget)*
+- [ ] 2026-11-28 [Why you should consider using your old phone as a smart home remote](https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/) *(Engadget)*
+- [ ] 2026-11-28 [Your iPhone's camera can do a lot more than take pictures](https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/) *(Engadget)*
+- [ ] 2026-11-28 [Common reasons your Apple AirTag will randomly beep](https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/) *(Engadget)*
+- [ ] 2026-11-28 [「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方](https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html) *(ITmedia AI＋)*
+- [ ] 2026-11-28 [SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」](https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html) *(ITmedia AI＋)*
+- [ ] 2026-11-29 [ルールを増やすな、検証を自動化しろ](https://zenn.dev/karamage/articles/506ee10c5fdc59) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた](https://anond.hatelabo.jp/20261129001818) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁](https://www.itmedia.co.jp/business/articles/2611/27/news018.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [リファクタリング再入門 - AI時代の価値考察](https://speakerdeck.com/nagise/2026-jjug-ccc-fall) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [一億総“標的”時代　Googleアカウントを「高度な保護」で死守する](https://www.watch.impress.co.jp/docs/topic/2158618.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで \| Google Cloud 公式ブログ](https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [すべてのものはパッチである / YAPC::Tokyo2026](https://speakerdeck.com/fujiwara3/yapc-tokyo2026) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit headaches. Just log in with your browser and go.](https://github.com/benoitpetit/xsh) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [ESP32の横長液晶を4種のレトロ調の置き時計にするソフト「Phosphor」 - FabScene（ファブシーン）](https://fabscene.com/new/make/phosphor-waveshare-esp32-s3-touch-lcd-3-49-retro-desk-clock-firmware/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [アングラ・自由・非検閲プライバシー関連や情報収集のリンク・メモ集｜モロホスト厨](https://note.com/molohostchu/n/n009e357ba1fa) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [GitHub - melihkoray/phosphor: Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer, pixel scenes. Browser installer.](https://github.com/melihkoray/phosphor) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [あけおめLINE 傾向とその対策](https://speakerdeck.com/nasa9084/yapc-tokyo-2026) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-28 [「まだ人間が分析してるの？」の背景: AIの傾きと、分析する仕事のゆくえ](https://zenn.dev/laiken/articles/20261129-still-human-analysis) *(Zenn – トピック LLM)*
+- [ ] 2026-11-28 [AIエージェント導入は1タスクから：小さく始めて広げる段階設計と、広げる判断の測り方](https://zenn.dev/aletheia_jp/articles/1f0a5114711979) *(Zenn – トピック LLM)*
+- [ ] 2026-11-28 [Lean と TLA+ の再調査: 形式手法はソフトウェア開発にどう役立ちそうか](https://zenn.dev/shoyataguchi/articles/a5f99862f29e7f) *(Zenn – トピック LLM)*
+- [ ] 2026-11-28 [Parallel の設定、効くものと効かないもの](https://zenn.dev/mt_yutto/articles/a83ed85dcd6cd7) *(Zenn – トピック LLM)*
+- [ ] 2026-11-28 [Parallel を使うと検索はどう変わる？10クエリで正面対決した結果](https://zenn.dev/mt_yutto/articles/ba71f0ec87e0b2) *(Zenn – トピック LLM)*
