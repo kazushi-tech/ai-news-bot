@@ -175978,3 +175978,102 @@
 - [ ] 2026-11-29 [AIは、個人情報漏えいを防げるのか？──OpenAI・Anthropic・Googleが進める、AI時代のサイバーセキュリティ対策の最前線](https://zenn.dev/leading_ai/articles/ai-labs-cyber-defense-japan-breach) *(Zenn – トピック AI)*
 - [ ] 2026-11-29 [n8nとAntigravityスキルで実現する、事実と感情を融合したブログ自動生成パイプライン](https://zenn.dev/nuns_hanne/articles/reiko-2026-11-05-n8n-antigravity-blog-pipeline) *(Zenn – トピック AI)*
 - [ ] 2026-11-29 [データの漏れを「見える形」にする設計：交差検証と本番を、同じ種・同じモデルで並べる](https://zenn.dev/takayuki0127/articles/0ead35876ab175) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-11-29T23:22:50.706Z
+- [ ] 2026-11-29 [AI may not have a soul, but our encounters with it may transform ours \| Letter](https://www.theguardian.com/technology/2026/nov/29/ai-may-not-have-a-soul-but-our-encounters-with-it-may-transform-ours) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-11-29 [This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? \| Gene Marks](https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-11-29 [‘You can fake anything nowadays’: new study unpacks assumptions about online news](https://theconversation.com/you-can-fake-anything-nowadays-new-study-unpacks-assumptions-about-online-news-297503) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-11-29 [Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO](https://www.bloomberg.com/news/articles/2026-11-29/dangote-refinery-raises-2-04-billion-in-africa-s-biggest-ipo) *(Bloomberg Technology)*
+- [ ] 2026-11-29 [Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water](https://www.bloomberg.com/news/articles/2026-11-29/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water) *(Bloomberg Technology)*
+- [ ] 2026-11-29 [Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress](https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress) *(Bloomberg Technology)*
+- [ ] 2026-11-29 [Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia](https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia) *(Bloomberg Technology)*
+- [ ] 2026-11-29 [Here's what you need to know before buying an Amazon Fire TV Stick](https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/) *(Engadget)*
+- [ ] 2026-11-29 [Why does the iPhone Duo have two battery health values in Settings?](https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/) *(Engadget)*
+- [ ] 2026-11-29 [Can you play GTA 6 on your Xbox One?](https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/) *(Engadget)*
+- [ ] 2026-11-29 [This important Apple Mail security setting makes you harder to track](https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/) *(Engadget)*
+- [ ] 2026-11-29 [Why the iOS 27 MiniPlayer is a game changer for CarPlay users](https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer/) *(Engadget)*
+- [ ] 2026-11-29 [Why you probably shouldn't put security cameras behind a window](https://www.engadget.com/2326736/why-you-shouldnt-put-security-cameras-behind-window/) *(Engadget)*
+- [ ] 2026-11-29 [Don't ditch your old home audio system — modernize it instead](https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead/) *(Engadget)*
+- [ ] 2026-11-29 [How do AI note-taking earbuds work?](https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/) *(Engadget)*
+- [ ] 2026-11-29 [How to use Gemini on Apple's CarPlay](https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/) *(Engadget)*
+- [ ] 2026-11-29 [Give your old iPad new purpose as a home video call station](https://www.engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station/) *(Engadget)*
+- [ ] 2026-11-29 [How to check and fix your PlayStation Network connectivity issues](https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity/) *(Engadget)*
+- [ ] 2026-11-29 [Security camera vs. video doorbell: Which is the better fit for your home?](https://www.engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison/) *(Engadget)*
+- [ ] 2026-11-29 [Is the Mac mini a good pick for local AI?](https://www.engadget.com/2326588/mac-mini-good-for-local-ai/) *(Engadget)*
+- [ ] 2026-11-29 [Why you probably shouldn't use your old Apple AirPort Express](https://www.engadget.com/2326550/why-shouldnt-use-apple-airport-express/) *(Engadget)*
+- [ ] 2026-11-29 [Starlink was reportedly used in Iran's drone attacks against the US](https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/) *(Engadget)*
+- [ ] 2026-11-29 [Your Apple TV 4K may be making your movies look worse, but this setting helps](https://www.engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix/) *(Engadget)*
+- [ ] 2026-11-29 [How to set an iPhone charging limit to 80% (and why you might want to)](https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/) *(Engadget)*
+- [ ] 2026-11-29 [11 Googlebook settings you may want to change after setting it up](https://www.engadget.com/2326411/googlebook-settings-to-change-after-setup/) *(Engadget)*
+- [ ] 2026-11-29 [How to change the default browser on your Mac and stop any reverts](https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts/) *(Engadget)*
+- [ ] 2026-11-29 [When is it worth investing in a graphics card repair vs. buying a new one?](https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/) *(Engadget)*
+- [ ] 2026-11-29 [GMOが不正アクセス被害の会見](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800012/111700348/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [Containerlabでつくる　ネットワークラボ](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/111700262/111700001/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [パナもソニーもいない技術の祭典「CES」　AI時代、日本に漂う所在なさ](https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600011/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [タブレットをPCの周辺機器として転用、左手デバイスやタッチパッドにもなる](https://xtech.nikkei.com/atcl/nxt/column/18/03780/100100001/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [アンテナ数が多いWi-Fiルーター　通信速度と到達距離、同時接続でメリット](https://xtech.nikkei.com/atcl/nxt/column/18/03775/092800022/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [世界各地で建設進む「AIデータセンター」、消費電力や発熱量の大きさが課題](https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400310/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [再起動するとAPが無線LANから外れていく、不可解なトラブルをどう脱したか](https://xtech.nikkei.com/atcl/nxt/column/18/01156/111800087/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [各部門がエージェントを自ら作る、イトーキの初代CAIOが描くAIカンパニー](https://xtech.nikkei.com/atcl/nxt/column/18/03076/112600033/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [自転車レンタル会社が示すフィジカルAIの勝ち筋、配送で実世界データ収集](https://xtech.nikkei.com/atcl/nxt/column/18/02994/112300027/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [長期脱炭素電源オークションのルール変更に注意、2027年1月に第4回入札](https://xtech.nikkei.com/atcl/nxt/column/18/02421/112400139/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [ハッキングでサプライヤー大騒ぎ、どうするセキュリティー対策](https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00168/00020/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [新顔ランサムウエアの「n0n」が激増、攻撃ツールをAIで作る悪用も](https://xtech.nikkei.com/atcl/nxt/column/18/03053/112700025/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [国内通信会社が衛星通信に注力　楽天は自律性確保、NTTは光による大容量化](https://xtech.nikkei.com/atcl/nxt/column/18/00086/00428/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来](https://xtech.nikkei.com/atcl/nxt/column/18/00148/111300464/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [量子コンピューターで画像生成、TOPPANHDなどフローマッチングで演算回数減](https://xtech.nikkei.com/atcl/nxt/column/18/00001/12201/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [AIトークノミクスの趣旨は「切り詰め」にあらず、ビジネス成果で考える](https://xtech.nikkei.com/atcl/nxt/column/18/03837/112600002/) *(日経クロステック IT)*
+- [ ] 2026-11-29 [プログラミングの楽しみは失われた？　Claude Codeで変わるエンジニアの役割と生き残り方](https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/) *(ITmedia AI＋)*
+- [ ] 2026-11-29 [点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」](https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html) *(ITmedia AI＋)*
+- [ ] 2026-11-29 [参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み](https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html) *(ITmedia AI＋)*
+- [ ] 2026-11-29 [カンファレンスに出てみたい気持ちも失せてきた｜syakushinineko](https://sizu.me/syakushinineko/posts/mrh17o7z82bd) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [Cryptography Incident Review Group](https://cirg.org/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita](https://qiita.com/k2_naka/items/7ae283ff0157c35aee60) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ](https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [【徹底解説】AI時代の新定番！M5 Pro搭載「Apple 2026 Mac mini」がお買い得な理由とは？ \| 激安特価速報！お得なタイムセール&クーポン情報ブログ](https://time-sale-coupon.1q10a.net/2026/11/29/b0hggmdz63/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [1枚も自分で書かずAIで提案書を作る方法｜田中 亨](https://note.com/leal_impala1812/n/nacc7c05362a2) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-11-29 [GitHub - dwmkerr/hacker-laws: 🧠 Laws, Theories, Principles and Patterns for developers and technologists.](https://github.com/dwmkerr/hacker-laws) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [【特集】 メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた](https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ - Qiita](https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [NHK文化センターで個人情報漏えい 121万人分か \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261129de83350) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [AppleのFSKitによりカーネル拡張を利用せず安全にMicrosoft NTFSボリュームの読み書きを可能にするアプリ「TT NTFS Native」が公開。](https://applech2.com/archives/20261129-tt-ntfs-native-for-mac.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [Turn your Android phone into a pocket-sized PC with Dextop](https://www.makeuseof.com/turn-your-android-phone-into-a-pocket-sized-pc-with-dextop/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-11-29 [常駐型AIエージェントを複数インスタンスで動かすときの定時ジョブリーダー選出設計](https://zenn.dev/hach/articles/chat-agent-scheduler-leader-election-design) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [話題のChatMateの添付攻撃をOpenClawで試してみた](https://zenn.dev/petittomato/articles/openclaw-chatmate-attack) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [設備保全マニュアルの RAG で、幻覚率を 4 つに分けて測った — 機械で消せた物と、消せなかった物](https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [CLAUDE.mdは本当に守られるのか。「ルールファイルは盾ではない」を自分の運用で検証した](https://zenn.dev/matsushima_a/articles/day-061-markdown-is-not-a-firewall) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [AIエージェントの受入テストは何回必要か ― pass@k・pass^kとケース設計](https://zenn.dev/agent_dev_field/articles/7eab583cfbca9d) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [ローカルLLMのRAGはGPUなしでどれだけ遅いか（VRAM 8GB・VRAM 4GB・CPU）](https://zenn.dev/beijiro/articles/local-rag-speed-gpu-cpu) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [台本作家は、さくらのAI Engine。猫の声で日英の縦動画を作る仕組みに「笑い」を足すまで](https://zenn.dev/nanako1129/articles/6638f490caa07f) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [LlamaIndexでPythonのRAGを作る｜最小構成の組み方](https://zenn.dev/nyanchutech/articles/44103e27cf51f2) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [LoopCD-Logitsを26Bループ型MoEで600問手動監査：ループ7→0・打ち切り-54%・合計時間短縮](https://zenn.dev/coldservelabs/articles/b53f13dbda77b0) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [Mac mini で Strata + Qwen3.8-Flash-Next 環境を構築し、OpenCode から接続する](https://zenn.dev/st_little/articles/setup-strata-on-mac-mini-m4-pro) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [Colab と Vast.ai でローカルLLMを動かすアプリを一晩で作った](https://zenn.dev/koheip/articles/llm-harness-colab-vastai) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [Strands Decider v2をColab無料T4で試した：答えを出さず確率だけ返す判断モデル](https://zenn.dev/shibatamago_dev/articles/strands-decider-v2-hands-on) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [週刊 ローカルLLM＆AIコーディングツール更新まとめ（11/21〜11/27）](https://zenn.dev/girigiri_se/articles/78ab8d922658a0) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [AI VTuberはいつ話し始めるか？ コメント受信から第一声までの設計と実測](https://zenn.dev/north_to_now/articles/ray-comment-to-first-voice) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [bulletproof-](https://zenn.dev/bambampurin/articles/2026-09-29-tech-daily) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [「トークン単価」を1タスクあたりに直すと見える、モデル選定の実コスト](https://zenn.dev/tokenbenchlab/articles/6b4065cf54a263) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [【ADE】グリッド形式のエージェント管理ツール【PAWAgents】](https://zenn.dev/uynet/articles/e8a3bb0b026b1e) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [公開ベンチマークのスコアが、あなたの意思決定に使えない5つの理由](https://zenn.dev/tokenbenchlab/articles/e6812898e9f4c2) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [AnythingLLM 実践：RAG 精度を高めるワークスペース設計とチューニング](https://zenn.dev/flosslabs/articles/anythingllm-usage) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [学会の問い合わせ対応をAIに任せて、人は必要な分だけ見るようにした話](https://zenn.dev/sho_ce_engineer/articles/inquiry-ai-handoff-design) *(Zenn – トピック LLM)*
+- [ ] 2026-11-29 [リーマン予想のLean形式検証とは？Claudeと独立証明チェッカーの仕組み](https://zenn.dev/sponge841841/articles/2026-11-22-lean-riemann-hypothesis-verification) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [Claude Codeのクラウド定期実行・13回の実行記録：「成功なのに成果0件」など5つの学び](https://zenn.dev/sometools_lab/articles/claude-code-cloud-routine-13-runs) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [ダンステンプレートから始めるか、自分で撮った参考クリップから始めるか](https://zenn.dev/harrisgu_mt/articles/ce399c01cd6225) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [深夜のサブスク更改でツール依存に絶望し、10社のAIを束ねる農園ハーネス『agent-trunk』を1週間で作った（54 PR実測つき）](https://zenn.dev/cityth/articles/2026-11-agent-trunk-product-intro) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [プロンプトで書けない「動き」を参考動画で指定する：AI動画ツール3つの比較メモ](https://zenn.dev/harrisgu_ai/articles/afe90091c7d88d) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [AI時代、技術的負債の先送りはいつまで許されるのか？ — 脆弱性対応とレガシーシステムの課題](https://zenn.dev/techu_jp/articles/22e8a9c5cab8f9) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [AIの「実装してテストしました！」を、別のAIがOKを出すまでしつこく検証する方法(プロンプト貼るだけ)](https://zenn.dev/llmonmac/articles/test-review-subagent) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [近似を接合しても真理は生まれない](https://zenn.dev/sugamamasayuki/articles/f65b40c3b7eefc) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [温泉は「成分の数値」で探せる — Ynosisの紹介](https://zenn.dev/ynosis/articles/2c1425aa9bf1f6) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [AIエージェントが試せずに書いた手順書の誤りを、チェックリストにためていく](https://zenn.dev/kaminariume/articles/checklist-for-agent-written-procedures) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [動画アップスケールのWebサイトを作っている話](https://zenn.dev/hlinbuilds/articles/bd99d27a3751d8) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [AIエージェントにホストの全権限を渡さずに、開発タスクを自動で進めさせる](https://zenn.dev/kaminariume/articles/where-to-put-human-approval) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [AI画像生成の「手・ポーズ・風の物理矛盾」を根絶する3Dスタジオ『PoseMaker』をGemini Carbonと爆速開発した話](https://zenn.dev/tokumeishatyo/articles/dcbc27cd11c4b6) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [1行直すだけのはずが、別の機能を壊すところだった](https://zenn.dev/3su3/articles/c2b816d85261b2) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [Claude Codeに架空のコンサル30人を演じさせたら、企画が100本出た](https://zenn.dev/yuceo/articles/claude-code-fictional-consultants-100-ideas) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [claude -w -p で回すと、終わったあとも worktree のロックが残り続ける](https://zenn.dev/kamijo_aoto/articles/claude-code-worktree-lock) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [Claude CodeにGitを触らせるな](https://zenn.dev/ryuji_kokawa/articles/b5b4fd1d4894d0) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [今日のClaude Code v2.1.92 リリース｜毎日Changelog解説](https://zenn.dev/moha0918/articles/claude-code-v2-1-92-changelog) *(Zenn – トピック AI)*
+- [ ] 2026-11-29 [DIY AutoML 開発メモ (4) 焼きなまし法で特徴量を選ぶ](https://zenn.dev/okamasaya/articles/diy-automl-development-note-04-annealing) *(Zenn – トピック 機械学習)*
