@@ -178027,3 +178027,75 @@
 - [ ] 2026-12-04 [Claude Code のセッションを Markdown で残し、ブランチごとの引き継ぎ書で続きから始める](https://zenn.dev/shoutsu/articles/claude-code-session-log-handoff) *(Zenn – トピック AI)*
 - [ ] 2026-12-04 [AI時代のリファクタリング ― AIが保守するコードにも綺麗な設計は必要なのか？](https://zenn.dev/loach/articles/refactoring-in-ai-era) *(Zenn – トピック AI)*
 - [ ] 2026-12-04 [MiniMax-M4 Technical Report 徹底解説](https://zenn.dev/t_tokunaga/articles/2026-12-04-minimax-m4-technical-report) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-05T04:48:54.086Z
+- [ ] 2026-12-04 [OpenAI’s Revenue Is Flattening Out Right When It Desperately Needs Growth](https://futurism.com/artificial-intelligence/openai-revenue-desperate-growth) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-04 [Salesforce Plans Dec. 8 Rollout for AI Agent Registration](https://www.techrepublic.com/article/news-salesforce-personal-ai-agent-registration/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-05 [Satellite Internet Wants a Seat on India’s Telecom Tower, Not Every Rooftop](https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop) *(Analytics India Magazine)*
+- [ ] 2026-12-05 [Key Takeaways From Jensen Huang’s 11-Hour Hearing Transcript](https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis](https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Nvidia Chief Offers New Details of Affair in Closed Hearing](https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says](https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [Houthi Missile Debris Injures 4 in Riyadh, Eisenkot Faces Sunday Deadline](https://www.bloomberg.com/news/videos/2026-12-05/houthi-missile-debris-injures-4-in-riyadh-eisenkot-faces-sunday-deadline) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Nvidia Plunges as Weak Jobs Report Sparks Market Selloff](https://www.bloomberg.com/news/videos/2026-12-04/the-close-12-4-2026-video) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Nvidia’s Huang to Brief House Intelligence Committee Next Week](https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations](https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Expecting Legislation Fighting Chip Smuggling: Kilcrease](https://www.bloomberg.com/news/videos/2026-12-04/expecting-legislation-fighting-chip-smuggling-kilcrease-video) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A](https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers](https://www.bloomberg.com/news/videos/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-wall-street-video) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Netskope CEO on AI’s Impact on the Cybersecurity Sector](https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [AI Sex Dolls and the Future of Human Intimacy](https://www.bloomberg.com/news/videos/2026-12-04/ai-sex-dolls-and-the-future-of-human-intimacy-video) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom](https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Gary Vaynerchuck on His Latest Investment](https://www.bloomberg.com/news/videos/2026-12-04/gary-vaynerchuck-on-his-latest-investment-video) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [Power On: Meta’s Design Chief on the New Muse Charm](https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm) *(Bloomberg Technology)*
+- [ ] 2026-12-04 [EBay Removes $100 Million GameStop Auction Over Policy Violation](https://www.bloomberg.com/news/articles/2026-12-04/ebay-to-remove-100-million-gamestop-auction-citing-violation) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [If You Took a Shot Every Time Jensen Huang Said ‘I Do Not Recall’ to Congress, You’d Be Dead Before Lunch](https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report](https://gizmodo.com/trump-media-forced-to-cough-up-25-million-to-cover-margin-call-after-bitcoin-crash-report-2000849434) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [OpenAI Has a New North Star, and It’s Not More Users](https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline](https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [Nvidia Misses Deadline to File Quarterly Report Over ‘Material Weaknesses’ in Financial Reporting](https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [Janet Varney Opens Up About Korra and ‘Avatar: Seven Havens’](https://gizmodo.com/janet-varney-legend-of-korra-korrasami-seven-havens-interview-2000849194) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [Cheesesteak Implicated in Missouri Man’s Death From Tickborne ‘Red Meat’ Allergy](https://gizmodo.com/cheesesteak-implicated-in-missouri-mans-death-from-tickborne-red-meat-allergy-2000849346) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [The First ‘Spider-Man: Beyond the Spider-Verse’ Trailer Is Now in Theaters](https://gizmodo.com/the-first-spider-man-beyond-the-spider-verse-trailer-is-now-in-theaters-2000849345) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [Tesla Chair Pumps the Brakes on Elon Musk’s SpaceX Merger Hype](https://gizmodo.com/tesla-chair-pumps-the-brakes-on-elon-musks-spacex-merger-hype-2000849149) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [Former NASA Contractor Faces 10 Years in Jail for Stealing Lunar Lander Wheel, Listing it on Facebook Marketplace](https://gizmodo.com/former-nasa-contractor-faces-10-years-in-jail-for-stealing-lunar-lander-wheel-listing-it-on-facebook-marketplace-2000849245) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [More Than 13,000 High Chairs Sold on Amazon Recalled for Being Unsafe](https://gizmodo.com/more-than-13000-high-chairs-sold-on-amazon-recalled-for-being-unsafe-2000849266) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [Elon Musk Says Bitcoin Is Safe as He Pursues His ‘Reverse Cramer’ Arc](https://gizmodo.com/elon-musk-says-bitcoin-is-safe-as-he-pursues-his-reverse-cramer-arc-2000849231) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [Backbone’s Neo Controller Might Be the Best Way to Play ‘GTA VI’ on the Go](https://gizmodo.com/backbone-neo-playstation-edition-gta-6-2000849262) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [How Ryan Gosling’s Crotch Grab Got Into ‘Star Wars: Starfighter’](https://gizmodo.com/how-ryan-goslings-crotch-grab-got-into-star-wars-starfighter-2000849273) *(Gizmodo – Technology)*
+- [ ] 2026-12-04 [YouTube is cutting off AI music from subscription revenue](https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/) *(Engadget)*
+- [ ] 2026-12-04 [Paramount sued for allegedly failing to protect employees from a data breach](https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/) *(Engadget)*
+- [ ] 2026-12-04 [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) *(OpenAI News)*
+- [ ] 2026-12-04 [ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/) *(ITmedia AI＋)*
+- [ ] 2026-12-04 [ClaudeがApple Watchでの音声対話に対応　全プランで利用可](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/) *(ITmedia AI＋)*
+- [ ] 2026-12-05 [キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？](https://togetter.com/li/2778857) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも](https://www.itmedia.co.jp/news/article/2612/05/2000003748/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ - 日本経済新聞](https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [コーディングエージェントのハーネスは自作せよ（このように）](https://zenn.dev/finatext/articles/5f8e8dc8a4bc41) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表](https://gigazine.net/news/20261204-openeurollm-prelude-9b/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [レベル4自動運転、事故に至らない「ヒヤリハット」も報告義務化へ　国交省が指針](https://japan.cnet.com/article/35255842/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [公文書をＡＩで改変/浜岡耐震ねつ造巡り/原子力規制庁　辰巳氏指摘に陳謝 \| しんぶん赤旗｜日本共産党](https://www.jcp.or.jp/akahata/aik26/2026-12-04/2026120411_01_0.php) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能](https://forest.watch.impress.co.jp/docs/news/2161831.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [新らしい言葉は何んでもわかる 縦書きビュワー](https://tokyo26-sudo.github.io/shingo-jiten/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [ライトノベル市場に減速の兆し　出版社が作家に求めていることは - 内外タイムス](https://naigaitimes.com/society/613747/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [そろそろ Active Directory は終わりにしようか - Qiita](https://qiita.com/murasamelabo/items/df5879377310054004a7) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル](https://togetter.com/li/2778803) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [「不正アクセスは怖いからね！これでバッチリ！」ヨドバシに売ってる「LANケーブルロック」、本当に何のための商品なのか分からず怖い](https://togetter.com/li/2778673) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [達人になるために必要なこと - そーだいなるらくがき帳](https://soudai.hatenablog.com/entry/becoming-a-master) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [月刊住職、今月号も煩悩まみれで良い「寺への相談が減ったのはAIのせい」「法事はスライドショーで大成功！」面白すぎる見出しが話題に…「本当の仏教」もいい味出している](https://togetter.com/li/2778527) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/05/032943) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [Announcing TypeScript 7.1 RC - TypeScript](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [GitHub - murasamelabo/how-ad-works: How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント](https://github.com/murasamelabo/how-ad-works) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [Pullfrog](https://pullfrog.com/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる](https://gigazine.net/news/20261204-winhance/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [App Storeで見つかったスパイウェアUltraMobについてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/04/172241) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [英閣僚、予備の銀行口座開設を国民に推奨　金融機関へのサイバー攻撃に備え - BBCニュース](https://www.bbc.com/japanese/articles/cmj4rlvgv72zo) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [じゃんぱらの通販サイトに不正アクセス、最大16名の氏名が漏えいした可能性](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外](https://www.itmedia.co.jp/news/article/2612/04/2000003745/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-04 [AIエージェントにWebページを読ませる前に：HTMLをそのまま渡さない本文抽出の3工程](https://zenn.dev/aletheia_jp/articles/8c3032209a9046) *(Zenn – トピック LLM)*
+- [ ] 2026-12-04 [Claude と Codex で PR レビューを 998 回実行したら、一致した指摘は 14% だった](https://zenn.dev/u_zero/articles/25555b57829e60) *(Zenn – トピック LLM)*
+- [ ] 2026-12-04 [Claude Code の --resume で、システムプロンプトが 96 日届いていなかった話](https://zenn.dev/nopposan/articles/2ec989036e714f) *(Zenn – トピック LLM)*
+- [ ] 2026-12-04 [AIエージェント開発・活用の現在地：モデルの「賢さ」の定義が変わった](https://zenn.dev/infra_ojisan/articles/llm-model-and-hernes-at-haifyear) *(Zenn – トピック LLM)*
+- [ ] 2026-12-04 [Claude Code・Codex CLI・Cursorをチーム運用する際のBase URL設計とコスト上限管理](https://zenn.dev/hopbase/articles/8aae319d2e0350) *(Zenn – トピック LLM)*
+- [ ] 2026-12-04 [AIが自分でWordPressに投稿できるようにした話 ― アプリケーションパスワードが使えなかったので、認証プラグインを自作した](https://zenn.dev/fuetas/articles/32c88837c7ee4c) *(Zenn – トピック AI)*
+- [ ] 2026-12-04 [【LLM-as-a-Judge】人手評価との「ズレ」の分析と較正 〜フィードバック推定タスクの例〜](https://zenn.dev/aishift/articles/cb159cc3b84808) *(Zenn – トピック 機械学習)*
