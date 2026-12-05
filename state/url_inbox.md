@@ -178192,3 +178192,86 @@
 - [ ] 2026-12-05 [Databricks Unity Catalogのモデルレジストリでモデルを切り替えてみた](https://zenn.dev/fusic/articles/566440a642b2de) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-05 [Googleの機械学習クラッシュコースはどう使う？回帰・分類・データの学び方](https://zenn.dev/nagi_ai_notes/articles/e2fbbeae88fd67) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-05 [LLM本番運用を支える技術書5選](https://zenn.dev/komatsu_ops/articles/20261205_book_ref) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-05T23:30:16.228Z
+- [ ] 2026-12-05 [‘Unified across the political spectrum’: protesters march in London to demand AI regulation](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-05 [Anthropic and OpenAI say they are speeding up implementation of AI safeguards](https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-05 [This Specific AI Video Is Tearing Society Apart](https://futurism.com/artificial-intelligence/ai-video-society-apart) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-05 [Lawyer Caught Reading AI Answers Off His Phone Right in the Court Room](https://futurism.com/artificial-intelligence/lawyer-judge-ai-answers-phone-court) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-05 [New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI](https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-05 [Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk](https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [FBI Warns AI Is Helping Hackers Automate Attacks on US Targets](https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum](https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [Why Growing AI Adoption Raises Alarms About Privacy](https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [eBay Bets on Gen Z and the Resale Market](https://www.bloomberg.com/news/videos/2026-12-05/ebay-bets-on-gen-z-and-the-resale-market-video) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [Apple's First Product(RED) Collection in Years Leaves Some Fans Wanting More](https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [U.K. Spy Chief Calls For AI ‘Crisis Hotlines’ With China](https://gizmodo.com/u-k-spy-chief-calls-for-ai-crisis-hotlines-with-china-2000849471) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [I Can’t With a ‘300’ Comeback Right Now, Man](https://gizmodo.com/i-cant-with-a-300-comeback-right-now-man-2000849390) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [Just Do Your Own ‘Avengers: Doomsday’ Prep](https://gizmodo.com/just-do-your-own-avengers-doomsday-prep-2000849362) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [OpenAI and Anthropic Are Vagueposting About Cryptography Again](https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [‘Spider-Man: Brand New Day’ Sets Up ‘X-Men’ In Another Way](https://gizmodo.com/spider-man-brand-new-day-sets-up-x-men-in-another-way-2000849442) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [Google Exploring Opening Up YouTube Ads to Outside Firms: Report](https://gizmodo.com/google-exploring-opening-up-youtube-ads-to-outside-firms-report-2000849303) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [‘Hexed’ Is Yet Another Disney Movie Killed by Creative Changes](https://gizmodo.com/hexed-is-yet-another-disney-movie-killed-by-creative-changes-2000849379) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [Don’t Forget to Type These Magic Words if You’re Buying Gifts on Amazon](https://gizmodo.com/dont-forget-to-type-these-magic-words-if-youre-buying-gifts-on-amazon-2000849391) *(Gizmodo – Technology)*
+- [ ] 2026-12-05 [The pros and cons of overclocking your PC's GPU](https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/) *(Engadget)*
+- [ ] 2026-12-05 [Here's where Samsung's One UI still has room to improve](https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/) *(Engadget)*
+- [ ] 2026-12-05 [15 iMessage settings you might want to disable](https://www.engadget.com/2332448/imessage-iphone-settings-might-want-to-disable/) *(Engadget)*
+- [ ] 2026-12-05 [External vs. internal antenna: Does it really matter which your router uses?](https://www.engadget.com/2332311/router-antenna-external-vs-internal-does-it-matter-comparison/) *(Engadget)*
+- [ ] 2026-12-05 [Android 17 lets you customize your phone's lock screen to your heart's desire – here's how](https://www.engadget.com/2332186/android-17-phone-lock-screen-customization-guide/) *(Engadget)*
+- [ ] 2026-12-05 [Why you probably shouldn't put your laptop in airplane seat pockets](https://www.engadget.com/2332330/why-not-put-laptop-in-airplane-seat-pocket/) *(Engadget)*
+- [ ] 2026-12-05 [Why iPhones hold their value better than most Android phones](https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/) *(Engadget)*
+- [ ] 2026-12-05 [Stop accidentally triggering Siri by changing these accessibility settings](https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings/) *(Engadget)*
+- [ ] 2026-12-05 [Why the Raspberry Pi 5 now costs three times its launch price](https://www.engadget.com/2332116/raspberry-pi-5-price-increase/) *(Engadget)*
+- [ ] 2026-12-05 [5 iPhone 18 Pro Max features that can come in handy while traveling](https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/) *(Engadget)*
+- [ ] 2026-12-05 [VRM is not VRAM, but both are crucial for your computer](https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/) *(Engadget)*
+- [ ] 2026-12-05 [How is the Amazon Echo Time different from the rest of the lineup?](https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/) *(Engadget)*
+- [ ] 2026-12-05 [4 easy ways to reduce your daily screen time](https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/) *(Engadget)*
+- [ ] 2026-12-05 [OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption](https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/) *(Engadget)*
+- [ ] 2026-12-05 [3 smart home gadgets that can make winter a bit easier](https://www.engadget.com/2331752/smart-home-gadgets-for-winter-ease/) *(Engadget)*
+- [ ] 2026-12-05 [This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans](https://www.engadget.com/2331701/nintendo-switch-2-new-controller-pokemon-pokopia-fans/) *(Engadget)*
+- [ ] 2026-12-05 [What you should look for when buying workout headphones](https://www.engadget.com/2331684/workout-headphones-buying-guide/) *(Engadget)*
+- [ ] 2026-12-05 [6 products and services Microsoft discontinued in 2026](https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/) *(Engadget)*
+- [ ] 2026-12-05 [How to set up X-Mouse Button Control on your Windows PC](https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc/) *(Engadget)*
+- [ ] 2026-12-05 [What is the 80-20 charging rule for your phone battery?](https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/) *(Engadget)*
+- [ ] 2026-12-05 [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) *(OpenAI News)*
+- [ ] 2026-12-05 [AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し](https://www.itmedia.co.jp/news/article/2612/06/2000003749/) *(ITmedia AI＋)*
+- [ ] 2026-12-05 [AIで失敗しがちなHTMLコーディング](https://speakerdeck.com/clockmaker/261205-ai-slop) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [#28 Rex](https://blog.lai.so/2026-12-05/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-05 [AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法](https://zenn.dev/gamella/articles/4b5cdb7db100fc) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [zstd-rs に性能改善提案をいただいて約 2 倍早くなった](https://voluntas.ghost.io/rapid-zstd-rs/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [ソフトウェアエンジニアの通常業務がサブロク協定の枠外、無制限残業の対象に！？](https://miyakawataku.hatenablog.com/entry/20261205/1796479829) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [『Yahoo!メールで名前や件名等を無断で7年以上外部送信していた』とLINEヤフーが発表「ガバガバすぎて」ただ流出事件は過去に何回もあって法律に抵触する可能性](https://togetter.com/li/2778955) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話 - Qiita](https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions - AWS](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [家事代行ベアーズ 不正アクセスで鍵管理情報など漏えい \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261204de86630) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [5大AIに「既出と被るな」とMCP活用案を継ぎ足しリレーさせた結果。llms.txt挙動と各AIの性格が浮き彫りに](https://zenn.dev/meshu/articles/a75aeb3da0f655) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [現場の細かい制約まで聞いてくれる発注最適化AIエージェントを作ろう](https://zenn.dev/hacobu/articles/11623f9624b2ba) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [DeepSeek Harness (dsh) で DeepSeek V4 を55%オフで使う設定](https://zenn.dev/sunsiyuan/articles/deepseek-harness-provider) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [自宅に置くAI仲人――Surface Laptop Ultraを“専属の仲人ボックス”にする構想](https://zenn.dev/hirosi1027/articles/86239dea0b106e) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [【アドベントカレンダー5日目】余っていたClaude APIを使って、生き物が実際にそこで生きていることが想像できる架空の宇宙を作った話](https://zenn.dev/kamijoharuto/articles/advent-2026-worldbuilding-universe) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [Claude Code を Python から「関数」として呼ぶ：claude -p で JSON Schema どおりの出力を得る](https://zenn.dev/zyunn93/articles/c36a2a671ee63f) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [AIエージェントでアルゴリズムを自動改善しよう【ラウンドロビンの場合】](https://zenn.dev/coffeecupjp/articles/3b452f7a3bffbd) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [課金APIキー無しでショート動画を作るAIエージェント向けツール autoclip を試した](https://zenn.dev/matsushima_a/articles/day-067-autoclip-zero-api-key-video-clips) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [【AIとシンギュラリティ⑧】人間が「管理する側」でいるために。今、ルールと法を作らなければ手遅れになる](https://zenn.dev/fx_hamrat/articles/5bc7def84e6fe0) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [セリフはローカルLLM、構成はクラウド、絵はローカル生成 ― RTX 4070 Ti の三層ハイブリッド実践](https://zenn.dev/kachiyan/articles/local-llm-hybrid-jissen) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [24GB の Mac でローカルLLMをObsidianの司書として使う。タグ振り分けは学習なしの kNN が LoRA に勝った](https://zenn.dev/kaz_hira/articles/local-llm-librarian-24gb-mac) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [Anthropic公式GitHub地図：118リポジトリの歩き方](https://zenn.dev/miyan/articles/anthropic-github-repo-map) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [AI画像のC2PA来歴をPythonで確認する：iTXtと署名順序の落とし穴](https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [大手8社が「暗号を今すぐ替えて」と声明。AIおもちゃ規制も](https://zenn.dev/sugawara_ai/articles/ai-news-20261204) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [スマートグラス Even Realities G2 を半年使った。使い道はターミナルの機能で見つかった](https://zenn.dev/kaminariume/articles/even-realities-g2-half-year-review) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [新卒エンジニアが勉強のためにAIでロードマップを作成してみた話②　-運用と途中経過（課題点編）-](https://zenn.dev/pokidoon/articles/869d0d3a376af2) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [Claude Code の Stop フックで、承認したのに実行していない作業に気づいた —— 受信箱は空だった](https://zenn.dev/ai_shihan/articles/7c7ef5e035fe17) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [AngularプロジェクトのためのAIハーネス構築レシピ](https://zenn.dev/lacolaco/articles/angular-ai-harness-recipe) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [AI電話の同時通話上限＆2倍バースト課金監査【2026】](https://zenn.dev/callagentbench/articles/ai-receptionist-concurrent-call-limits-burst-2026) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [AIによるWebサイト自動監視・防御システムの設計](https://zenn.dev/quantumaisafe/articles/912f29ed30d639) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス](https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [Eng ThriveでAI時代の開発生産性を考える](https://zenn.dev/appleworld/articles/7e33f5961a637d) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [AIへの指示ファイルを目次にする設計：膨らむCLAUDE.mdやAGENTS.mdを短く保つための運用](https://zenn.dev/genda_jp/articles/8b0774f25f12a6) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [企画から発表資料まで、Claudeと人間2人でカメラ×AIのプロトタイプを作った話](https://zenn.dev/safie_inc/articles/778d70b30fe1b1) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [code is memory - レセプト基盤のアーキテクチャとAI](https://zenn.dev/litalico/articles/1e75a172425dbb) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [自分がボトルネックにならないために「手放す」](https://zenn.dev/kazudeath1/articles/dea6bb31371769) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [『Evals for AI Engineers』読書メモ 第1〜2章](https://zenn.dev/zhaojiayi/articles/0763ef85923e11) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [17GB のモデルは 12GB の GPU に収まらず、約10倍遅かった。40件の仕分けは37件が同じ答え（Ollama）](https://zenn.dev/kamijo_aoto/articles/ollama-17gb-model-on-12gb-gpu-10x-slower) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [8週間でTransformerをどう理解したか:大きくすれば良くなるのは、足りないところだけ](https://zenn.dev/miyamoto_gt/articles/transformer-0-1-w8) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-05 [Transformerで模倣学習:左右のお手本を混ぜたら、過去を見ないモデルのほうが強かった](https://zenn.dev/miyamoto_gt/articles/transformer-0-1-w7) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-05 [定性評価を通じたパーソナライズ検索の改善](https://zenn.dev/dmmdata/articles/839b9cfadc4bf9) *(Zenn – トピック 機械学習)*
