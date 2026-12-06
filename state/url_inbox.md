@@ -178275,3 +178275,55 @@
 - [ ] 2026-12-05 [8週間でTransformerをどう理解したか:大きくすれば良くなるのは、足りないところだけ](https://zenn.dev/miyamoto_gt/articles/transformer-0-1-w8) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-05 [Transformerで模倣学習:左右のお手本を混ぜたら、過去を見ないモデルのほうが強かった](https://zenn.dev/miyamoto_gt/articles/transformer-0-1-w7) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-05 [定性評価を通じたパーソナライズ検索の改善](https://zenn.dev/dmmdata/articles/839b9cfadc4bf9) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-06T04:23:28.032Z
+- [ ] 2026-12-06 [Standard Chartered Suffers Widespread Digital Banking Outage](https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage) *(Bloomberg Technology)*
+- [ ] 2026-12-05 [China’s New High-Speed Train Clears Tests at 400 Km per Hour](https://www.bloomberg.com/news/articles/2026-12-05/china-s-new-high-speed-train-clears-tests-at-400-km-per-hour) *(Bloomberg Technology)*
+- [ ] 2026-12-06 [How to rename a Bluetooth device on your iPhone, iPad and Mac](https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/) *(Engadget)*
+- [ ] 2026-12-06 [How long do solar batteries usually last?](https://www.engadget.com/2332945/how-long-solar-batteries-last/) *(Engadget)*
+- [ ] 2026-12-06 [Common problems with Fitbit devices and how to fix them](https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/) *(Engadget)*
+- [ ] 2026-12-06 [5 Android phones that outlast the iPhone 18 Pro on battery life](https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/) *(Engadget)*
+- [ ] 2026-12-06 [10 fun tiny gadgets you've probably never heard of](https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/) *(Engadget)*
+- [ ] 2026-12-06 [What is a solar inverter and how does it work?](https://www.engadget.com/2332825/what-is-solar-inverter-how-works/) *(Engadget)*
+- [ ] 2026-12-05 [How to resize and annotate an image on Mac Preview](https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/) *(Engadget)*
+- [ ] 2026-12-05 [Clear cache vs. clear storage on Android: What's the difference?](https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/) *(Engadget)*
+- [ ] 2026-12-06 [米AI、ネットの脆弱性発見　大手2社が声明、将来的に影響も（共同通信） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-06 [建設や医療分野にＡＩ重点導入、人手不足克服と生産性向上狙う…政府行動計画案の概要判明](https://www.yomiuri.co.jp/politics/20261205-GYT1T00375/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-06 [AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し](https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-06 [【速報】ユーチューブ、AI生成楽曲を収益対象外に](https://www.47news.jp/15335759.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-06 [企業のサイバー対応業務、残業上限規制の例外に　政府が指針検討 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUA028RC0S6A201C2000000/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-06 [脆弱性判断AI Agentのおかげで安眠できる](https://zenn.dev/wwwave/articles/9ceb0469e24c1e) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-06 [AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ](https://dev.henry.jp/entry/2026/12/04/232918) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-06 [Googleがブラウザで2D・3Dゲームを作るAIツール「Pillowfort」公開、日本でも提供開始　画面に丸を描いて修正を指示 \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/04/5894.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-06 [駐日デンマーク大使「日本人はもっと誇りを持って努力しろ。観光で稼ぐとか言ってる場合か」 : アルファルファモザイク＠ネットニュースのまとめ](https://alfalfalfa.com/articles/11138062.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [【日記】Museをインストールしてから1週間が経った｜JAKE](https://note.com/guiltyjake/n/n44ef90bc0d8b) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [なぜパスキーは安全だと言われている？自分の言葉で説明できますか？ - Qiita](https://qiita.com/TooMe/items/d7a8c1821456a5db8464) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [YouTubeの煽りすぎのタイトルとサムネイル画像を自動的に置き換えるブラウザ拡張機能「DeArrow」](https://gigazine.net/news/20261206-dearrow/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [１０９シネマズ公式ウェブサイトへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第２報）](https://109cinemas.net/acrp-maintenance/files/info-leak-2.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [バラバラだったUIコンポーネントをReact Ariaで揃えていく - Timee Product Team Blog](https://tech.timee.co.jp/entry/Introduction-react-aria) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [Larry WallをYAPCに招いてきた \| Makoto Nozaki [blogs.perl.org]](https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [Why not rewrite ESLint in Rust? · eslint eslint · Discussion #21626](https://github.com/eslint/eslint/discussions/21626) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに](https://gigazine.net/news/20261206-gta-6-pornhub-traffic/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [2026年版 PDE（Personal Development Environment）のすすめ:私こそが工場長だぞ - じゃあ、おうちで学べる](https://syu-m-5151.hatenablog.com/entry/2026/12/04/220721) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [技術イベントを続けていくために - Magnolia Tech](https://blog.magnolia.tech/entry/2026/12/05/122031) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [Railsから盗んだもの盗まなかったもの](https://speakerdeck.com/moznion/shounanka7) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-05 [Claudeの代わりになるモデルづくりを、Claudeに頼れるか？](https://zenn.dev/keiji_ai_japan/articles/84e5f4d08801c3) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [今日の技術トレンド](https://zenn.dev/bambampurin/articles/2026-10-02-tech-daily) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [Qwen4-35B-A3B を GB10 で実測 — 所要時間は半分、それでも既定モデルを替えなかった理由](https://zenn.dev/wisteriacorp/articles/wisteria-a3194746c399) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [MCPのツール発見: AIエージェントは新しいツールをどう見つけるのか](https://zenn.dev/systemdesignsim/articles/how-ai-agents-find-mcp-tools) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [「分けた」の次は「集める」― 複数のAIエージェントが一緒に1つの結論を出すときの進行設計](https://zenn.dev/taichiendoh/articles/multi-agent-decision-protocol-design) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [AIに書かせたAI教材の「正解率96.7%」は水増しだった：別のAIが見つけた評価の落とし穴3つ](https://zenn.dev/shoyomayabot/articles/ai-made-ml-textbook-eval-leak) *(Zenn – トピック LLM)*
+- [ ] 2026-12-05 [自作サンドボックスをClaude Codeのサンドボックスと答え合わせした](https://zenn.dev/edash_tech_blog/articles/7d166af1e5f116) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [AI時代のソフトウェア開発は検証駆動になる ― V字モデルとSSOTの再考](https://zenn.dev/ohtsuka/articles/81a04c4779023f) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [【実録】CW「55円マニュアル作成」で遭遇したAmazon名義貸し詐欺をAIがAPI解析で水際ブロックした話](https://zenn.dev/df_blogger/articles/cw-55yen-manual-amazon-seller-scam-blocked) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [AI駆動開発時代の過剰品質 ― AIに「十分なところで止める」ことを教える](https://zenn.dev/loach/articles/ai-development-when-to-stop) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [ブラウザやNode.jsで動くTypeScriptの数理最適化モデラーを作った](https://zenn.dev/ohtaman/articles/washi-ts-optimization) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [自宅にUniFi Express 7 を導入してみた](https://zenn.dev/maehara08/articles/36f47ba3ff236d) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [判断日が来たら、前提が違っていた ― 本は公開当日に1冊売れていた話](https://zenn.dev/ai_secretary/articles/a1caa74f0e6d4c) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [AIの「安全です」を信じずに確かめる10分 ― 部品ゼロ、1ファイルのメモ帳にAIの入口を付ける](https://zenn.dev/gear_aiteam/articles/ai-adds-memo-in-10-minutes) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [【Azure】Azureで作るAIエージェント](https://zenn.dev/alichan/articles/49a1b953849977) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [【Juice-1】デザイン特化のモデルをOpus 5.5のClaude Codeと同じプロンプトで比べてみた](https://zenn.dev/solvio/articles/7b3207ed197709) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [そのAIエージェント、本当に優秀ですか？ Copilot SDK で「測れる」ベンチマークを作った話](https://zenn.dev/yutakaosada/articles/87506bf0e75ce0) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [仕様書を、AI が読める形にした：取得・整形・振り分けの設計](https://zenn.dev/mediba/articles/8ac621d40b67da) *(Zenn – トピック AI)*
+- [ ] 2026-12-05 [最近のわたくし的AI事情：Geminiを使うようになってきた](https://zenn.dev/yamadatt/articles/20261206-my-ai-usage-2026-12) *(Zenn – トピック AI)*
