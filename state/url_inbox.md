@@ -178526,3 +178526,59 @@
 - [ ] 2026-12-06 [サッカーでわかるRoboCup 3D（RCSS3D）と機械学習入門：ゼロからロボットチームを作って育てた記録](https://zenn.dev/neko3cs/articles/rcss3d-ml-introduction-for-beginners) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-06 [Transformer0-1:8週間でTransformerを0から組み立てた記録](https://zenn.dev/miyamoto_gt/books/transformer-0-1) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-06 [テニスラケット画像からラケット名を判定するアプリをつくった](https://zenn.dev/koji520/articles/tennis-racket-image-classification-ai-app) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-07T04:45:37.088Z
+- [ ] 2026-12-07 [French out, AI in? What to teach kids in 2026 – podcast](https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-07 [Soon, the tax office will have to tell businesses more about how it uses AI. But there’s a catch](https://theconversation.com/soon-the-tax-office-will-have-to-tell-businesses-more-about-how-it-uses-ai-but-theres-a-catch-296679) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-07 [Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026](https://analyticsindiamag.com/ai-features/ai-skills-gcc-job-ads-asked-for-in-2026) *(Analytics India Magazine)*
+- [ ] 2026-12-07 [Japan’s Biggest IPO of Year Shelved Because of Data Leak](https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak) *(Bloomberg Technology)*
+- [ ] 2026-12-06 [Nvidia’s Huang to Confront More Questions as Crisis Worsens](https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [LG Suspends Global Battery Output After Cyberattack](https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [StanChart Outage Persists as Security Measures Put in Place](https://www.bloomberg.com/news/articles/2026-12-07/stanchart-restores-mobile-banking-services-after-major-outage) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [Wise Looks to Crowded Middle East Payments Market for Growth](https://www.bloomberg.com/news/articles/2026-12-07/wise-looks-to-crowded-middle-east-payments-market-for-growth) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [LG Energy Suspends Global Battery Output After Cyberattack](https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [Moore Threads Shares Rise as Lockup of $1.2 Billion IPO Expires](https://www.bloomberg.com/news/articles/2026-12-07/moore-threads-shares-rise-as-lockup-of-1-2-billion-ipo-expires) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns](https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [DOJ Says No Evidence Huang, Nvidia Committed Crime](https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [Kioxia Shares Advance After $14 Billion Buyback Announcement](https://www.bloomberg.com/news/articles/2026-12-07/kioxia-shares-poised-to-advance-after-14-billion-buyback-plans) *(Bloomberg Technology)*
+- [ ] 2026-12-06 [Japan Stocks to Rally on AI as Yen Slips More: Markets Pulse](https://www.bloomberg.com/news/articles/2026-12-06/japan-stocks-to-rally-on-ai-as-yen-slips-more-markets-pulse) *(Bloomberg Technology)*
+- [ ] 2026-12-07 [Why it's important to change your PC's thermal paste (and how to know it's time)](https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/) *(Engadget)*
+- [ ] 2026-12-07 [What is screen discoloration and can it be fixed?](https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/) *(Engadget)*
+- [ ] 2026-12-07 [The one PC part you should never buy used or refurbished](https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/) *(Engadget)*
+- [ ] 2026-12-07 [Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?](https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/) *(Engadget)*
+- [ ] 2026-12-07 [10 of the coolest Meta Quest apps that could change how you use the headset](https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/) *(Engadget)*
+- [ ] 2026-12-07 [This open-source alternative could give NVIDIA's DLSS a run for its money](https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/) *(Engadget)*
+- [ ] 2026-12-06 [4 under-the-radar Samsung Galaxy Watch features you might want to try](https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/) *(Engadget)*
+- [ ] 2026-12-06 [iOS vs. Android: How their security approaches differ](https://www.engadget.com/2335031/ios-vs-android-security-differences/) *(Engadget)*
+- [ ] 2026-12-07 [富士通がLLM新構造、サーバー構築時GPUを10分の1に　ソブリンAI強化へ](https://xtech.nikkei.com/atcl/nxt/column/18/00001/12216/) *(日経クロステック IT)*
+- [ ] 2026-12-07 [Microsoft 365障害の補償、販売店で分かれる手続き　申し出不要の契約も](https://xtech.nikkei.com/atcl/nxt/column/18/00001/12217/) *(日経クロステック IT)*
+- [ ] 2026-12-07 [富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/) *(ITmedia AI＋)*
+- [ ] 2026-12-07 [AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”](https://www.itmedia.co.jp/news/article/2612/07/2000003717/) *(ITmedia AI＋)*
+- [ ] 2026-12-07 [歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/) *(ITmedia AI＋)*
+- [ ] 2026-12-07 [“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html) *(ITmedia AI＋)*
+- [ ] 2026-12-07 [GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB](https://levtech.jp/media/detail_976/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog](https://tech.findy.co.jp/entry/2026/12/07/070000) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [ソフトウェアファクトリーでAIが「問題なし」と報告した動作確認を、どこまで信用できるか - Tabelog Tech Blog](https://tech-blog.tabelog.com/entry/advent-calendar-20261207) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える](https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [【笠原一輝のユビキタス情報局】 AWSのGPUキラー新製品「Trainium3SR」と「Trainium4」の正体](https://pc.watch.impress.co.jp/docs/column/ubiq/2162222.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [戦争や軍事作戦でAIを使って標的を殺すかどうか判断する「AIキルチェーン」はどのようなものになるのか？](https://gigazine.net/news/20261207-anatomy-of-ai-kill-chain/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [ソフトウェアファクトリーを目指したら、シンプルな開発フローにたどり着いた件 / 開発者向けブログ・イベント \| GMO Developers](https://developers.gmo.jp/technology/88624/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [日本列島の「きょうの装い」が眺められるサイト「yosooi」を作りました。｜地図とかデザインとか](https://note.com/chizutodesign/n/ne5e204b8c607) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [手動診断でしか見つからない脆弱性の話 - Qiita](https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [「あなたはいくつ知ってる？　コードの品質を上げる自動テスト手法n選」というタイトルで登壇しました #funabashidev \| DevelopersIO](https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-07 [「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [言われた解決方法を作る前に、業務の前提を変える提案をする - Speee DEVELOPER BLOG](https://tech.speee.jp/entry/change-business-premise-before-building) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [Uber会計時に配達員がお釣りを持っておらず「あなたの1万円を私が両替してきます」と言われて怪しく思いキャンセル、商品を持ち帰られたのに配達済みで料金未払いの扱いに](https://togetter.com/li/2779690) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [日本を代表するあの和菓子、最新のAndroid 18のコードネームに採用され世界デビューへ【やじうまWatch】](https://internet.watch.impress.co.jp/docs/yajiuma/2162388.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [新品なのにマルウェア入りAndroidが急増中。買う前に確認しておきたいこと \| ギズモード・ジャパン](https://www.gizmodo.jp/article/android-malware-pre-installed/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [ポケットサイズの5.5型ミニPC「TENKU PICO 5」が予約開始、Core i3-N300やWindows 11 Pro搭載](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162271.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [たい焼きで理解する Amazon ECS - Nealle Developer's Blog](https://nealle-dev.hatenablog.com/entry/2026/12/07/093000) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中](https://www.itmedia.co.jp/news/article/2612/07/2000003763/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [SREチームに新メンバー「kanisan」が入った — 自分を振り返り自分で育つBot - Tabelog Tech Blog](https://tech-blog.tabelog.com/entry/sre-team-member-bot-kanisan-self-improvement) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に](https://www.itmedia.co.jp/news/article/2612/07/2000003755/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [ついに登場！ 1万円を切る10GbEアダプター、バッファロー「LUA-U3-C10G」。ただし接続するUSBポートに注意【イニシャルB】](https://internet.watch.impress.co.jp/docs/column/shimizu/2156185.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [AI動画「おっさんしかいないちいかわ」が思った以上にちいかわで、なんかかわいく見えてくる「登場人物をおっさんに入れ替えても魅力が変わらないな」](https://togetter.com/li/2779718) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [Microsoft、AIがアプリを作ってくれる「Copilot Code」（プレビュー）をWindows Insiderへ提供開始／プログラミング経験がなくても、「作りたいもの」を説明するだけでAIが代わりに開発](https://forest.watch.impress.co.jp/docs/news/2162295.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-07 [家事代行のベアーズ、基幹システムに不正アクセス　18万人超の個人情報漏えい　口座や鍵管理情報も](https://www.itmedia.co.jp/news/article/2612/07/2000003761/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-06 [実行時の権限チェックは、実行された行しか止められない](https://zenn.dev/o6lvl4/articles/almide-advent-2026-day07) *(Zenn – トピック AI)*
+- [ ] 2026-12-06 [Storybook 11 beta のスキルと AGENTS.md で、Claude Code が作った画面にストーリーとテストまで書かせる](https://zenn.dev/zundamon_tools/articles/storybook-ai-skills-claude-code-stories) *(Zenn – トピック AI)*
