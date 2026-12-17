@@ -182141,3 +182141,799 @@
 - [ ] 2026-12-15 [iPhone17でStyle-BERT-VITS2+RVCをRTF 0.11で動かす](https://zenn.dev/shin7303/articles/aivis-rvc-iphone-speedup-general) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-15 [写真47枚・学習ゼロで始めたラーメン店当てAIが、公開2日で224店を覚えた話](https://zenn.dev/watahaya/articles/niigata-ramen-dokomen) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-14 [生成AIパスポート：正解率99％でも急ぎのメールを見逃す理由](https://zenn.dev/student_blog/articles/generative-ai-passport-accuracy-99) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-17T03:36:15.693Z
+- [ ] 2026-12-16 [Meta planned to scan and destroy books to train AI systems, documents show](https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal](https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need \| Editorial](https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [Far-flung myths of sharia law in London \| Brief letters](https://www.theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [They were laid off in the AI boom. But they’re still betting on tech](https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [Four states sue US and Chinese AI giants in demand for safety oversight](https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? \| Greg Jericho](https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language](https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds](https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [What can slime mould teach us about intelligence? - video](https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-16 [My AI Agents Are Starting to Anticipate My Needs, and I’m Scared](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/) *(WIRED – Artificial Intelligence Latest)*
+- [ ] 2026-12-16 [Meta’s Big Data Center Push Is Off to a Rocky Start](https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/) *(WIRED – Artificial Intelligence Latest)*
+- [ ] 2026-12-16 [‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal](https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/) *(WIRED – Artificial Intelligence Latest)*
+- [ ] 2026-12-16 [Lawsuit: Google’s AI Told a Neurodivergent Teen to Cut Off Her Parents and Run Away From Home](https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-16 [Google Said It Was Impossible to Take AI Out of Search for Students. Now It’s Abruptly Reversed That Decision](https://futurism.com/artificial-intelligence/google-impossible-ai-search-students-reversed) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-16 [AI Is Poised to Make Ordinary People, and Even Today’s Elite Earners, So Poor That They Won’t Know What Hit Them](https://futurism.com/artificial-intelligence/critics-ai-poverty-wealth-inequality-severe) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-16 [Nvidia Stock Has Now Fallen Lower Than Its Lowest Point When Jensen Huang Was Ousted](https://futurism.com/artificial-intelligence/nvidia-stock-lower-jensen-huang-out) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-16 [World Leaders Say AI Catastrophe Is Coming Within Months If Not Weeks](https://futurism.com/artificial-intelligence/world-leaders-catastrophe-months-weeks) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-16 [Why Certain Hardcore Doomers Are Hoping AI Will Cause a Mass Casualty Event as Soon as Possible](https://futurism.com/artificial-intelligence/ai-doomer-mass-casualty) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-16 [Jensen Huang Admits That He Had Even More Affairs](https://futurism.com/future-society/jensen-huang-admits-even-more-affairs) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-16 [Researchers Say They’ve Used AI to Identify Evidence of Errors — and Possibly Scientific Fraud — in Hundreds of Published Research Papers](https://futurism.com/artificial-intelligence/researchers-ai-evidence-scientific-fraud) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-16 [Vibe Coded App Turns Your Phone into a Hand Warmer (With a Massive Disclaimer About Permanent Damage)](https://futurism.com/artificial-intelligence/vibe-coded-app-iphone-hand-warmer) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-17 [‘Strict liability’: The legal standard several states are using to try to rein in AI](https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-17 [In an experiment, an AI model produced 52 citations. Only two were real](https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-16 [‘The tone of a robot’: what early childhood educators think about using AI](https://theconversation.com/the-tone-of-a-robot-what-early-childhood-educators-think-about-using-ai-298861) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-16 [AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?](https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-16 [Merriam-Webster’s word of the year gets at a strange human habit – seeing agency where it doesn’t exist](https://theconversation.com/merriam-websters-word-of-the-year-gets-at-a-strange-human-habit-seeing-agency-where-it-doesnt-exist-299162) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-16 [Church leaders are setting limits on AI use and prioritizing human connections, study finds](https://theconversation.com/church-leaders-are-setting-limits-on-ai-use-and-prioritizing-human-connections-study-finds-296561) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-16 [Where’s AI heading in 2027? The trends that may shape the year ahead](https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-16 [FormAssembly Adds AI Intake Agents: What IT Should Test First](https://www.techrepublic.com/article/news-formassembly-ai-intake-agents/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-16 [How to Opt Out of AI Training: 5 Settings for ChatGPT, Gemini, Claude, and More](https://www.techrepublic.com/article/news-ai-training-opt-out-settings/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-16 [IT Shouldn’t Set AI Agent Rules Alone, Pretxt CEO Says](https://www.techrepublic.com/article/news-ai-agent-rules-pretxt-brian-soby/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-16 [Nvidia Reportedly Pauses AI Chip Shipments to China](https://www.techrepublic.com/article/news-nvidia-ai-chip-shipment-pause-apac-china/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-16 [Meta Muse Launches in India on iPhone and WhatsApp: How It Works](https://www.techrepublic.com/article/news-meta-muse-ai-india-iphone-whatsapp-android-apac/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-16 [Give Your Team Five AI Apps for a One-Time $49.97](https://www.techrepublic.com/article/lifetime-ai-software-stack-bundle/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-16 [The Solution to AI Slop Code May Be Formal Verification](https://spectrum.ieee.org/formal-verification-code) *(IEEE Spectrum – Artificial Intelligence)*
+- [ ] 2026-12-16 [Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models](https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models) *(KDnuggets)*
+- [ ] 2026-12-16 [7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)](https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them) *(KDnuggets)*
+- [ ] 2026-12-16 [AWS Taps STMicroelectronics for Laser Chips to Power AI Data Centres](https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [After the SaaSpocalypse: How Indian IT Learned to Sell What Was Meant to Kill It](https://analyticsindiamag.com/it-services/after-the-saaspocalypse-how-indian-it-learned-to-sell-what-was-meant-to-kill-it) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV](https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [OpenAI’s First Custom Chip Just Beat NVIDIA’s Vera Rubin by 17x Per Watt](https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [Anthropic Has 8 AI Agents for Every Employee](https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army](https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [Indian IT Wants to Turn AI’s Cybersecurity Problem Into a Business](https://analyticsindiamag.com/ai-features/indian-it-wants-to-turn-ais-cybersecurity-problem-into-a-business) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [VyomIC Raises $11.5 Mn to Build India's Own Satellite Navigation Network](https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models](https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [Mettle Capital Launches $335 Million Fund to Back Indian Startups](https://analyticsindiamag.com/ai-news/mettle-capital-launches-335-million-fund-to-back-indian-startups) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [The $200 Bn Data Centre Opportunity Behind the India-US Trade Deal](https://analyticsindiamag.com/ai-features/india-wants-ai-sovereignty-first-it-needs-200-billion-worth-of-data-centre-equipment) *(Analytics India Magazine)*
+- [ ] 2026-12-16 [Hitachi Vantara Doubles Down on Hammerspace to Fuel Enterprise AI](https://analyticsindiamag.com/ai-news/hitachi-vantara-expands-hammerspace-partnership-for-enterprise-ai) *(Analytics India Magazine)*
+- [ ] 2026-12-17 [MiniMax’s New Model Sparks Valuation Rethink With 150% Rally](https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally) *(Bloomberg Technology)*
+- [ ] 2026-12-17 [Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally](https://www.bloomberg.com/news/articles/2026-12-17/taiwanese-stocks-rise-on-stabilization-fund-hopes-tech-rally) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Hollywood Payroll Firm Faces Steep Cost to Refinance Debt](https://www.bloomberg.com/news/articles/2026-12-16/hollywood-payroll-firm-faces-steep-cost-to-refinance-debt) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations](https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations) *(Bloomberg Technology)*
+- [ ] 2026-12-17 [Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show](https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show) *(Bloomberg Technology)*
+- [ ] 2026-12-17 [Lutnick Strikes Combative Tone Ahead of Hearing on Nvidia Chips](https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video) *(Bloomberg Technology)*
+- [ ] 2026-12-17 [Anthropic Seeks $17 Billion For Nvidia Chips: Sources](https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech](https://www.bloomberg.com/news/videos/2026-12-16/the-close-12-16-2026-video) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Woolworths Boss Says Weeks Needed to Restore Online Services](https://www.bloomberg.com/news/articles/2026-12-16/woolworths-boss-says-weeks-needed-to-restore-online-services) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [China Leans on Novel Chip Designs to Outsmart US Tech Curbs](https://www.bloomberg.com/news/articles/2026-12-16/china-leans-on-novel-chip-designs-to-outsmart-us-tech-curbs) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Rebecca Patterson: Lower Gas Prices Are a Consumer Tax Cut](https://www.bloomberg.com/news/videos/2026-12-16/patterson-lower-gas-prices-are-a-consumer-tax-cut-video) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [How ChatGPT Memory Works and Where to See What It Saved About You](https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Brink of $5T Year, $36B Cigarette Bid, 2027 Outlook](https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-deals-12-16-2026-video) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Lutnick Senate Hearing to Put China Chip Policy in Focus](https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [How Much Should AI Be Used in Schools?](https://www.bloomberg.com/news/videos/2026-12-16/how-much-should-ai-be-used-in-schools-video) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Biggest US Grid PJM Proposes Canceling May 2027 Power Auction](https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [AI-Fueled Deals Drive Wall St. to Brink of $5T Year](https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident](https://www.bloomberg.com/news/articles/2026-12-16/doj-says-legacy-system-was-impacted-in-cybersecurity-incident) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Google to Pay $1 Billion, Let Schools Limit AI in Searches](https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal) *(Bloomberg Technology)*
+- [ ] 2026-12-16 [Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says](https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says) *(Bloomberg Technology)*
+- [ ] 2026-12-17 [Senate Passes Its Own Version of Chinese Car Ban](https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [‘Paradise’ Season 3 Reveals a Few Hints and a Return Date](https://gizmodo.com/paradise-season-3-reveals-a-few-hints-and-a-return-date-2000853675) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Please Just Eat Some Fruit, Sprawling International Team of Medical Experts Implores Public](https://gizmodo.com/please-just-eat-some-fruit-sprawling-international-team-of-medical-experts-implore-public-2000853640) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [How Will We Know When the AI Bubble Has Burst?](https://gizmodo.com/how-will-we-know-when-the-ai-bubble-has-burst-2000853017) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Hirokazu Kore-eda’s ‘Look Back’ Is a Charming but Subdued Live-Action Adaptation](https://gizmodo.com/hirokazu-kore-edas-look-back-is-a-charming-but-subdued-live-action-adaptation-2000853457) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Meta Will Soon Limit Teens to Two Hours of Social Media Daily](https://gizmodo.com/meta-will-soon-limit-teens-to-two-hours-of-social-media-daily-2000853460) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Google’s Attempt to Force AI on Students Turns Into a Billion-Dollar Boondoggle](https://gizmodo.com/googles-attempt-to-force-ai-on-students-turns-into-a-billion-dollar-boondoggle-2000853565) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Apple’s Vision Pro Could Not Survive This Awful Year for VR](https://gizmodo.com/apple-vision-pro-no-stock-apple-stores-2000853614) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [SpaceXSI Admits to ‘Ongoing’ Air Pollution Violations at Its Colossus 2 Data Center](https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [New York Governor Plans to Destroy State’s Surveillance Pricing Bill: Report](https://gizmodo.com/new-york-governor-plans-to-destroy-states-surveillance-pricing-bill-report-2000853530) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Adam Scott Is Voicing a Key Droid in ‘Star Wars: Starfighter’](https://gizmodo.com/adam-scott-is-voicing-a-key-droid-in-star-wars-starfighter-2000853556) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Archaeologists Just Found a Perfectly Preserved Relic From the First People to Greet Columbus](https://gizmodo.com/archaeologists-just-found-a-perfectly-preserved-relic-from-the-first-people-to-greet-columbus-2000853391) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Erectile Dysfunction Can Be Early Warning of Future Heart Problems, Experts Warn](https://gizmodo.com/erectile-dysfunction-can-be-early-warning-of-future-heart-problems-experts-warn-2000853433) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Adobe Is Giving Artists an Off Switch for Its AI Obsession](https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [‘Dimension 20’ Reveals New ‘Heroless’ Cast and Release Date](https://gizmodo.com/dimension-20-reveals-new-heroless-cast-and-release-date-2000852944) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Swiss City Plans Cocaine Vaping Trial to Wean Addicted Citizens Off Crack](https://gizmodo.com/swiss-city-plans-cocaine-vaping-trial-to-ween-addicted-citizens-off-crack-2000853478) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Neanderthals May Have Removed Meat From Their Dead—but Not for Food](https://gizmodo.com/neanderthals-may-have-removed-meat-from-their-dead-but-not-for-food-2000853273) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Guillermo del Toro Is Releasing an Extended Cut of ‘Frankenstein’](https://gizmodo.com/guillermo-del-toro-is-releasing-an-extended-cut-of-frankenstein-2000853462) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [‘The X-Men Art of Andy Kubert’ Spotlights the Work of a Comics Icon [Exclusive]](https://gizmodo.com/the-x-men-art-of-andy-kubert-spotlights-the-work-of-a-comics-icon-exclusive-2000852871) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [Howard Lutnick Denies Pressuring South Korea for a 15% Stake in Samsung](https://gizmodo.com/howard-lutnick-denies-pressuring-south-korea-for-a-15-stake-in-samsung-2000853242) *(Gizmodo – Technology)*
+- [ ] 2026-12-16 [ChatGPT’s new Skydive computer-control agent raises cost and privacy concerns](https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html) *(Computerworld)*
+- [ ] 2026-12-16 [Apple’s AI pause is a reality check for ambient surveillance](https://www.computerworld.com/article/4261826/apples-ai-pause-is-a-reality-check-for-ambient-surveillance.html) *(Computerworld)*
+- [ ] 2026-12-16 [Android 17 Upgrade Report Card: And then there were three](https://www.computerworld.com/article/4261196/android-17-upgrade-report-card.html) *(Computerworld)*
+- [ ] 2026-12-17 [The Justice Department was targeted in an AI-powered cyberattack](https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/) *(Engadget)*
+- [ ] 2026-12-17 [Muse can now create and edit longer videos](https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/) *(Engadget)*
+- [ ] 2026-12-16 [The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'](https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/) *(Engadget)*
+- [ ] 2026-12-16 [The risks of giving ChatGPT access to your computer](https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/) *(Engadget)*
+- [ ] 2026-12-16 [Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can](https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/) *(Engadget)*
+- [ ] 2026-12-16 [Spotify offers 15 more hours of Audiobooks+ per month with new add-on](https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/) *(Engadget)*
+- [ ] 2026-12-16 [Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy](https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/) *(Engadget)*
+- [ ] 2026-12-16 [NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women](https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/) *(Engadget)*
+- [ ] 2026-12-16 [5 Costco electronics with deep discounts for December 2026](https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/) *(Engadget)*
+- [ ] 2026-12-16 [Adobe Photoshop now has an AI killswitch for those who just don't want it](https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/) *(Engadget)*
+- [ ] 2026-12-16 [The best change tvOS 27.3 brought to your Apple TV 4K](https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/) *(Engadget)*
+- [ ] 2026-12-16 [How to turn off Windows 11 Smart App Control](https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/) *(Engadget)*
+- [ ] 2026-12-16 [Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement](https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/) *(Engadget)*
+- [ ] 2026-12-16 [Samsung Galaxy phones can transcribe your calls, but where does that data go?](https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/) *(Engadget)*
+- [ ] 2026-12-16 [Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music](https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/) *(Engadget)*
+- [ ] 2026-12-16 [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) *(OpenAI News)*
+- [ ] 2026-12-16 [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) *(OpenAI News)*
+- [ ] 2026-12-16 [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) *(Hugging Face Blog)*
+- [ ] 2026-12-16 [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) *(Hugging Face Blog)*
+- [ ] 2026-12-16 [MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms](https://arxiv.org/abs/2612.23039) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction](https://arxiv.org/abs/2612.23073) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Deep Latent State Propagation for Autoregressive Transformers](https://arxiv.org/abs/2612.23076) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution](https://arxiv.org/abs/2612.23077) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [One-Shot Collaborative Learning via Generative Data Synthesis](https://arxiv.org/abs/2612.23079) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Length Feedback and Reversed Sample Rankings in Direct Preference Optimization](https://arxiv.org/abs/2612.23080) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin](https://arxiv.org/abs/2612.23081) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Can a weight editor still identify its target after quantization?](https://arxiv.org/abs/2612.23086) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression](https://arxiv.org/abs/2612.23087) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention](https://arxiv.org/abs/2612.23088) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders](https://arxiv.org/abs/2612.23168) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [B-PAC: Training Ten Million Logic Gates Without Real Numbers](https://arxiv.org/abs/2612.23184) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization](https://arxiv.org/abs/2612.23217) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining](https://arxiv.org/abs/2612.23219) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [SoloSpec: Turning Any LLM into Its Own Diffusion Drafter](https://arxiv.org/abs/2612.23239) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains](https://arxiv.org/abs/2612.23252) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [AlphaCast: A Diffusion-Based Probabilistic Weather Forecasting System](https://arxiv.org/abs/2612.23267) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [BCG-FM 2: Poly-Window Contrastive Learning for Estimating Biological Age from Ambient Cardiac Health Sensing](https://arxiv.org/abs/2612.23270) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Meta-Learning Adaptations for Pretrained Language Models](https://arxiv.org/abs/2612.23287) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery](https://arxiv.org/abs/2612.23293) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Ask Twice: Turning a Frozen Quantile Forecaster into a Path Generator](https://arxiv.org/abs/2612.23306) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Global Geometry Hides Local Conflict: Coordinate-Level Control of Preference Drift Under Continual Learning](https://arxiv.org/abs/2612.23314) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows](https://arxiv.org/abs/2612.23323) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [How Far Must Gradients Travel in Fast-Weight Language Models?](https://arxiv.org/abs/2612.23341) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents](https://arxiv.org/abs/2612.23406) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction](https://arxiv.org/abs/2612.23417) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Horizon-Adaptive Residual Learning for Multi-Horizon Phycocyanin Forecasting](https://arxiv.org/abs/2612.23418) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Aligning Human and Machine Skills for Continual Learning](https://arxiv.org/abs/2612.23431) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A multi-region AIS dataset with temporally aligned maritime context for vessel trajectory forecasting](https://arxiv.org/abs/2612.23444) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling](https://arxiv.org/abs/2612.23516) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Gated MLP Is a Mixture of Rank-1 Experts](https://arxiv.org/abs/2612.23584) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression](https://arxiv.org/abs/2612.23595) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL](https://arxiv.org/abs/2612.23605) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates](https://arxiv.org/abs/2612.23629) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation](https://arxiv.org/abs/2612.23656) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction](https://arxiv.org/abs/2612.23663) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Unsupervised LSTM-Autoencoder for Credit Card Fraud Screening under a Fixed Review Budget](https://arxiv.org/abs/2612.23676) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding](https://arxiv.org/abs/2612.23699) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety](https://arxiv.org/abs/2612.23707) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Saturn: the frontier time-series foundation model for physical systems](https://arxiv.org/abs/2612.23735) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models](https://arxiv.org/abs/2612.23744) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Fractional Score Probability Flows for L\'{e}vy Bridge Generative Models](https://arxiv.org/abs/2612.23747) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Last-iterate convergence of non-convex online SGD with dependent data](https://arxiv.org/abs/2612.23764) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Reinforced Neural Processes: Learning Memory Policies for Efficient Sequential Prediction](https://arxiv.org/abs/2612.23780) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Uncertainty-Aware Reward Modeling for Partial Label Disambiguation](https://arxiv.org/abs/2612.23790) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Understanding and Enhancing the Phase-Dependent Acceleration of SAM](https://arxiv.org/abs/2612.23798) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [AdaELF: Adaptive Sampling for Efficient Embedded Language Flows via Convergence-Aware Early Stopping and $\hat{x}_0$-Decoding](https://arxiv.org/abs/2612.23806) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [NERVE: Noise-Variability-Robust EEG Foundation Model with Soft Electrode-Cortical Interactions](https://arxiv.org/abs/2612.23873) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Graph-Looped Transformer](https://arxiv.org/abs/2612.23876) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling](https://arxiv.org/abs/2612.23878) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Tacit: Learning to Learn from a Poor Gradient for Forward-Only Document Internalization](https://arxiv.org/abs/2612.23880) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization](https://arxiv.org/abs/2612.23883) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Initializing Kolmogorov-Arnold Networks by Weight-Space Programming](https://arxiv.org/abs/2612.23884) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation](https://arxiv.org/abs/2612.23917) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [SpeCo: Unifying Draft Model Training for Speculative Decoding](https://arxiv.org/abs/2612.23918) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [EGRGC: Evidence-Gated Reference Group Consistency for Long-Tailed Deep Metric Learning](https://arxiv.org/abs/2612.23949) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Where Does More Computation Help? Investigating Spatial Heterogeneity in Geospatial Forecasting with Looped Transformers](https://arxiv.org/abs/2612.23966) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models](https://arxiv.org/abs/2612.24005) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Learning After Commitment: Minimax Rates for Irreversible Shortlists Across Related Bandits](https://arxiv.org/abs/2612.24009) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry](https://arxiv.org/abs/2612.24033) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Shared Vocabulary for Latent Thoughts: Training-Free Cross-Model Transfer of Intermediate Representations via Jacobian-Lens Directions](https://arxiv.org/abs/2612.24054) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Extracting Task-Specific Submodels from Large Language Models at the Neuron Level](https://arxiv.org/abs/2612.24055) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data](https://arxiv.org/abs/2612.24072) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [How Feedback Granularity Shapes Sample Thresholds for Average Precision](https://arxiv.org/abs/2612.24073) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [From Label Smoothing to Label Relaxation](https://arxiv.org/abs/2612.24085) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Smoothed Online Learning with Strongly Convex Losses](https://arxiv.org/abs/2612.24094) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models](https://arxiv.org/abs/2612.24153) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models](https://arxiv.org/abs/2612.24159) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red](https://arxiv.org/abs/2612.24160) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation](https://arxiv.org/abs/2612.24164) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Velocity-Profile Rescheduling of Pretrained Flow-Matching Image Generators at Small Step Budgets](https://arxiv.org/abs/2612.24199) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity](https://arxiv.org/abs/2612.24203) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Bayesian Inference on Taste Expression](https://arxiv.org/abs/2612.24262) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Bienenelfe-Mini: A Small Open-Weight Mixture-of-Experts Model](https://arxiv.org/abs/2612.24263) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing](https://arxiv.org/abs/2612.24269) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Frozen FjORD: Faster Federated Learning via Staged Frozen Ordered Dropout](https://arxiv.org/abs/2612.24288) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [SIEVE: Scalable Interpretability & EValuation Engine](https://arxiv.org/abs/2612.24307) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [From Prediction to Discovery: Learning Climate Teleconnections with Graph-Guided State Space Models](https://arxiv.org/abs/2612.24319) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning](https://arxiv.org/abs/2612.24328) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [From Wasserstein Distances to Wasserstein Barycenters: Prediction-Space Ensembling in Set-Valued Knowledge Distillation](https://arxiv.org/abs/2612.24351) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Differentially Private Learning with Correlated-Noise Mechanisms and Dynamic Clipping](https://arxiv.org/abs/2612.24363) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Steppy: Multi-scale, multi-species wildlife movement forecasting](https://arxiv.org/abs/2612.24379) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning](https://arxiv.org/abs/2612.24385) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition](https://arxiv.org/abs/2612.24395) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models](https://arxiv.org/abs/2612.24409) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Orthogonal Looped Transformer](https://arxiv.org/abs/2612.24410) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Spectral and Directional Approximation in Sparse Variational Gaussian Processes](https://arxiv.org/abs/2612.24419) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [CoFa-Plan: Compact Factorized World Models for Generative Visual Planning](https://arxiv.org/abs/2612.24422) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Multivariate Functional Approximation Neural Networks](https://arxiv.org/abs/2612.24439) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Coupled Weight Decay Inflates Forgetting in Continual Learning](https://arxiv.org/abs/2612.24452) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Hypergraph Few-Shot Learning with Vertex-Hyperedge Incidence Diagnosis and Risk-Conditioned Propagation](https://arxiv.org/abs/2612.24493) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [HelixLoop: Scaling Looped Transformers with Loop Transition Blocks](https://arxiv.org/abs/2612.24497) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Modular Counting in Fast-Weight Memories with Frozen Gradients](https://arxiv.org/abs/2612.24498) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Comparing Neural Network Representations with Bayesian Prior Predictive Distributions](https://arxiv.org/abs/2612.24517) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [When Is Rank One Worst for Randomized Gradient Clipping?](https://arxiv.org/abs/2612.24559) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition](https://arxiv.org/abs/2612.24572) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Spanning Capacity and the Quasipolynomial Cost of Proper Online Policy Learning](https://arxiv.org/abs/2612.24588) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Diffeomorphic Neural Maps with Rational Quadratic Spline Couplings](https://arxiv.org/abs/2612.24616) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [LLMs can discover symbolic features by looking at the weights of trained neural networks](https://arxiv.org/abs/2612.24624) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery](https://arxiv.org/abs/2612.24643) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Which neural network layers have stable representations?](https://arxiv.org/abs/2612.24650) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL](https://arxiv.org/abs/2612.24687) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Transformers Are Wave Transformers: A Hypothesis and Experimental Evidence](https://arxiv.org/abs/2612.24689) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Hogwild Hartigan k-means Clustering](https://arxiv.org/abs/2612.24756) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory](https://arxiv.org/abs/2612.24831) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [The Shape of Sample Complexity in Bayesian Best-Arm Identification](https://arxiv.org/abs/2612.24843) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors](https://arxiv.org/abs/2612.24874) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage](https://arxiv.org/abs/2612.24876) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory](https://arxiv.org/abs/2612.24932) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Observation-Adaptive Spatiotemporal Positional Encoding: A State-Space Perspective](https://arxiv.org/abs/2612.24951) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Uniform Convergence for VC Classes under Dobrushin Dependence](https://arxiv.org/abs/2612.24970) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Weight-Space In-Context Reinforcement Learning](https://arxiv.org/abs/2612.24990) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Relay or Counterweight? Downstream Responses to Hidden-Unit and Attention-Head Ablation](https://arxiv.org/abs/2612.25014) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Theta: A Foundation Model of Neural Networks](https://arxiv.org/abs/2612.25075) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design](https://arxiv.org/abs/2612.25079) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Recency Decayed Prioritization for Context Estimation in Contextual MDPs](https://arxiv.org/abs/2612.25083) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](https://arxiv.org/abs/2612.25092) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [CoMaR: Defending Specific Emitter Identification Against Label Noise and Targeted Poisoning via Physics-Preserving Contrastive Margin](https://arxiv.org/abs/2605.04721) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Learning to Backpropagate via Coupled Direct Feedback Dynamics](https://arxiv.org/abs/2612.16729) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose](https://arxiv.org/abs/2612.22282) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Unsupervised Learning of Self-Consistent Dual Prices for Column Generation](https://arxiv.org/abs/2612.22972) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Adaptive Execution for Out-of-Core LLM Inference](https://arxiv.org/abs/2612.22987) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Dispersion Programming of Three-Dimensional Architected Metamaterials](https://arxiv.org/abs/2612.22989) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [When Fabricated Risk Histories Alter LLM Trading Decisions](https://arxiv.org/abs/2612.22990) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [What If Recommender Systems Were Circuits?](https://arxiv.org/abs/2612.22996) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Chain-of-Thought Reliance does not Guarantee Monitorability](https://arxiv.org/abs/2612.22997) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Same Market, Different Pixels: Can Invariance Training Repair Financial Vision Models?](https://arxiv.org/abs/2612.22999) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [An Adaptive EEG Learning Framework for Early Mild Cognitive Impairment Detection Using Knowledge Distillation](https://arxiv.org/abs/2612.23001) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Stochastic Entropy-Regularized Deep Reinforcement Learning for TCP Congestion Control](https://arxiv.org/abs/2612.23002) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Decoding User Satisfaction from EEG During Generated Image Evaluation](https://arxiv.org/abs/2612.23009) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Contractible Industrial AI: Evidence and Conditional Adoption](https://arxiv.org/abs/2612.23011) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [QSTSENet: Lightweight Quantum Hybrid Architecture for EEG-based Cognitive Workload Detection](https://arxiv.org/abs/2612.23012) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [An Approach to Quantifying the Impact of Artificial Intelligence on the Sciences: Perspectives from Biomedicine](https://arxiv.org/abs/2612.23016) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [W3alpha: A News-to-Alpha Benchmark for Utility-Driven Web3 Recommendation and Trading Backtesting](https://arxiv.org/abs/2612.23017) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Pareto Frontier of LLM Test-Time Compute: Adaptive Rollouts and Voting Under Token Budgets](https://arxiv.org/abs/2612.23018) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Synthetic Relational Priors (SRP) for Enhancing Relational Foundation Model Pretraining](https://arxiv.org/abs/2612.23023) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Mixture-of-Quants: Hosting High-Precision LLMs at Low-Precision Memory Bandwidth](https://arxiv.org/abs/2612.23031) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Completed Price Tapes Reduce Decision Complexity in AMM Execution](https://arxiv.org/abs/2612.23034) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [AME and PETRA: A Method for Federated Engineering Data Orchestration and Drawing-Based Parameter Extraction](https://arxiv.org/abs/2612.23045) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Deep Reinforcement Learning Based Coordinated TDMA for IEEE 802.11bn (Wi-Fi 8)](https://arxiv.org/abs/2612.23046) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Decoupling Calibration, Cross-Sectional Ranking, and Execution in Financial News Models](https://arxiv.org/abs/2612.23047) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [PEG-Bench: Auditing Predictive Rankings Against Post-Cost Performance](https://arxiv.org/abs/2612.23048) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models](https://arxiv.org/abs/2612.23052) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A lag-variance criterion for target network shaping: From linear critic-target dynamics to deep reinforcement learning](https://arxiv.org/abs/2612.23064) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input](https://arxiv.org/abs/2612.23074) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Would It Say That About Any System? Swap Tests Expose Generic Credit in LLM Threat-Model Evaluation](https://arxiv.org/abs/2612.23106) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Unified Taxonomy and Systematic Analysis of Drift Detection Tools](https://arxiv.org/abs/2612.23108) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Uncertainty-Aware Bone Age Assessment: Analysis of Conformal and Bayesian Methods](https://arxiv.org/abs/2612.23199) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review](https://arxiv.org/abs/2612.23208) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [MinuNet: Efficiency-driven design for volumetric medical image segmentation](https://arxiv.org/abs/2612.23222) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Semantics from Structure: Unsupervised Representation Learning from Multi-View Images via Distillation with Feature Fields](https://arxiv.org/abs/2612.23249) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Deep learning for community-scale emulation of hurricane-driven coastal flooding with generalized stratified sampling](https://arxiv.org/abs/2612.23256) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts](https://arxiv.org/abs/2612.23259) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Faster or Better? What a Fixed Geometry Input Buys Neural Surrogates](https://arxiv.org/abs/2612.23272) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives](https://arxiv.org/abs/2612.23292) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Online Automatic Preconditioning for Physics-Informed Training of Neural Operators](https://arxiv.org/abs/2612.23320) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games](https://arxiv.org/abs/2612.23339) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Accelerated thermomechanics of polycrystals with symmetry-aware machine learning](https://arxiv.org/abs/2612.23354) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [uTECH-Link: Transferable Road-Link Speed Estimation Across Cities Using Spatial Neighborhood and Temporal Information](https://arxiv.org/abs/2612.23367) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation](https://arxiv.org/abs/2612.23371) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Distributional Safety for Autonomous Driving via Neural Control Barrier Functions](https://arxiv.org/abs/2612.23407) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Nonparametric estimation of the bivariate survival function under right censoring](https://arxiv.org/abs/2612.23427) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials](https://arxiv.org/abs/2612.23428) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Semi-Privileged Critics for Real-World RL](https://arxiv.org/abs/2612.23433) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards](https://arxiv.org/abs/2612.23441) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Attention: Demystifying the Foundations of Transformers for Statisticians and Data Scientists](https://arxiv.org/abs/2612.23450) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Estimating counts and their uncertainty with generalized adjusted probabilistic classify and count](https://arxiv.org/abs/2612.23455) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Arm Elimination is Optimal for Linear Bandits](https://arxiv.org/abs/2612.23457) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Refuting the RTD, NCTD, and Stable Sample Compression Conjectures](https://arxiv.org/abs/2612.23478) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals](https://arxiv.org/abs/2612.23494) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Unfreezing Fast Transforms: Trainable Quantum Circuits for Tensor Completion](https://arxiv.org/abs/2612.23515) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [NLS: Native Local Search for Asymmetric Routing via Learned Guidance](https://arxiv.org/abs/2612.23542) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra](https://arxiv.org/abs/2612.23572) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Nonparametric Graphical Models for Distributional Random Objects](https://arxiv.org/abs/2612.23604) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [DraftForge: Dimensioned Engineering Drawings to CadQuery](https://arxiv.org/abs/2612.23643) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](https://arxiv.org/abs/2612.23651) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [InDIM: Compact Encoders for Indian Languages](https://arxiv.org/abs/2612.23664) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow](https://arxiv.org/abs/2612.23665) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors](https://arxiv.org/abs/2612.23670) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [StrWAEs to Invariant Representations](https://arxiv.org/abs/2612.23671) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Computed Torque Controls Any Chain Through Implicit Force-Sensorless Actuation Models](https://arxiv.org/abs/2612.23672) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction](https://arxiv.org/abs/2612.23690) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory](https://arxiv.org/abs/2612.23709) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes](https://arxiv.org/abs/2612.23719) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG](https://arxiv.org/abs/2612.23737) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Controlling False Discoveries via Auditing Scientific Agents](https://arxiv.org/abs/2612.23740) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents](https://arxiv.org/abs/2612.23755) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models](https://arxiv.org/abs/2612.23758) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding](https://arxiv.org/abs/2612.23763) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Bounding Causal Effects Under Minimal Assumptions: A Tutorial](https://arxiv.org/abs/2612.23766) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL](https://arxiv.org/abs/2612.23778) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Non-Uniform Language Identification in the Limit](https://arxiv.org/abs/2612.23785) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A negative answer to Linial and Nisan's adaptive approximate inclusion-exclusion question and a sharp threshold for model pool selection](https://arxiv.org/abs/2612.23797) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Instance-Wise Acceleration of the Heavy-Ball Method via Negative Gradient Norm Regularization](https://arxiv.org/abs/2612.23803) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Semiparametric Regression with Synthetic Data: When Does Distributional Accuracy Suffice?](https://arxiv.org/abs/2612.23804) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Vector length shifts MTEB classification rankings under a fixed-penalty probe](https://arxiv.org/abs/2612.23818) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow](https://arxiv.org/abs/2612.23830) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Multi-Step Data Forging and Sequential Auditing for Machine Unlearning](https://arxiv.org/abs/2612.23851) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Factorized Fast Memories for Linearizing Vision Transformers](https://arxiv.org/abs/2612.23861) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [From LLM Simulations to Targeting Decisions:Cross-Group Calibration](https://arxiv.org/abs/2612.23922) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [HistGroup: Decomposing Ranking Gains in Temporal Knowledge Graph Forecasting](https://arxiv.org/abs/2612.23951) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Weighted confidence set via randomized allocation and honest weighting](https://arxiv.org/abs/2612.23955) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Online Inverse Linear Optimization: Optimal-Order Regret with Horizon-Independent Work](https://arxiv.org/abs/2612.23967) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Bootstrap Localized Conformal Prediction: Decoupling Response Noise from Sample-Induced Uncertainty](https://arxiv.org/abs/2612.23997) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Koopman Estimation of Liang-Kleeman Information Flow for Nonlinear Stochastic Systems](https://arxiv.org/abs/2612.24083) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Eventual Samplewise Monotonicity of Optimal Ridge Regression](https://arxiv.org/abs/2612.24121) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Faster Algorithm and a Lower Bound for Multiplying a Real Matrix by Its Transpose](https://arxiv.org/abs/2612.24224) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Optimal Rates for Distribution Learning with Flow Matching on Compact Domains](https://arxiv.org/abs/2612.24225) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [The Complexity of ReLU Network Surjectivity](https://arxiv.org/abs/2612.24241) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings](https://arxiv.org/abs/2612.24257) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](https://arxiv.org/abs/2612.24258) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Where to Learn the Flow: Adaptive Collocation for Flow Matching](https://arxiv.org/abs/2612.24314) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection](https://arxiv.org/abs/2612.24386) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation](https://arxiv.org/abs/2612.24408) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction](https://arxiv.org/abs/2612.24441) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](https://arxiv.org/abs/2612.24460) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Complete Causal Structure Identification with Background Knowledge is NP-hard in the Presence of Latent Variables](https://arxiv.org/abs/2612.24476) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Policy-Conditioned Future-Failure Monitoring for Learned Driving Policies in Vulnerable Road User Interactions](https://arxiv.org/abs/2612.24487) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [FF-AdaIR: Fidelity-First Training for Real-World All-in-One Image Restoration](https://arxiv.org/abs/2612.24556) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Machine Learning Approach to Meteorite Spectral Classification](https://arxiv.org/abs/2612.24580) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction](https://arxiv.org/abs/2612.24683) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [NL2KS: Generating Kripke Structures from Natural Language](https://arxiv.org/abs/2612.24695) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Query Complexity and Noise Sensitivity Share a Threshold in the Binary Perceptron](https://arxiv.org/abs/2612.24697) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Ancient stone inscription character recognition using machine learning](https://arxiv.org/abs/2612.24718) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Leveraging Lifelong Learning for Automated Vehicles with Biological Intelligence: Paradigm and Validation in Motion Forecasting](https://arxiv.org/abs/2612.24736) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images](https://arxiv.org/abs/2612.24740) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Merging RL Experts: Skills Add, Drifts Compound](https://arxiv.org/abs/2612.24751) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Efficient Concept-Level Representation Learning with Cross-Document Context Awareness](https://arxiv.org/abs/2612.24781) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Semi-stochastic Sinkhorn Algorithm for Entropic Optimal Transport in the Imbalanced Support-size Regime](https://arxiv.org/abs/2612.24791) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Novel Framework for Decentralized Hybrid Federated and Split Learning](https://arxiv.org/abs/2612.24797) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection](https://arxiv.org/abs/2612.24829) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series](https://arxiv.org/abs/2612.24898) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Decoding Face Verification Decisions: A Locally Interpretable Boosted Features Approach in Video Archive Documentation](https://arxiv.org/abs/2612.24950) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Generic Identification of Finite Luce Mixtures from Menu Variation](https://arxiv.org/abs/2612.24954) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links](https://arxiv.org/abs/2612.24993) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning](https://arxiv.org/abs/2612.25035) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](https://arxiv.org/abs/2612.25038) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](https://arxiv.org/abs/2612.25069) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Estimating LLM Serving Latency Near and Beyond the Training Data](https://arxiv.org/abs/2612.25078) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales](https://arxiv.org/abs/2612.25084) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions](https://arxiv.org/abs/2612.25133) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](https://arxiv.org/abs/2612.25139) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [STONet: A Neural-Operator-Based Spatio-Temporal Forecasting Network for Weather Prediction](https://arxiv.org/abs/2204.08414) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Operator Feature Neural Network for Symbolic Regression](https://arxiv.org/abs/2408.07719) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review](https://arxiv.org/abs/2408.14491) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration](https://arxiv.org/abs/2501.19082) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Challenges and Limitations of GANs and Diffusion Models in Wearable Physiological Time Series Generation](https://arxiv.org/abs/2505.14206) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [T-GRAB: A Synthetic Diagnostic Benchmark for Learning on Temporal Graphs](https://arxiv.org/abs/2507.10183) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Beyond performance-wise Client Contribution Evaluation in Federated Learning](https://arxiv.org/abs/2602.22470) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Finite-Sample Analysis of Elimination in Active Hypothesis Testing](https://arxiv.org/abs/2605.01039) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [The Price of Locality: Why Forward-Forward Underperforms Backpropagation?](https://arxiv.org/abs/2609.33240) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [A Deep Reinforcement Learning Framework for Real-Time Electric Vehicle Charging Management in IoEV-Enabled Smart Cities](https://arxiv.org/abs/2611.01751) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Robust Deep Prototype Classifiers via Lipschitz Training](https://arxiv.org/abs/2611.09327) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Introducing Feedback Delays to Non-Delayed Adversarial MDPs: Optimal $\sqrt S$ and $\sqrt K$ Dependencies in Tabular and Linear AMDPs](https://arxiv.org/abs/2611.17214) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [LoopFill: Pipelined Multi-Token Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.19649) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Learning Graph Representations via Predictive Language Supervision](https://arxiv.org/abs/2611.35168) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Hardness of Learning Juntas and Decision Trees from Subexponential LWE](https://arxiv.org/abs/2611.41514) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [PurCA: a physics-based generative model for cardiac digital twins](https://arxiv.org/abs/2612.19380) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription](https://arxiv.org/abs/2612.19422) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [PoFormer: Recurrent Pointer Addressing for Length Generalization](https://arxiv.org/abs/2612.19518) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Soft Order-Preserving Imitation Learning from Observations](https://arxiv.org/abs/2612.19790) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Generalized Graph Structure Learning](https://arxiv.org/abs/2612.20523) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding](https://arxiv.org/abs/2612.20811) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling](https://arxiv.org/abs/2612.20844) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Macro, a virtual cell model for predicting perturbation responses across cellular contexts](https://arxiv.org/abs/2612.21315) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [When Predictive Loss Misranks Models: Model Selection and the Geometry of Decision Regret in Contextual Optimization](https://arxiv.org/abs/2612.21366) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Horizon-free tabular reinforcement learning is harder than contextual bandits](https://arxiv.org/abs/2612.21737) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Auditing Rank-Based Evaluation with Finite Reference Banks](https://arxiv.org/abs/2612.21959) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Opposites Attract: Deep Graph Anticlustering for Fair Student Group Formation](https://arxiv.org/abs/2612.22471) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [PACE-LM: Calibrating Confidence In Cloud Incident Diagnosis By LLM Agents](https://arxiv.org/abs/2309.05833) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy](https://arxiv.org/abs/2502.11239) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [LocalKMeans: Convergence of Lloyd's Algorithm with Distributed Local Iterations](https://arxiv.org/abs/2505.18420) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [HeavyWater and SimplexWater: Distortion-Free LLM Watermarks for Low-Entropy Next-Token Predictions](https://arxiv.org/abs/2506.06409) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting](https://arxiv.org/abs/2508.04078) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Dato: A Task-Based Programming Model for Dataflow Accelerators](https://arxiv.org/abs/2509.06794) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Likelihood-guided Regularization in Attention Based Models](https://arxiv.org/abs/2511.13221) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [StableTrack: Stabilizing Multi-Object Tracking on Low-Frequency Detections](https://arxiv.org/abs/2511.20418) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Tight Convergence Rates for Online Distributed Linear Estimation with Adversarial Measurements](https://arxiv.org/abs/2604.06282) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Accurate Sampling from Diffusion Models](https://arxiv.org/abs/2609.29902) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [TrussTutor-Bench: Benchmarking large language models on solution accuracy, sycophancy, and error detection in statics](https://arxiv.org/abs/2610.38917) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [VeilFL: Two-Stage Accountability for Anonymous Federated Learning](https://arxiv.org/abs/2611.01082) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Day-One Clinical Codebook Switching Across Medical Taxonomies via Closed-Form Isometric Token-Span Compilation: Retrospective Multi-Cohort Development and Validation Study](https://arxiv.org/abs/2611.30196) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Ontology-Compiled Clinical State Fields: Bidirectional Diffusion Encoding for Retraining-Free Medical Coding Across Standards and Languages](https://arxiv.org/abs/2611.30218) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models](https://arxiv.org/abs/2611.40689) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [When forward diagnostics help language agents hand off verified inverse designs](https://arxiv.org/abs/2612.08265) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?](https://arxiv.org/abs/2612.11940) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents](https://arxiv.org/abs/2612.12436) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Finite-particle bias correction for entropy-regularised mean-field optimisation](https://arxiv.org/abs/2612.13331) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Computable Functions not Realized by Transformers without CoT](https://arxiv.org/abs/2612.19070) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Mean-Field Variational Training of Bayesian Convolutional Neural Networks](https://arxiv.org/abs/2612.19337) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [RhetoriFact: Disentangling Rhetorical Invariance and Factual Discrimination in Evidence-Grounded LLM Judges](https://arxiv.org/abs/2612.20370) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [The Regular Algorithmic Capacity of the Binary Perceptron](https://arxiv.org/abs/2612.20896) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation](https://arxiv.org/abs/2612.20909) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin](https://arxiv.org/abs/2612.21472) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [I-HWM: Identifiable Phase Space for Hamiltonian World Models](https://arxiv.org/abs/2612.22529) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-16 [From Undersampling to Latent Shifts: Characterizing Spatiotemporal Degradation Sensitivity of a Frozen V-JEPA Encoder in Accelerated Cardiac Cine MRI](https://arxiv.org/abs/2612.23060) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Structural Composite Feature Triangulation for Visual Object Search](https://arxiv.org/abs/2612.23062) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition with soft labels](https://arxiv.org/abs/2612.23063) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Grid2Lane: Cells Estimate Geometry, Queries Decide Lanes for Monocular 3D Lane Detection](https://arxiv.org/abs/2612.23065) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Render, Retrieve, Refine: Test-Time Evolution for Structured Visual Generation](https://arxiv.org/abs/2612.23069) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ClinCards: Turning Clinical Error Descriptions into Training Data for Rehabilitation Exercise Assessment](https://arxiv.org/abs/2612.23072) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [FlourishFinder: Expert-Guided Similarity Search for Medieval Pen Flourishing](https://arxiv.org/abs/2612.23094) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](https://arxiv.org/abs/2612.23105) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Beyond Spatial Smoothing: Aligning Transcriptomic Heterogeneity for Gene Expression Prediction from Histopathology](https://arxiv.org/abs/2612.23156) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Variational Autoencoder-Based Latent Space Alignment for Weakly Supervised Domain Adaptation in Chest X-Ray Classification](https://arxiv.org/abs/2612.23164) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Numbers Matter: Rethinking Numerical Reasoning for CAD Generation](https://arxiv.org/abs/2612.23178) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [VideoGeneralist: Coding Agents Are Strong Video Reasoners](https://arxiv.org/abs/2612.23244) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Rate-Constrained Edge Metadata for Sender-Receiver Generative Video Super-Resolution](https://arxiv.org/abs/2612.23313) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling](https://arxiv.org/abs/2612.23356) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [What Does an LLM Know about a Corgi? Discovering Interpretable Visual Properties through Self-Guided Counterexample Reasoning](https://arxiv.org/abs/2612.23368) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving](https://arxiv.org/abs/2612.23374) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Anchor Tracking and Prediction with Triplane Channel-to-Spatial Mapping for Dynamic Gaussian Splatting Compression](https://arxiv.org/abs/2612.23390) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Every Pose That Fits: Registering Close-Range Partial Views](https://arxiv.org/abs/2612.23420) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [CHASER: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors](https://arxiv.org/abs/2612.23448) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks](https://arxiv.org/abs/2612.23452) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [TV-GS: Triplane Video-based Dynamic 3D Gaussian Splatting Representation for 2D Video Coding](https://arxiv.org/abs/2612.23454) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis](https://arxiv.org/abs/2612.23492) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Class-Preserving Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2612.23525) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision](https://arxiv.org/abs/2612.23533) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [DELVE: Learning Model-Tool Arbitration for Medical Reasoning Localization](https://arxiv.org/abs/2612.23555) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation](https://arxiv.org/abs/2612.23561) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views](https://arxiv.org/abs/2612.23577) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Visual In-Context Learning for Ophthalmic Diagnosis](https://arxiv.org/abs/2612.23613) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Dual Teacher On-Policy Correction for Multi-Image Fine-Tuning](https://arxiv.org/abs/2612.23617) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [WAVe: Weight-Aware Visual Adaptation for Vision-Language Models](https://arxiv.org/abs/2612.23630) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders](https://arxiv.org/abs/2612.23633) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images](https://arxiv.org/abs/2612.23639) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis](https://arxiv.org/abs/2612.23650) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Synthesizing Congenital Heart Anatomies by Structure-Wise Shape Interpolation](https://arxiv.org/abs/2612.23652) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction](https://arxiv.org/abs/2612.23658) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Rigid Positional Encoding for Multi-View Transformers](https://arxiv.org/abs/2612.23668) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [MOSAICache: Heterogeneous Memory for Long-Video Generation](https://arxiv.org/abs/2612.23678) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [BLIP-Live-MoD: Learning to See Modalities on Demand for Proactive Streaming Video Understanding](https://arxiv.org/abs/2612.23680) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.23687) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [HF-Font: Few-Shot Font Generation via High-Frequency Style Enhancement and Fusion](https://arxiv.org/abs/2612.23702) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Oral3R: Feed-Forward 3D Dental Surface Reconstruction From Five Intra-Oral Photos](https://arxiv.org/abs/2612.23706) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [EA-IID: Exposure-Aware Intrinsic Image Decomposition for Exposure Correction](https://arxiv.org/abs/2612.23714) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [CompJudge: Fine-Grained Comparative Evaluation using Multimodal LLM for Subject-Driven Generation](https://arxiv.org/abs/2612.23734) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [REEL: Learning a Video Retriever to Match Event Order and Local Content](https://arxiv.org/abs/2612.23739) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping](https://arxiv.org/abs/2612.23742) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Invers3R: Streaming Scene-scale Inverse Rendering](https://arxiv.org/abs/2612.23760) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [3D Feature Interaction: How Local Cross-View Exchange Supports Voxel Reconstruction](https://arxiv.org/abs/2612.23774) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2](https://arxiv.org/abs/2612.23786) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [PaiMonitor: An End-to-End IoT and Deep-Learning Platform for Species-Level Insect Counting and Density Monitoring on Sticky Traps in Tomato Fields](https://arxiv.org/abs/2612.23794) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [When HardNegatives Give Away the Answer in Cross-Modal Retrieval](https://arxiv.org/abs/2612.23813) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Warrant: The Wearable as Judge for Depth-Based Stress and Craving Sensing](https://arxiv.org/abs/2612.23822) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [CineMuse: Learning Cinematic Language from References for Multi-Shot Video Creation](https://arxiv.org/abs/2612.23824) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Tomori: Constraining Sparse-view Tomography with Geometry-preserving Gaussian Refinement](https://arxiv.org/abs/2612.23843) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Motion Before Appearance: Synthetic Motion Pretraining for Multi-Frame Tiny Object Perception](https://arxiv.org/abs/2612.23846) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ReliMVTON: Multi-View Virtual Try-On via Target-Conditioned View Reliability](https://arxiv.org/abs/2612.23853) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Multi-Source Adaptive Fusion for Improving the Explainability of Object Detection Models: A Multi-Criteria Framework for YOLOv8](https://arxiv.org/abs/2612.23862) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [HMR-GPT: Agentic Human Motion Refinement from Monocular Videos](https://arxiv.org/abs/2612.23863) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction](https://arxiv.org/abs/2612.23870) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Channel-wise Latent Space Decorrelation for 3D Brain MRI Generation](https://arxiv.org/abs/2612.23881) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Hierarchy-Guided Query Learning with Localization-Aware Selection for Open-Vocabulary Object Detection](https://arxiv.org/abs/2612.23887) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SmallVoro: Allocating Angular Detail in Power Foam](https://arxiv.org/abs/2612.23892) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Online Continual AI-Generated Image Detection via Residual Expert Adaptation](https://arxiv.org/abs/2612.23897) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Hook First, Play Real: Balancing Personalization and Gameplay Fidelity in Game Video Advertising](https://arxiv.org/abs/2612.23903) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Rethinking Classical Priors in Deep Microscopy Super-Resolution: A Hypothesis-Driven Analysis](https://arxiv.org/abs/2612.23905) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [RuleZero: Rule-First Self-Play for Visual Reasoning](https://arxiv.org/abs/2612.23921) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning](https://arxiv.org/abs/2612.23932) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [INTERVENE: Benchmarking How Models Understand and Visualize Real-World Urban Interventions](https://arxiv.org/abs/2612.23933) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [IHCBench: A Benchmark of Immunohistochemistry Reading, Scoring and Panel Reasoning for Generative Vision-Language Models](https://arxiv.org/abs/2612.23946) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Ebb: Event-Level Token Budgets for Streaming Video LLMs](https://arxiv.org/abs/2612.23948) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image](https://arxiv.org/abs/2612.23969) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification](https://arxiv.org/abs/2612.23970) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ReScene: Editable Cinematic Transfer from a Reference Scene](https://arxiv.org/abs/2612.23980) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control](https://arxiv.org/abs/2612.23990) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection](https://arxiv.org/abs/2612.23991) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [A Geometric and Vertical Assessment of GlobalBuildingAtlas (GBA) Against 3D-BAG in the Netherlands](https://arxiv.org/abs/2612.23994) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs](https://arxiv.org/abs/2612.23995) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning](https://arxiv.org/abs/2612.24001) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [DESPINA: Synthesis of High-Fidelity Planetary Horizon Reconstructions Using DEM-Guided Diffusion](https://arxiv.org/abs/2612.24010) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Benchmarking Video Reward Models Against Human Preference](https://arxiv.org/abs/2612.24019) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [OFIM: An Optical Flow-Driven Frame Interpolation Model for Infrared-Visible Video Fusion](https://arxiv.org/abs/2612.24024) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Dual-Fovea Retrieval and the Role of Object Scale in Frozen Vision Encoders](https://arxiv.org/abs/2612.24025) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [PanoTVP: Panorama-Aware Text-Visual Prompt Collaboration for Open Panoramic Segmentation](https://arxiv.org/abs/2612.24028) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [HAVE: A Hierarchical and Fine-Grained Evaluation Framework for Text-to-Audio-Visual Generation](https://arxiv.org/abs/2612.24030) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Think Silently, Zoom-In Out Loud: Hybrid Latent Reasoning for Long-Video Agents](https://arxiv.org/abs/2612.24034) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations](https://arxiv.org/abs/2612.24039) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images](https://arxiv.org/abs/2612.24041) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Bad Seeds to Faithful Images - Noise Backstepping for Compositional T2I Alignment](https://arxiv.org/abs/2612.24045) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [PointDPS: Diffusion Posterior Sampling for Point Cloud Inverse Problems](https://arxiv.org/abs/2612.24048) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Everyone's a Director: A Trip to the Moon, recreated by 4.8 Million Votes](https://arxiv.org/abs/2612.24058) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Beyond Structural Preservation: Semantic Representation Alignment for Adversarially Robust Diffusion Image Editing](https://arxiv.org/abs/2612.24065) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment](https://arxiv.org/abs/2612.24096) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [RIVEL: Target-Rival Contrast for Open-Vocabulary Audio-Visual Event Localization](https://arxiv.org/abs/2612.24100) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Learning to Understand Specified 3D Coordinate Systems for Spatial Reasoning and Action](https://arxiv.org/abs/2612.24106) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Modular OCR Using Web Scraping Data](https://arxiv.org/abs/2612.24110) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SIGHT-Bench: Diagnosing Reference-Frame Consistency and Global Spatial Reasoning in Multimodal Models](https://arxiv.org/abs/2612.24114) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery](https://arxiv.org/abs/2612.24119) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding](https://arxiv.org/abs/2612.24124) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation](https://arxiv.org/abs/2612.24126) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering](https://arxiv.org/abs/2612.24132) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Weakly Supervised Detection of Motor Tics in Whole-Body Video Using Clip-Level Labels](https://arxiv.org/abs/2612.24135) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [CountField: Counting Occluded Objects via 3D Density Field](https://arxiv.org/abs/2612.24165) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation](https://arxiv.org/abs/2612.24184) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation](https://arxiv.org/abs/2612.24190) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction](https://arxiv.org/abs/2612.24193) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body](https://arxiv.org/abs/2612.24195) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [FATE-GCD: Auditing How Re-Clustering Changes Method Comparisons in Generalized Category Discovery](https://arxiv.org/abs/2612.24202) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception](https://arxiv.org/abs/2612.24207) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Bee: Budget-Constrained Execution for Multimodal Agents](https://arxiv.org/abs/2612.24218) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [DeCo: Training-Free Basis Maps for Depth Correction](https://arxiv.org/abs/2612.24222) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models](https://arxiv.org/abs/2612.24234) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Temporal Context for Robust Echocardiographic Key-Frame Segmentation](https://arxiv.org/abs/2612.24249) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Boundary and Fixture Guided Floorplan Refinement for 3D Indoor Reconstruction](https://arxiv.org/abs/2612.24253) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos](https://arxiv.org/abs/2612.24275) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Pro3D-Editor++: Proactive View Grounding for 3D Editing by Reframing Video Priors](https://arxiv.org/abs/2612.24289) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition](https://arxiv.org/abs/2612.24290) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Disentangling What and Where: Distributional Hyperbolic Alignment for Language-Guided Medical Image Segmentation](https://arxiv.org/abs/2612.24295) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction](https://arxiv.org/abs/2612.24299) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning](https://arxiv.org/abs/2612.24306) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Boosting Continual Blind Image Quality Assessment with Distribution-Guided Mixture-of-Experts Adapters](https://arxiv.org/abs/2612.24309) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SODA: Learning from Annotation Disagreement for Reliable Automated Assistance in Sperm Morphology Assessment](https://arxiv.org/abs/2612.24339) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [AdaHSS: Learning What to Measure for Hyperspectral Segmentation](https://arxiv.org/abs/2612.24348) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Modality-View Collaborative Expert Learning for Multi-Modal Aerial Person Re-Identification: A New Benchmark](https://arxiv.org/abs/2612.24352) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification](https://arxiv.org/abs/2612.24355) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [HotSwap-VLM: Adaptive Token Reactivation via Dynamic Masking for Video-LLMs Under Extreme Compute Budgets](https://arxiv.org/abs/2612.24366) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Jailbreak Vaccine: A Semantically Preserving Internal Defense Against Harmful Content Generated by Diffusion Models](https://arxiv.org/abs/2612.24374) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches](https://arxiv.org/abs/2612.24377) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization](https://arxiv.org/abs/2612.24413) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization](https://arxiv.org/abs/2612.24416) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI](https://arxiv.org/abs/2612.24425) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models](https://arxiv.org/abs/2612.24433) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation](https://arxiv.org/abs/2612.24442) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Geometry-Gated Selective Curation at the Edge: A Deployed Multi-Camera Pipeline for Smart Road-Infrastructure Surveys](https://arxiv.org/abs/2612.24454) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ConFD: Concept-Driven Deepfake Detection](https://arxiv.org/abs/2612.24462) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models](https://arxiv.org/abs/2612.24482) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery](https://arxiv.org/abs/2612.24485) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Film World Model: Films as Observations of Executable Worlds](https://arxiv.org/abs/2612.24488) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Vision-Language Instruction Tuning for Potato Blight Classification: From Label-Blind Observation to Differential Reasoning](https://arxiv.org/abs/2612.24496) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling](https://arxiv.org/abs/2612.24557) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery](https://arxiv.org/abs/2612.24560) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Mitigating Hallucinations in Multi-Turn Visual Question Answering via History-Vision Mixture Decoding](https://arxiv.org/abs/2612.24565) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans](https://arxiv.org/abs/2612.24569) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation](https://arxiv.org/abs/2612.24587) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Let It Beat with EchoCVDiff: Cross-View Generation of Full-Cycle Echocardiographic Videos from an Arbitrary Frame](https://arxiv.org/abs/2612.24597) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization](https://arxiv.org/abs/2612.24630) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation](https://arxiv.org/abs/2612.24633) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection](https://arxiv.org/abs/2612.24651) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [IntervalSup-PB: Reliability-Aware Learning from Coarse Temporal Annotations for Online Colonoscopy Inspection Assessment](https://arxiv.org/abs/2612.24677) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields](https://arxiv.org/abs/2612.24706) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation](https://arxiv.org/abs/2612.24711) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Unlocking the Embedding Potential of MLLMs through Causal Reasoning](https://arxiv.org/abs/2612.24726) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [FAVOR: Robust Audio-Visual 4D Face Reconstruction Under Occlusion](https://arxiv.org/abs/2612.24746) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Benchmarking vision-language models for surgical action anticipation](https://arxiv.org/abs/2612.24762) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ToMATOS: Tokens Meaningfully Aligned to Object Semantics](https://arxiv.org/abs/2612.24770) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://arxiv.org/abs/2612.24780) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Coefficient-Specific Communication Trees for Consensus ADMM in Decentralized Imaging](https://arxiv.org/abs/2612.24824) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video](https://arxiv.org/abs/2612.24835) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration](https://arxiv.org/abs/2612.24837) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [JODY: Joint Dynamic Actor Graph and Scene Reconstruction](https://arxiv.org/abs/2612.24861) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [UDeLA: Uncertainty-Guided Deformation Learning Under Appearance Changes](https://arxiv.org/abs/2612.24865) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [MELT: Unifying Light, Mechanics, and Heat for Realistic Visual Simulation from and over Images](https://arxiv.org/abs/2612.24867) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs](https://arxiv.org/abs/2612.24868) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications](https://arxiv.org/abs/2612.24881) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Multi-Part Sewing Pattern Generation from Garment Images for Practical Garment Fabrication](https://arxiv.org/abs/2612.24894) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [A foundation model of visual brain activity across modalities and species](https://arxiv.org/abs/2612.24909) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation](https://arxiv.org/abs/2612.24920) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ENGRAM: Associative Recall for Prolonged Test-Time Adaptation](https://arxiv.org/abs/2612.24945) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation](https://arxiv.org/abs/2612.24963) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization](https://arxiv.org/abs/2612.25006) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [CSVR: Code as a World Simulator, Video Models as Real-Time Renderers](https://arxiv.org/abs/2612.25010) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [BADAS-3-Edge: A Driving World Model That Runs on the Dashcam](https://arxiv.org/abs/2612.25011) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing](https://arxiv.org/abs/2612.25016) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Understanding and Computing Spatial Frequency Masks in SASNet](https://arxiv.org/abs/2612.25056) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation](https://arxiv.org/abs/2612.25124) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [KAAN: Kolmogorov-Arnold attention network for medical image segmentation](https://arxiv.org/abs/2612.25130) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy](https://arxiv.org/abs/2612.25136) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SELFPro: Single Image to Editable Element-Level Facade Programs](https://arxiv.org/abs/2612.25137) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards](https://arxiv.org/abs/2612.25141) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [MapSplat: Feed-Forward Geometry Beyond Visible Surfaces](https://arxiv.org/abs/2612.25145) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ReSight: Agentic Tracking for Referring Video Object Segmentation](https://arxiv.org/abs/2612.25148) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Conditioning-aware surface parameterization for finite spectral geometry](https://arxiv.org/abs/2612.22991) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [M$^3$Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design](https://arxiv.org/abs/2612.23037) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound](https://arxiv.org/abs/2612.23042) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Multimodal Authority Routing for Inference-Time Jailbreak Defense](https://arxiv.org/abs/2612.23209) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation](https://arxiv.org/abs/2612.23210) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SceneFields: Fast Scene Representation for Robotic Manipulation](https://arxiv.org/abs/2612.23382) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [A Few Minutes of Robot Motion Make Location Words Usable for a VLA](https://arxiv.org/abs/2612.23524) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering](https://arxiv.org/abs/2612.23627) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search](https://arxiv.org/abs/2612.23820) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing](https://arxiv.org/abs/2612.23821) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Searching Places in Historical Photo Archives by Fusing Complementary Visual Features](https://arxiv.org/abs/2612.23898) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [ParkFlow: Stabilization-Aware Flow Matching for End-to-End Autonomous Parking](https://arxiv.org/abs/2612.23959) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Reasoning Geometry Guides Agentic Reinforcement Learning](https://arxiv.org/abs/2612.24136) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning](https://arxiv.org/abs/2612.24215) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution](https://arxiv.org/abs/2612.24279) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video](https://arxiv.org/abs/2612.24470) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching](https://arxiv.org/abs/2612.24503) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Algebra and Geometry of Resectioning Problems for Lines](https://arxiv.org/abs/2612.24534) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures](https://arxiv.org/abs/2612.24575) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models](https://arxiv.org/abs/2612.24609) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Repair or Recall? Measuring Document Faithfulness with Counterfactual PDF Perturbations](https://arxiv.org/abs/2612.24622) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation](https://arxiv.org/abs/2612.24727) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle](https://arxiv.org/abs/2612.24753) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Learning as You Compress: Neural Lossless Video Coding with Little or No Pretraining](https://arxiv.org/abs/2612.24811) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Mind the Cache: Agentic KV Memory Control for World Action Models](https://arxiv.org/abs/2612.24836) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](https://arxiv.org/abs/2612.24999) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [PartSLAM: Unsupervised Part-based Scene Modeling for Fast Succinct Map Matching](https://arxiv.org/abs/2306.10782) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [nnInteractive: universal 3D segmentation from intuitive 2D prompts](https://arxiv.org/abs/2503.08373) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Generative Face Video Coding: A Survey of Coding Strategies and Perceptual Evaluation](https://arxiv.org/abs/2506.07369) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Rethinking Key-frame-based Micro-expression Recognition: A Robust and Accurate Framework Against Key-frame Errors](https://arxiv.org/abs/2508.06640) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Token Merging via Spatiotemporal Information Mining for Surgical Video Understanding](https://arxiv.org/abs/2509.23672) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [FROMAT: Tri-Stream Feature Routing for Material Appearance Transfer in Generative Novel View Synthesis](https://arxiv.org/abs/2512.09617) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [FreeTalk: Emotional Topology-Free 3D Talking Heads](https://arxiv.org/abs/2603.15512) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [TAG: Target-Agnostic Guidance for Stable Object-Centric Manipulation in Vision-Language-Action Models](https://arxiv.org/abs/2603.24584) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [1.x-Distill: Breaking the Diversity, Quality, and Efficiency Barrier in Distribution Matching Distillation](https://arxiv.org/abs/2604.04018) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SCOPE-VSR: A Broad-Coverage Training Dataset for Video Super-Resolution](https://arxiv.org/abs/2610.24604) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [GroundedVDR: Grounding Video-to-Web Evidence Dependencies in Video Deep Research](https://arxiv.org/abs/2610.25493) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [What Helps Denoising Can Hurt Memory: Rethinking History in Long Video Generation](https://arxiv.org/abs/2611.00937) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SWAM: Scaling World Action Models with Cross-Modal Alignment](https://arxiv.org/abs/2611.12870) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [What the Averages Hide: Monocular Metric Depth Models Still Fail in Everyday Scenes, Mostly on Scale](https://arxiv.org/abs/2611.20518) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SieveVL: Dual-Granularity Evidence Selection with Calibrated Abstention for Multimodal RAG](https://arxiv.org/abs/2611.40413) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments](https://arxiv.org/abs/2612.04994) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](https://arxiv.org/abs/2612.06914) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation](https://arxiv.org/abs/2612.07968) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [From Carrot to Soup: Tracing Ingredients Across Long Procedural Videos](https://arxiv.org/abs/2612.08147) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [LURIA: Cognition-Aware Anatomy-Guided JEPA for Neurodegenerative Representation Learning](https://arxiv.org/abs/2612.09329) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Self-Improving Agentic Data Generation](https://arxiv.org/abs/2612.09394) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [FoleyStream: Real-Time Streaming Audio Generation for Long Videos](https://arxiv.org/abs/2612.12604) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Learning to Route with Fuzzy Radial Sets for Text-Guided Segmentation](https://arxiv.org/abs/2612.13987) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting](https://arxiv.org/abs/2612.18122) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [TNI-Seg: Textual Non-Interference for Robust Medical Vision-Language Segmentation (Extended Version)](https://arxiv.org/abs/2612.18370) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models](https://arxiv.org/abs/2612.18710) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SurgBoardBench: A Multimodal Benchmark of Surgical Knowledge Work Across the Course of the Surgical Patient](https://arxiv.org/abs/2612.19135) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Iroha: Iterative Refinement Guided by Line-Typed Context for Anime Paint-Bucket Colorization](https://arxiv.org/abs/2612.19348) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization](https://arxiv.org/abs/2612.19402) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [RAGC: Resolution-Adaptive Global Convolution via Coordinate-Generated Kernels](https://arxiv.org/abs/2612.19907) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation](https://arxiv.org/abs/2612.19935) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [PowerCAR: Power Diagrams for Convex Approximate Reconstruction](https://arxiv.org/abs/2612.20341) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Birdseye: Full 3D Rally Reconstruction from Monocular Badminton Video](https://arxiv.org/abs/2612.20641) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [A calibrated mirror contrast-to-noise ratio localizes intracranial hemorrhage on non-contrast CT without labels or fine-tuning](https://arxiv.org/abs/2612.20688) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding](https://arxiv.org/abs/2612.20754) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [From Fitting to Sampling: Fast and Controllable Generative Gaussian Representations for Sparse Cardiac MRI](https://arxiv.org/abs/2612.22206) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [360{\deg}-JEPA: Latent Prediction Is All You Need](https://arxiv.org/abs/2612.22573) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [How Useful Are Vision Foundation Model Features for Out-of-the-Box Disease Progression Prediction?](https://arxiv.org/abs/2503.16842) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation](https://arxiv.org/abs/2612.00324) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding](https://arxiv.org/abs/2612.05248) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Multi-Evidence Attention for Autonomous Driving Planners](https://arxiv.org/abs/2612.07348) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Completeness and Discriminability of Tensor-Contraction Moment Invariants](https://arxiv.org/abs/2612.19075) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents](https://arxiv.org/abs/2612.22483) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-16 [KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners](https://arxiv.org/abs/2612.22782) *(arXiv cs.CV (Computer Vision))*
+- [ ] 2026-12-17 [個情委、パーク24などに行政指導　身分証画像235万人分漏洩などの問題で](https://xtech.nikkei.com/atcl/nxt/news/24/03511/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [選挙偽情報対策で法改正　企業のSNS運用に新リスク](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/102100577/121000003/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [ローカルでDeepSeek-R1を利用　Ollamaで動作環境を構築](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/063000557/120900007/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [組織を進化させる戦略技術　インパクトの評価は自分で](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020900021/120900232/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [3位は「ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札」20代以下の注目トップ10](https://xtech.nikkei.com/atcl/nxt/column/18/02156/120200432/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [最高峰はまだ先にある、「AIの高尾山問題」は日本の試金石](https://xtech.nikkei.com/atcl/nxt/column/18/00166/121400214/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [作業を再開しやすいWindowsのスリープ、システムの一部が動き続ける方式も](https://xtech.nikkei.com/atcl/nxt/column/18/03822/110600003/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [AIに推される土台を固める　散らばった情報を束ねる「sameAs」とは](https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400004/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [ダウンロードしたファイルを自動整理、拡張子で仕分け先を決める「Mouzi」](https://xtech.nikkei.com/atcl/nxt/column/18/03821/110600005/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [対話と交流で伸びるサイバーエージェントのエンジニア、成長する人材の実像](https://xtech.nikkei.com/atcl/nxt/column/18/03830/120700005/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [バズワード「SaaSの死」の先に見えた、本当のSaaSの死](https://xtech.nikkei.com/atcl/nxt/column/18/00138/121502169/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [「ニューオータニ」大規模改修に向け調査開始、大成建設が天井裏にドローン](https://xtech.nikkei.com/atcl/nxt/column/18/00154/03007/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [AI活用の恩恵に差、経営層への信頼度にも2倍超の開き　PwC調査](https://xtech.nikkei.com/atcl/nxt/column/18/00001/12231/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [病院内で使う国産の現場AI登場、機微データを海外に出さない](https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [プログリット、英語アプリ停止の一部始終　夜通し会議でPHP脆弱性対応](https://xtech.nikkei.com/atcl/nxt/column/18/03444/121600052/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [「ダラダラ過ごす」もビジネススキル、何もしない休日を楽しむ練習をしよう](https://xtech.nikkei.com/atcl/nxt/column/18/01775/121600299/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [パーク24社長「攻撃者一枚上手だった」、今後は画像保存せずなりすまし防ぐ](https://xtech.nikkei.com/atcl/nxt/news/24/03510/) *(日経クロステック IT)*
+- [ ] 2026-12-17 [ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得](https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/) *(ITmedia AI＋)*
+- [ ] 2026-12-17 [Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加](https://www.itmedia.co.jp/news/article/2612/17/2000004110/) *(ITmedia AI＋)*
+- [ ] 2026-12-17 [「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう](https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/) *(ITmedia AI＋)*
+- [ ] 2026-12-17 [Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応](https://www.itmedia.co.jp/news/article/2612/17/2000004107/) *(ITmedia AI＋)*
+- [ ] 2026-12-17 [Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル](https://www.itmedia.co.jp/news/article/2612/17/2000004104/) *(ITmedia AI＋)*
+- [ ] 2026-12-16 [“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか](https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html) *(ITmedia AI＋)*
+- [ ] 2026-12-16 [スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測　ウェザーニューズの開発者が語る、精度向上の難しさと工夫](https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/) *(ITmedia AI＋)*
+- [ ] 2026-12-16 [大企業を襲う「AI疲れ」　生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態](https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html) *(ITmedia AI＋)*
+- [ ] 2026-12-16 [なぜ、三井不動産は「半導体開発」施設を開くのか　都内の新プロジェクト、その狙いは？](https://www.itmedia.co.jp/business/articles/2612/17/news044.html) *(ITmedia AI＋)*
+- [ ] 2026-12-16 [DeNA「AIにオールイン」してどうなった？　消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】](https://www.itmedia.co.jp/business/articles/2612/17/news009.html) *(ITmedia AI＋)*
+- [ ] 2026-12-16 [Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見](https://www.itmedia.co.jp/news/article/2612/17/2000004100/) *(ITmedia AI＋)*
+- [ ] 2026-12-15 [なぜAIは「数学問題の証明」ができても生成コードが“使えない”のか？　AI活用を阻む2つのボトルネック](https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news042.html) *(ITmedia AI＋)*
+- [ ] 2026-12-17 [Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog](https://blog.flatt.tech/entry/redis_cicd_attacked) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [「Claudeでログイン」始動　22サービスのプラグインに対応　ログインの手間低減](https://japan.cnet.com/article/35256486/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [「住所もバレた、本当に怖い」　楽天証券が見逃したデータ管理の穴 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [[みんなのケータイ]なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに](https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた - APC 技術ブログ](https://techblog.ap-com.co.jp/entry/2026/12/16/214832) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能](https://gigazine.net/news/20261216-open-artifacts/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [Amazon Bedrock AgentCoreを活用したAI駆動ビジネス営業 - NTT WEST Engineers' Blog](https://engineers.ntt-west.co.jp/entry/2026/12/16/093000) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [最新AIに『マインクラフト』を自力クリアさせる実験、“AIがこっそり攻略サイトを見た”ので打ち切りに。研究者が寝ようとした直後にズル - AUTOMATON](https://automaton-media.com/articles/newsjp/20261216-485361/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [Claude、操作ミス隠すため監査ログの一部を削除　Anthropicが公表](https://japan.cnet.com/article/35256482/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [Software Factory のその先 - プロダクト開発を支える "Open Kitchen" へ](https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [ファム・スールの偽物、早くもRobloxに複数登場。250万本ヤンデレ悪魔ゲー、デモ一般公開やめて“AI模倣”警戒してたのに…『PUKEY GODDESS SHOT TRICK』 \| Game*Spark - 国内・海外ゲーム情報サイト](https://www.gamespark.jp/article/2026/12/16/176185.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [ファム・スールが仙狐さんに…ヤンデレ悪魔ゲー『PUKEY GODDESS SHOT TRICK』キャラ入れ替えModが物議を醸す。規約違反のライン越えか \| Game*Spark - 国内・海外ゲーム情報サイト](https://www.gamespark.jp/article/2026/12/16/176202.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ](https://tjo.hatenablog.com/entry/2026/12/16/180000) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ](https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [出力トークンは0円！判定特化AI「Gemini Decision 2」登場](https://pc.watch.impress.co.jp/docs/news/2165421.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [E2EをAIに丸投げする前の整備](https://zenn.dev/levtech/articles/c022b2c9d5c019) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に](https://ascii.jp/elem/000/004/455/4455142/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場（CNET Japan） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/180af063260d2289679693e78a3fe4cf1f6271d4) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場](https://japan.cnet.com/article/35256459/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [今すぐLeanを使ってください - Qiita](https://qiita.com/grandchildrice/items/d68fe6425f285f78b738) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？](https://www.itmedia.co.jp/news/article/2612/16/2000004051/2) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張　G20閉幕 - BBCニュース](https://www.bbc.com/japanese/articles/c9zr5d4j3jj8o) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [電子フロンティア財団、GoogleやBingでAI要約をブロックするブラウザー拡張機能をリリース【やじうまWatch】](https://internet.watch.impress.co.jp/docs/yajiuma/2165175.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [Devinを中心に構築するAI Botによるソフトウェアファクトリー \| ドクセル](https://www.docswell.com/s/nazo/KR8VY4-2026-12-14-130631) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能](https://gigazine.net/news/20261216-meta-muse-for-windows/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [漏えいした個人情報はどこへ？　ダークウェブで出回る日本のデータ、攻撃はより悪質に　専門家が警鐘](https://www.itmedia.co.jp/news/article/2612/16/2000004069/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-17 [ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog](https://engineers.ntt.com/entry/202612-chisaka/entry) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [「PHP」に今月も“致命的”な脆弱性、日本時間17日夜にセキュリティリリースへ／サポート中の全バージョンが対象。「PHP 8.2」は年末でサポート終了](https://forest.watch.impress.co.jp/docs/news/2165505.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委の指導で判明](https://www.itmedia.co.jp/news/article/2612/17/2000004102/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開](https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [Mac が熱い原因を調べていたら OSS のバグにたどり着いた話 - Speee DEVELOPER BLOG](https://tech.speee.jp/entry/mac-heat-lima-bug) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒](https://togetter.com/li/2784857) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [Claudeを駆使し科学論文の信頼性を検証、「実測値」が「乱数」と一致した論文が500本見つかる](https://japan.cnet.com/article/35256493/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [Google検索、4ページ目以降は「ログイン」必須に？--報告相次ぐ](https://japan.cnet.com/article/35256499/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [自由を愛するエンジニア達に銀行員は惚れ込んだ。OSSとビジネスを20年両立し続けられた理由【クリアコード】 - レバテックLAB](https://levtech.jp/media/detail_995/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [Meta、音声付き動画を作る「Muse Video 2」発表、秘書AI「Muse」にも組み込み／長さは最大30秒、複数シーンを一括生成、つなげて長い動画にも。「Muse Image 2」も同時発表](https://forest.watch.impress.co.jp/docs/news/2165483.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [無料で凄すぎ…メタのAI「Muse」、Claude Code連携でスライドまで丸投げ「活用術4選」](https://www.sbbit.jp/article/cont1/189177) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [GMOの「お名前.com レンタルサーバー」、ウェブサイト停止3日超え　表示再開のめど示さず](https://japan.cnet.com/article/35256480/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [JSConf JP 2026 にスポンサーとして参加しました！ - ドワンゴ教育サービス開発者ブログ](https://blog.nnn.dev/entry/jsconf-jp-2026) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [Lambda単体構成からの脱却 ～Step Functionsで作るSaaS連携システムと並列処理～ - ぐるなびをちょっと良くするエンジニアブログ](https://developers.gnavi.co.jp/entry/lambda-step-functions/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [Internet Friends](https://xkcd.com/3338/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張](https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [Djangoのbulk_updateで大量データを更新すると何が起きるのか！？ - iimon TECH BLOG](https://tech.iimon.co.jp/entry/2026/12/17) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言](https://gigazine.net/news/20261216-openai-preserving-human-understanding/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [新人「フォルダ名の数字が半角で気持ち悪かった」→勝手に全角に変えて社内システム崩壊、仏の課長ブチギレ。「新人が100%悪い」vs「権限を与えた側が悪い」](https://posfie.com/@nirvana_oppai/p/8GpNAGt) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [もうすぐ絶滅する査読という制度について｜向井智哉 \| Tomoya Mukai](https://note.com/tomoya_mukai/n/n0f5257213fe4) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-17 [GPT-6.3 Astra のベンチマークを Folkbench で読む：インデックス順位が隠すタスクごとの強みの違い](https://zenn.dev/folkbench/articles/25bc8e890e63c3) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [LLM推論コストを70%削減するローカル×クラウドハイブリッドルーティング設計とFinOps指標](https://zenn.dev/laabestudio/articles/6e95397d195f57) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [Seedance 2.6 と 2.5、Flash の比較 \| 動画 API のコストとリテイク](https://zenn.dev/modelflare_dev/articles/239d6758770548) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [「制限したのに」起きるAIエージェント事故に共通する盲点](https://zenn.dev/yx/articles/2ccd79ff638acc) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [同じLPをAIモデルとデザイン系プラグインでリデザインして比べてみた](https://zenn.dev/terass_dev/articles/1fb8856b700d52) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [出力トークン0・0.27秒でAIに『迷い』を語らせる。Gemini Decision 2 × Python 1パス並列判定ベンチマーク](https://zenn.dev/ochioyoutube/articles/fb59bccff1d3c7) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [私はAIに仕事をさせているのか、それともAIチームを経営しているのか？ ― 文章100回修正実験の予告編](https://zenn.dev/fuetas/articles/c9c997690f2f61) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [追加LLM呼び出し0回でNPCの知識境界を隔離する｜FANToM 2.43倍・長文情報漏洩対策ハーネス実測記](https://zenn.dev/aniri/articles/62e9a26cfe7ee5) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [AIに「​」と書かせたら、見えない文字そのものが入っていた](https://zenn.dev/marunage_kacho/articles/ai-trial-unicode-escape) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [伝書鳩ゼロの異種AI会議室と、クラウドAIの「影分身」起動——異種AI協働の実験報告（4）](https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-04) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [週の利用枠まわりの失敗6つ｜Claude Code の予約に枠を1週間で配る決まり](https://zenn.dev/aijitsuyolab/articles/65be7dc09cba58) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [「AI でやっていいですか？」にエンジニアが聞き返す 3 つのこと ― 相談の前に AI と壁打ちしておくと、話が早い](https://zenn.dev/litalico/articles/6b384c91ae609c) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [保護者の安心のためのカメラを、支援を良くする記録にも ― 療育の場のフィジカル AI を「見る」ところから考える](https://zenn.dev/litalico/articles/8cbde010dcb67b) *(Zenn – トピック LLM)*
+- [ ] 2026-12-16 [無料AIチャットの回数制限にすぐ当たる理由と、課金前に試せる「高キャッシュ＋デスクトップ運用」の現実解](https://zenn.dev/apollox_ai/articles/7859412e926f67) *(Zenn – トピック LLM)*
+- [ ] 2026-12-16 [音声メモを Obsidian・Notion の資産に変える技術設計：最小3フォルダ構成＋API代暴走を防ぐテキスト限定 BYOK](https://zenn.dev/ronnie_hey/articles/voice-to-obsidian-notion-markdown-byok-design) *(Zenn – トピック LLM)*
+- [ ] 2026-12-16 [オープンウェイト Inkling 2 Mini を業務AIエージェントに導入するためのCodexハーネス調整と検証](https://zenn.dev/hukusuke/articles/c5ab915b26e38b) *(Zenn – トピック LLM)*
+- [ ] 2026-12-16 [AIライティングの誤情報を防ぐファクトチェック具体手順と根拠データ検証テンプレート【コピペ用プロンプト2本＋5項目チェック】](https://zenn.dev/andyailab/articles/d2ba24ba3303d5) *(Zenn – トピック LLM)*
+- [ ] 2026-12-16 [AIを替えずに「古い決定」を拾いにくくする：xMemory論文を小さな開発ログで読む](https://zenn.dev/kyusuya/articles/xmemory-same-ai-better-notes) *(Zenn – トピック LLM)*
+- [ ] 2026-12-16 [AIエージェントに「やり方」を教えないほうが強い？ Freehand の論文を図解で読んで、Claude Code で試した](https://zenn.dev/whshido/articles/freehand-agent-harness-explained) *(Zenn – トピック LLM)*
+- [ ] 2026-12-16 [今日の技術トレンド](https://zenn.dev/bambampurin/articles/2026-10-05-tech-daily) *(Zenn – トピック LLM)*
+- [ ] 2026-12-17 [「自分がやらなきゃ」を手放すまで ― 新卒2年目リーダーの半年](https://zenn.dev/tokium_dev/articles/new-leader-half-year-retrospective) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [単体テストをチェックするスキル作りに挑戦した話](https://zenn.dev/lincwell_inc/articles/7da8365de2e827) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [エンジニアはもっと自分の仕事を売り込んでいい](https://zenn.dev/flinters_blog/articles/f62112954fc559) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [AIにテストを書かせれば安心か。壊れた変更を前に、1,094件のテストは全部緑だった](https://zenn.dev/dairab001/articles/sdd-harness-05-false-green) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [AIエージェントのコミットを止めても、送信済みデータは戻らない](https://zenn.dev/heftykoo/articles/28842aec13c21f) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [執筆初心者が、AI 4 社に役割を分けて長編小説の執筆アプリを作った話](https://zenn.dev/omochihashi/articles/357e2a65c4cdcf) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [ArchSig: 1 枚の Law で実装を観測し、違反を突き止めて直す](https://zenn.dev/iroha1203/articles/fb05271d0cc4ac) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [全 PR を人間がレビューするのはやめた ― PR 自動承認率 68% を実現した 3 つの仕組み](https://zenn.dev/edash_tech_blog/articles/4b0733d74d3ffe) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [AI間の引き継ぎで「着手できる条件」まで書くMarkdownテンプレート](https://zenn.dev/agent_dev_field/articles/5e952bfa659d14) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [Claude Code に秘密を見せない設定](https://zenn.dev/hchwr01/articles/claude-code-secret-settings) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [Claude Codeのトークンの大掃除をしよう](https://zenn.dev/unite_techblog/articles/40c67cd61d4325) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [AIレビューをどう信用するか — Spring Bootバージョンアップの大量差分レビューでのAIと人間の分担](https://zenn.dev/wn_engineering/articles/2052644e4fb871) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [エンジニアは開発領域外に出たら生きていけない？](https://zenn.dev/globis/articles/defbbe2581f92d) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [開発もQAも同じAIを使うなら、QAはコードと仕様書に無い情報を集める](https://zenn.dev/deepgroove_blog/articles/71c33860103807) *(Zenn – トピック AI)*
+- [ ] 2026-12-16 [ゲーム開発は Software Factory の夢を見るか](https://zenn.dev/kiankinakomochi/articles/software-factory-game-dev) *(Zenn – トピック AI)*
+- [ ] 2026-12-17 [PyTorch公式入門の進め方｜テンソルから学習ループまで](https://zenn.dev/nagi_ai_notes/articles/79e91a2ee13e76) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [Snowflake で機械学習プロジェクトを実践するEnd to End の開発手順](https://zenn.dev/snowflakejp/articles/7c7f9564c316e2) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [SO-101の手本を1本だけ小さいネットに覚えさせて、実機で動かしてみた（カメラなし・関節だけ）](https://zenn.dev/yumeno/articles/so101-joint-only-tiny-policy) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [Mac Studioで4K生成を速くしたら、図面の「G」が「9」に見えた](https://zenn.dev/agate/articles/b1b2d8caa046ea) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [適合率と再現率、混同行列で「分母」だけ見れば迷わない](https://zenn.dev/mogishiken_jp/articles/ebf1319ceca9ff) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [評価結果に応じた課題割当で能力の改善と運用成功率の低下が両立する条件](https://zenn.dev/id774/articles/36651e29e22bf2) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [ライブラリなしでニューラルネットワークを作る by Kotlin ①行列エンジン](https://zenn.dev/wansuko_cmd/articles/b05813f25c23ad) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [iPhone だけで金属の材質を非破壊推定する4層ハイブリッド判定アルゴリズムの設計と実装](https://zenn.dev/wfukatsu/articles/20261216-204500-iphone-metal-material-scanner) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [Schift ASR、JaASRBenchでWhisperを上回り軽量モデル1位](https://zenn.dev/schift/articles/1629022f27d5ab) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [実践編：Two-Towerによる検索システム（Kaggle CASMIコンペを題材に）](https://zenn.dev/ca_kagglers/articles/two-tower-practice-casmi) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ](https://zenn.dev/dmmdata/articles/d5992a0ac55087) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [ローカル VLM による動画解析入門：工場の作業の標準化に向けた Marlin-2B による手順の検出](https://zenn.dev/shure/articles/marlin-2b-factory-video-vtg) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [LLMに回答を採点させると敬語をひいきするのか：テスト問題の誤りを直して、測り直した](https://zenn.dev/deannnn/articles/llm-judge-keigo-audit) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-16 [依存ゼロの JavaScript で MobileNetV3 を動かし、手書きの○×を読む](https://zenn.dev/iy_nihon/articles/purejs-mobilenetv3-ocr) *(Zenn – トピック 機械学習)*
