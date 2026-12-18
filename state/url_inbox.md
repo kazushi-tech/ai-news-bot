@@ -184230,3 +184230,113 @@
 - [ ] 2026-12-17 [複数台の Mac・Linux でローカル CI を分散実行する「belt」](https://zenn.dev/t09tanaka/articles/d2b5f0196a2bb6) *(Zenn – トピック AI)*
 - [ ] 2026-12-18 [ペンの軌跡を一画ずつ生成する手書き文字モデル（日本語の横書き・縦書き）](https://zenn.dev/schift/articles/640324669f5c28) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-17 [エッジ VLM による物体検出：Qwen3-VL-4B を用いた物体検出](https://zenn.dev/shure/articles/edge-vlm-object-detection-qwen3vl) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-18T16:58:01.228Z
+- [ ] 2026-12-18 [Anthropic paid UK staff £1.2m on average last year](https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-18 [AI pillow talk: goodnight data, goodnight supply chains \| Jess Harwood](https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-18 [Doctors fear AI could hurt patients, but they’re still training it](https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-18 [AI could spot early signs of Alzheimer’s in under a minute](https://www.sciencedaily.com/releases/2026/12/261215225746.htm) *(ScienceDaily – Artificial Intelligence)*
+- [ ] 2026-12-18 [Your voice may reveal how fast your brain and body are aging](https://www.sciencedaily.com/releases/2026/12/261213035442.htm) *(ScienceDaily – Artificial Intelligence)*
+- [ ] 2026-12-18 [A Kill Switch for AI Chips Is a Security Nightmare](https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/) *(WIRED – Artificial Intelligence Latest)*
+- [ ] 2026-12-18 [Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting](https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/) *(WIRED – Artificial Intelligence Latest)*
+- [ ] 2026-12-18 [Anthropic Has Deployed a Huge Number of AI Agents Internally and They’re Creating Hopeless Corporate Gridlock](https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-18 [Teens Who Use “Educational Chatbots” Are Performing Far Worse Than Their Peers, Paper Finds](https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-18 [The Knives Are Out for Dario Amodei](https://futurism.com/artificial-intelligence/knives-out-dario-amodei) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-18 [AI is changing the cybersecurity threats facing Canada. Is the country ready?](https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-18 [AI can help humanity – but not without the humanities](https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-18 [Google Brings Gemma 4 to Apple’s Neural Engine: What Can Macs Run Offline?](https://www.techrepublic.com/article/news-gemma-4-apple-neural-engine-mac-offline/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-18 [Robot Dogs as Delivery Workers? Boston Dynamics and Veho Put Them to the Test](https://www.techrepublic.com/article/news-boston-dynamics-spot-veho-parcel-delivery/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-18 [Why Security Concerns Could Slow AI Projects in 2027](https://www.techrepublic.com/article/news-why-security-concerns-could-slow-ai-projects-2027/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-18 [Gemini Notebook Immersive vs Deep Dive: Do You Really Need 10 AI Speakers?](https://www.techrepublic.com/article/news-gemini-notebook-immersive-vs-deep-dive/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-18 [What Is AI Token Abuse and How Can You Prevent It?](https://www.techrepublic.com/article/what-is-ai-token-abuse/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-18 [The Data Scientist Who Never Built a Model](https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model) *(KDnuggets)*
+- [ ] 2026-12-18 [Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict](https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict) *(KDnuggets)*
+- [ ] 2026-12-18 [E2E Networks Enters AI Agent Compute Market with BlazeBox Launch](https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch) *(Analytics India Magazine)*
+- [ ] 2026-12-18 [Teradyne Robotics Sets up Bengaluru Hub as Electronics Automation Demand Grows](https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows) *(Analytics India Magazine)*
+- [ ] 2026-12-18 [The Open-Source AI Tools That Changed How Developers Built in 2026](https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026) *(Analytics India Magazine)*
+- [ ] 2026-12-18 [BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages](https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages) *(Analytics India Magazine)*
+- [ ] 2026-12-18 [E2E Networks Adds Over 1,000 NVIDIA Blackwell GPUs](https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus) *(Analytics India Magazine)*
+- [ ] 2026-12-18 [Huang Safety as Nvidia CEO Holds, For Now, Says Ives](https://www.bloomberg.com/news/videos/2026-12-18/huang-safety-as-nvidia-ceo-holds-for-now-says-ives-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Torpe, pero adorable: así es Sprout, el robot humanoide de Amazon](https://www.bloomberg.com/news/articles/2026-12-18/torpe-pero-adorable-asi-es-sprout-el-robot-humanoide-de-amazon) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Goldman’s Kaplan on Fed Policy, US Economy, AI Impact](https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-kaplan-on-fed-policy-us-economy-ai-impact-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Amazon's Robot Built to Do Household Chores Is Clumsy but Charming](https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Sweden’s Saab Gets Order to Boost Brazil’s Gripen Fighter Fleet](https://www.bloomberg.com/news/articles/2026-12-18/sweden-s-saab-gets-order-to-boost-brazil-s-gripen-fighter-fleet) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [AI Companies Shrink Buybacks as Capex Soars and Investors Sour](https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Dan Ives Sees Tech Stocks ‘Way Disconnected From Fundamentals’](https://www.bloomberg.com/news/videos/2026-12-18/dan-ives-sees-tech-stocks-disconnected-from-fundamentals-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [US to Build Platform to Warn of AI Supply Chain Disruptions](https://www.bloomberg.com/news/articles/2026-12-18/us-to-build-platform-to-warn-of-ai-supply-chain-disruptions) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Uber, Darden Ink Exclusive Deal to Offer Olive Garden Delivery on Uber Eats](https://www.bloomberg.com/news/articles/2026-12-18/uber-darden-ink-exclusive-deal-to-offer-olive-garden-delivery-on-uber-eats) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Lutnick Shifts Blame on Nvidia Chip Smuggling](https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Eve’s New Smart Thermostat Is Apple-Friendly and Affordable](https://gizmodo.com/eve-thermostat-apple-compatibility-2000854201) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [For 120 Years, No Scientist Had Ever Seen This Shark Alive. Then One Checked YouTube](https://gizmodo.com/for-120-years-no-scientist-had-ever-seen-this-shark-alive-then-one-checked-youtube-2000854217) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Scientists Made Glow-in-the-Dark Wood Using Fungus—and It Lights Up for Years](https://gizmodo.com/scientists-made-glow-in-the-dark-wood-using-fungus-and-it-lights-up-for-years-2000853895) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Those Rumored OpenAI Earbuds Really Weren’t OpenAI Earbuds at All](https://gizmodo.com/openai-earbuds-thinking-machines-ai-gadget-2000854161) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Physicists Finally Cracked ‘Room-Temperature’ Superconductivity—but It’s Still a Bit Chilly](https://gizmodo.com/physicists-finally-cracked-room-temperature-superconductivity-but-its-still-a-bit-chilly-2000854096) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Crypto Spent $100 Million Against Sherrod Brown. Now He’ll Oversee the Industry in the Senate](https://gizmodo.com/crypto-spent-100-million-against-sherrod-brown-now-hell-oversee-the-industry-in-the-senate-2000853857) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [There May Finally Be a Good Reason to Use Googlebooks](https://gizmodo.com/googlebook-linux-apps-lab-2000854171) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Can We Treat AI as a Creative Collaborator? This Artist Found Out](https://gizmodo.com/can-we-treat-ai-as-a-creative-collaborator-this-artist-found-out-2000853969) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Man Sets LEGO Star Wars World Record Against Zero Competition](https://gizmodo.com/man-sets-lego-star-wars-world-record-against-zero-competition-2000853815) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [‘Avengers: Doomsday’ Left Us With So Many Spoilers to Break Down](https://gizmodo.com/avengers-doomsday-left-us-with-so-many-spoilers-to-break-down-2000853311) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [How Much Climate Change Can Humans Actually Adapt to?](https://gizmodo.com/how-much-climate-change-can-humans-actually-adapt-to-2000853596) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Dylan O’Brien Will Make ‘Magic’ With Sam Raimi](https://gizmodo.com/dylan-obrien-will-make-magic-with-sam-raimi-2000853995) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [ChatGPT's voice mode can see now too](https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/) *(Engadget)*
+- [ ] 2026-12-18 [When is having two built-in drives better than one for your PC?](https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/) *(Engadget)*
+- [ ] 2026-12-18 [Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence](https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/) *(Engadget)*
+- [ ] 2026-12-18 [How to adjust the onscreen keyboard on your iPad](https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/) *(Engadget)*
+- [ ] 2026-12-18 [Foldable phones finally went mainstream in 2026](https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/) *(Engadget)*
+- [ ] 2026-12-18 [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) *(OpenAI News)*
+- [ ] 2026-12-18 [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) *(Hugging Face Blog)*
+- [ ] 2026-12-18 [AI駆動開発の認知負荷を下げるために自分がやっている工夫](https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-18 [「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと　AI音声「Kata」は“割と使える”が、設定のハードルは高い](https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-18 [【速報】米アンソロピック、AIで数万の生物学仮説](https://www.47news.jp/15396329.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-18 [8文字で読む遺伝暗号とは…？クロードが「生物学の仮説」を大量に見つけてきた件 \| ギズモード・ジャパン](https://www.gizmodo.jp/article/2612-claude-biology-hypotheses/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-18 [AI Agent Platform Novaの紹介](https://speakerdeck.com/yanolab/ai-agent-platform-nova-no-shoukai-remote-agent-battle-2026-12-15) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-18 [事務職437万人余剰、AI人材339万人不足　人手不足より深刻な人材ミスマッチ](https://business.nikkei.com/atcl/gen/19/00800/120700057/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-18 [ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261218de93978) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS](https://www.itmedia.co.jp/news/article/2612/18/2000004197/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [「VirtualBox」元開発者が“新しい名前”での存続を検討、『消えてしまうのは見たくない』／Oracleの公式声明ではないが……期待できそう【やじうまの杜】](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166091.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう - AUTOMATON](https://automaton-media.com/articles/newsjp/20261218-485974/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった](https://zenn.dev/atamaplus/articles/04f7cca0ef37b0) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [Claude Codeの2026年の振り返りと、2027年の展望](https://speakerdeck.com/oikon48/claude-code-2026-2027) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [AIツールをガンガン使って研究する（2026年版） - 実践的倫理学](https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [Yahoo! JAPAN ID、新規登録にLINEアカウントが原則必須に](https://japan.cnet.com/article/35256616/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】](https://av.watch.impress.co.jp/docs/series/rt/2165075.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [メルカリやメルペイなどの顧客情報流出か　7216人分の氏名や住所など　APIの設定ミスで](https://www.itmedia.co.jp/news/article/2612/18/2000004193/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [Terraform Monorepo: How to Structure Code and State](https://stategraph.com/blog/terraform-monorepo) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-18 [0.86Mの超小型Looped Transformerで未知の多段推論35%→93%にした話（と既存135Mモデルへの後付け実験）](https://zenn.dev/shakebenn/articles/509de5ca07b914) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [AIの文章がクソ長いので、色んなスキルを試したがダメで、素朴な方法に行き着いた話](https://zenn.dev/hiraly/articles/fde059fe628c10) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [VRAM 12GBのRTX 5070で、Qwen3.8-27Bをどこまで速く動かせるか](https://zenn.dev/lube8163/articles/e9e1cdab6f64da) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [Gemini Decision 2 の「確率」はどこまで信じられるか ― 日本語の広告判定で生成モデルと比べた](https://zenn.dev/nbksk/articles/cd1c3e9e0ee61e) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [「LLM に聞けば分析できる」はどこまで本当か ― 従来のやり方と並べて分かる、データ分析の勘所](https://zenn.dev/litalico/articles/caec085e098df5) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [複数のAIエージェントを3台のマシンで並行して動かす(後編): 困りごとをツールに変えた1週間](https://zenn.dev/daimo0120/articles/9a9a04b8c91388) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [トレード歴もうすぐ10年。今年の相場は本当に分からなくなってきた](https://zenn.dev/tredfolio/articles/50636a5a7fd784) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [AIエンジニア ロードマップ要点版：Python から RAG・エージェント・本番運用まで 13 部](https://zenn.dev/shoyomayabot/books/ai-engineer-roadmap-guide) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [家の PC で 125B のローカル AI を動かし、問題集の正解番号を点検させた — 12問全部見つけたが6倍遅い](https://zenn.dev/suisei498/articles/c86cde57aa5d19) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [LLMに長文を全部渡して遅い・高い人へ——コンテキスト圧縮のロジックと、依存なしJavaScript実装](https://zenn.dev/jackey_watawata/articles/533780984e4da8) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [LLMにAPIキーを渡さない！ローカルLLM×商用APIを安全に統合する「AIエージェント・ハーネス」を自作した話](https://zenn.dev/takamaru1121/articles/6c484753fd6ead) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [【AIの仕組みと未来の着地点①】人が何十年もかけてきたことを、AIは数分でやってのける](https://zenn.dev/fx_hamrat/articles/4c33e6e01a3ff0) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [重みVRAMゼロで毎秒190億枚——LOP3-NETをRTX 5070 Ti（Blackwell）で追試し、速度と限界を切り分けた](https://zenn.dev/sodeyama/articles/tech-lop3-net-rtx5070ti-verify) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [常時稼働エージェントを内製したら公開初週で PR 数が 2 倍になった](https://zenn.dev/dinii/articles/labor-is-done) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [AIの記憶をGitHubリポ1つにまとめる話](https://zenn.dev/oe_shota/books/ai-memory-context-hub) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [Google Colab (L4) で Qwen4-35B-A3B を約2分半で起動する1セルスクリプト](https://zenn.dev/kenrouse/articles/80f1cc5a48aad9) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [RunPod ServerlessとPodの損益分岐は1日12〜16時間：4090月$650と$978、H100月$2,110と$4,300](https://zenn.dev/studysun/articles/7ef47f81901b21) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [意外と多い「GPTBot・PerplexityBot」ブロック問題：3秒でAIクローラー許可状況とllms.txtを診断するツールを作った](https://zenn.dev/usegeokit/articles/06cecfbff73667) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [Claude Codeのmemoryにある「本人の決めごと」45件を調べたら、6件はClaudeが自分で決めたものだった](https://zenn.dev/kentaro_tak/articles/claude-code-memory-rule-provenance) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [AIに構成図の伝言ゲームをさせてみた](https://zenn.dev/aiforall/articles/f280e3fd14109c) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [AIは忘れる。だから記録を残す ― 一般の人でもできる3つの小技](https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [マルチエージェント創作基盤の設計①　認知負荷を下げ、作品の質を高めるための週次レビュー](https://zenn.dev/kurotoppo/articles/11366372f24f6c) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AI間の引き継ぎで「伝え直し」と「要件変更」を分けて記録する](https://zenn.dev/agent_dev_field/articles/fc7b5b467cc566) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AIコーディングのその先で、作った機能を「初めて知る人」に伝えるために工夫していること](https://zenn.dev/sdb_blog/articles/005-nagai-blog) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [動画生成のレビューは「時間軸」、音声AIのレビューは「出どころ」から入る](https://zenn.dev/yuli626/articles/f7ae59a9584522) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [スマートグラスの字幕を大きい whisper にしても、専門用語の当たりは 1 語ぶんしか増えなかった](https://zenn.dev/maruhana/articles/surface-asr-larger-model) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [【図解】「もうCoworkに切り替えなくていいです」←これ何？Claudeの窓口が1つになった話](https://zenn.dev/hrn_dev_work/articles/claude-chat-cowork-unified-meeting) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AIの「Chromeで開きました」を信じる前に、最前面のタブを osascript で読んで照合する](https://zenn.dev/ai_jikogakari/articles/595a32e39819c7) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AIが画像処理の例外を空配列に変えたら、正常なゼロ件と区別できるか確認する](https://zenn.dev/valleywag/articles/1bc4770964ac9d) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [判断以外は、全部AIに渡した（後編）](https://zenn.dev/uniformnext/articles/f8ade793ce3926) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [Brainfuck (Esolang-NET) MCP v4.0.0で実行・ステップデバッグを試す](https://zenn.dev/juners/articles/490c83724d5173) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AI Agent チームをコントロール下に置くには？6つのレバーと実務での使い方](https://zenn.dev/techhub/articles/ad95afff25f2) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？](https://zenn.dev/karamage/books/bd6fad78f81c42) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [Claude Code / Codex / Antigravity の利用枠ルールと Codex リセットカードの最適タイミングを整理した](https://zenn.dev/duoasa/articles/731ea70828347a) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [MagicPod MCPとClaudeで、夜間テストの失敗分析から修正・部分実行までを自動化した](https://zenn.dev/fukuda_mixtend/articles/4ad019780adee0) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AIでQA工数を削減しようとしたら、品質向上につながった話](https://zenn.dev/qa_kawacchi/articles/b7f5719c3579fc) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [祖母の古い肖像を話させたら、それはいたずらではなかった](https://zenn.dev/panjunyu123/articles/721f4d35b64904) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [Irodori-TTS v5をVocosに蒸留して70倍高速化するぞ！ (惨敗)](https://zenn.dev/shin7303/articles/irodori-vocos-distillation) *(Zenn – トピック 機械学習)*
