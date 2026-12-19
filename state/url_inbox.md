@@ -184870,3 +184870,42 @@
 - [ ] 2026-12-19 [【図解】「画面案、Claude Designで出しました」←これ何？話しながら描く間取り図の話](https://zenn.dev/hrn_dev_work/articles/claude-design-canvas-meeting) *(Zenn – トピック AI)*
 - [ ] 2026-12-19 [方策勾配法をゼロから理解する：REINFORCEの導出とPyTorch実装【方策勾配法からPPOまで①】](https://zenn.dev/beyond_fuji/articles/78b8d371559fa7) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-19 [Goodbye TensorFlow 〜コミュニティ運営を通じた11年を振り返る〜](https://zenn.dev/ohtaman/articles/goodbye-tensorflow) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-19T20:37:49.656Z
+- [ ] 2026-12-19 [‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’](https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-19 [As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter](https://futurism.com/artificial-intelligence/sam-altman-attacking-random-person-twitter) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-19 [Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles](https://futurism.com/artificial-intelligence/gaming-industry-vibe-coders-cloning) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-19 [You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing](https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing) *(KDnuggets)*
+- [ ] 2026-12-19 [AI Investment Cycle Faces New Financing Challenges](https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [US Chip Export Controls Face Mounting Scrutiny](https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [Hackers Claim Data Theft From Italian Law Firm Chiomenti](https://www.bloomberg.com/news/articles/2026-12-19/hackers-claim-data-theft-from-italian-law-firm-chiomenti) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [With Veto, Hochul Puts Her Attempt to Blunt Surveillance Pricing Law Out of Its Misery](https://gizmodo.com/with-veto-hochul-puts-her-attempt-to-blunt-surveillance-pricing-law-out-of-its-misery-2000854553) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [James Bond Will Return In a ‘007 First Light’ Sequel](https://gizmodo.com/james-bond-will-return-in-a-007-first-light-sequel-2000854418) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’](https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [‘Avengers: Doomsday’ Shouldn’t Have Been (Allegedly) Made Like This](https://gizmodo.com/avengers-doomsday-shouldnt-have-been-allegedly-made-like-this-2000854482) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [You can measure your yard with Google Maps - here's how](https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/) *(Engadget)*
+- [ ] 2026-12-19 [What to do if your MacBook cursor keeps moving on its own](https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/) *(Engadget)*
+- [ ] 2026-12-19 [You can build a working 3D printer almost entirely from Lego bricks](https://www.engadget.com/2345277/lego-brick-3d-printer-diy-github-project/) *(Engadget)*
+- [ ] 2026-12-19 [6 Windows security settings you should check immediately](https://www.engadget.com/2345276/windows-security-settings-you-should-check/) *(Engadget)*
+- [ ] 2026-12-19 [Why you should never buy a video doorbell without two-factor authentication](https://www.engadget.com/2345271/why-never-buy-video-doorbell-without-two-factor-authentication/) *(Engadget)*
+- [ ] 2026-12-19 [These Android apps can stop video playback when you accidentally fall asleep](https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/) *(Engadget)*
+- [ ] 2026-12-19 [Why your smartwatch battery dies so fast in cold weather (and how to prevent it)](https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/) *(Engadget)*
+- [ ] 2026-12-19 [How your phone's photos reveal your location through metadata](https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/) *(Engadget)*
+- [ ] 2026-12-19 [6 Subaru Trailseeker features we wish every car had](https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/) *(Engadget)*
+- [ ] 2026-12-19 [Extended warranties aren't always the best bang for the buck – do this instead](https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/) *(Engadget)*
+- [ ] 2026-12-19 [3 under-the-radar Roku features you should know about](https://www.engadget.com/2345254/overlooked-roku-features-to-know/) *(Engadget)*
+- [ ] 2026-12-19 [10 fun gadgets under $50 that are actually useful](https://www.engadget.com/2345018/gadgets-under-50-actually-useful/) *(Engadget)*
+- [ ] 2026-12-19 [Don't get rid of your old Amazon Echo, do this instead](https://www.engadget.com/2345251/amazon-echo-dont-get-rid-of-do-this-instead/) *(Engadget)*
+- [ ] 2026-12-19 [How to recover deleted texts on your iPhone or Android](https://www.engadget.com/2345241/how-to-recover-deleted-texts-iphone-android/) *(Engadget)*
+- [ ] 2026-12-19 [Is a numeric PIN or a lettered password more secure for your phone's lock screen?](https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/) *(Engadget)*
+- [ ] 2026-12-19 [Google released Gemini Decision 2 — here's what's new and better than before](https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/) *(Engadget)*
+- [ ] 2026-12-19 [5 possible reasons why your iPhone won't let you access iCloud email](https://www.engadget.com/2345232/icloud-email-cant-access-on-iphone/) *(Engadget)*
+- [ ] 2026-12-19 [iOS 27 added a feature that might save your relationship](https://www.engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship/) *(Engadget)*
+- [ ] 2026-12-19 [ダイソーで550円の「Type-C充電池」は実用的か？　USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果](https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [学習理論：凸代理とオンライン学習のリグレット上界証明](https://zenn.dev/orion_orion/articles/b024c09ad2125d) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-19 [NNの入力層は固定なのに、節点数の違うCFD結果をどう学習するのか ― GNNを調べてみた](https://zenn.dev/otas20261115/articles/gnn-fixed-input-layer) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-19 [Loglossを最小化すれば、予測確率は正しくなるのか？ ― Calibrationとの関係を考える](https://zenn.dev/kodaikureishi/articles/1614aac723a22c) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-19 [学習理論：オンライン棄権学習](https://zenn.dev/orion_orion/articles/a4df4c4ef340d7) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-19 [G検定2027年第1回の申込締切はいつ？受験料・申込方法と間違えやすい3つの点](https://zenn.dev/tsuginoteworks/articles/4c03fa6617eb38) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-19 [p-bit型ネットワークが自分で計算を止める：推定した行動選択の期待損失が動かなくなったら止める](https://zenn.dev/mst_design2020/articles/2cecb161fab39e) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-19 [ブレインセンシングと機械学習 01 計測5方式とAIの分担](https://zenn.dev/cannabinoid/articles/995bcb8a016ebe) *(Zenn – トピック 機械学習)*
