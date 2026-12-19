@@ -184804,3 +184804,69 @@
 - [ ] 2026-12-19 [Instagram APIのis_ai_generated=trueで400になる罠と対策【Python】](https://zenn.dev/ochioyoutube/articles/7f0316606c76a4) *(Zenn – トピック AI)*
 - [ ] 2026-12-19 [AIツール115件を日本から契約する前提で調べたら、円建て価格があるのは37件、インボイス対応を確認できたのは30件だった](https://zenn.dev/ai_banzuke/articles/8fa9d1d41bf9cb) *(Zenn – トピック AI)*
 - [ ] 2026-12-19 [GPT-Live-1.2にMCPを接続して、AIにアクションゲームをプレイさせてみた](https://zenn.dev/test_myname/articles/live-1-2-sample) *(Zenn – トピック AI)*
+
+## Collected on 2026-12-19T16:05:32.894Z
+- [ ] 2026-12-19 [Modelling agencies urge fashion brands to disclose use of AI-generated models](https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-19 [San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’](https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-19 [‘It’s me but not me’: can AI give good beauty advice?](https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-19 [AI is supposed to replace millions of workers. I still can’t get my printer to work \| Gene Marks](https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-19 [Celebrities Aren’t the Worst Part of the Border Control Data Exposures](https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/) *(WIRED – Artificial Intelligence Latest)*
+- [ ] 2026-12-19 [The ‘Dune’ Universe Hates AI Weapons. We All Should](https://www.wired.com/story/dune-ai-weapons-warfare/) *(WIRED – Artificial Intelligence Latest)*
+- [ ] 2026-12-19 [Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex Lives, and More](https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-19 [Ubiquitous Surveillance Plus Powerful AI Is Rapidly Creating a Total Surveillance Panopticon](https://futurism.com/future-society/surveillance-powerful-ai-panopticon-ice-chatgpt) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-19 [A Man Has Been Starving Himself Outside Anthropic’s Headquarters for Almost a Month](https://futurism.com/artificial-intelligence/activist-starving-himself-anthropic-headquarters-ai-protest) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-19 [Completely Innocent Man Afraid He’ll Be Killed in Jail After Being Arrested for Luring a Child Based on False AI Recognition](https://futurism.com/artificial-intelligence/innocent-man-jail-arrested-ai-facial-recognition) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-19 [Here Are the Ways the Much-Feared AI Crisis Could Actually Happen](https://futurism.com/artificial-intelligence/ways-ai-crisis-could-happen) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-19 [California Compels Big Tech to Label Media to Reveal Deepfakes](https://spectrum.ieee.org/california-deepfake-law) *(IEEE Spectrum – Artificial Intelligence)*
+- [ ] 2026-12-19 [Anthropic Wants to Stop Claude From Building Better AI Models](https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models) *(Analytics India Magazine)*
+- [ ] 2026-12-19 [OpenAI’s GPT-Live-1.2 Lets ChatGPT See, Listen, and Talk in Real-Time](https://analyticsindiamag.com/ai-news/openai-launches-gpt-live-12-a-model-that-can-see-listen-and-respond-simultaneously) *(Analytics India Magazine)*
+- [ ] 2026-12-19 [Trump’s Asia Policy Raises Risks for US Allies](https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [China’s Wang Warns Against Unchecked AI Development, Competition](https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [Slice It Up With a New ‘Kagurabachi’ Trailer](https://gizmodo.com/slice-it-up-with-a-new-kagurabachi-trailer-2000854533) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [VPN Company Windscribe Leaves Canada, and Trolls Canada, Over Surveillance](https://gizmodo.com/vpn-company-windscribe-leaves-canada-and-trolls-canada-over-surveillance-2000854282) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [Over 1 Million Circular Saw Blades Recalled Over Detaching Teeth](https://gizmodo.com/over-1-million-circular-saw-blades-recalled-over-detaching-teeth-2000854475) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [Developer Uses AI to Build a 3D ‘Mario 64’-Style Game for the NES](https://gizmodo.com/developer-uses-ai-to-build-a-3d-mario-64-style-game-for-the-nes-2000854343) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [How much power does a PlayStation 5 actually use?](https://www.engadget.com/2345225/how-much-power-playstation-5-uses/) *(Engadget)*
+- [ ] 2026-12-19 [Why new electric toothbrushes now include Bluetooth](https://www.engadget.com/2345221/why-new-electric-toothbrush-include-bluetooth/) *(Engadget)*
+- [ ] 2026-12-19 [Tesla may restrict Supercharger access for drivers who skip the virtual queue](https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/) *(Engadget)*
+- [ ] 2026-12-19 [These 5 settings can make your monitor easier on the eyes](https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/) *(Engadget)*
+- [ ] 2026-12-19 [How much would it cost to replace an out-of-warranty iPhone battery?](https://www.engadget.com/2345216/how-much-would-it-cost-replace-iphone-battery-out-of-warranty/) *(Engadget)*
+- [ ] 2026-12-19 [The reason why your PlayStation 5 and Xbox don't have a DisplayPort](https://www.engadget.com/2345212/reason-why-playstation-5-xbox-dont-have-displayport/) *(Engadget)*
+- [ ] 2026-12-19 [How to record your screen (with audio) on your iPad](https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/) *(Engadget)*
+- [ ] 2026-12-19 [Why does iOS 27 take up so much storage? (And how to clear space)](https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space/) *(Engadget)*
+- [ ] 2026-12-19 [5 family-friendly Apple TV features you should know about](https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/) *(Engadget)*
+- [ ] 2026-12-19 [4 things to try when your Windows 11 search bar isn't working](https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/) *(Engadget)*
+- [ ] 2026-12-19 [How long do LTO batteries last?](https://www.engadget.com/2345037/lto-battery-how-long-last/) *(Engadget)*
+- [ ] 2026-12-19 [Disney's Infinity Vision is the only good thing to come out of Avengers: Doomsday](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/) *(Engadget)*
+- [ ] 2026-12-19 [10 cloud security tips you'll want to follow to protect your data](https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/) *(Engadget)*
+- [ ] 2026-12-19 [The graphics card most similar to the Steam Deck might surprise you](https://www.engadget.com/2345032/steam-deck-graphics-card-most-similar/) *(Engadget)*
+- [ ] 2026-12-19 [Leanで証明されたアプリケーションを作りたい \| κeenのHappy Hacκing Blog](https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [オンラインで外国人の採用面接をしたら、職務経歴書は流暢な日本語なのに会話すると具体性ゼロ…履歴書にはAIのプロンプトインジェクションが仕込まれていた](https://togetter.com/li/2786138) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [AIコスト増大に悩む企業　月90万円、利用制限も（共同通信） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261219de94303) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [Webアプリにすぐ組み込める小さな音声合成モデルを作りました！](https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も - AUTOMATON](https://automaton-media.com/articles/newsjp/20261219-486107/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [Anthropicの時価総額、終値ベースで初の2兆ドル超え　株価は公開価格比87％高](https://japan.cnet.com/article/35256632/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？](https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [AWS WAF introduces granular IP category labels for anonymization sources - AWS](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に](https://gigazine.net/news/20261219-electron-tesla-valve/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z](https://note.com/shi3zblog/n/nc89b903e0829) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita](https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [GitHub - meta-models/muse-inference: muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer.](https://github.com/meta-models/muse-inference) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン](https://gigazine.net/news/20261218-just-the-links/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [AI最新まとめ 2026年12月前半: エージェントの実用化と「人が確かめる」議論が進んだ2週間](https://zenn.dev/aidocs/articles/38b1f438b31192) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40](https://zenn.dev/bpf/articles/c226ce9dea6851) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [【AIの仕組みと未来の着地点②】AIは「次の言葉」を当てているだけ。それでも文章が書ける理由](https://zenn.dev/fx_hamrat/articles/f2fdfeb917a721) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [llmfitの推定tok/sを実測と比べた——CPUでは実測の4分の1以下、GPUではほぼ一致](https://zenn.dev/matsushima_a/articles/day-080-llmfit-estimate-vs-measured) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [構造化出力のJSONスキーマの書き方（enum・null・配列・入れ子を順に試す）](https://zenn.dev/salesanalytics/articles/cda7deb8e7586a) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [Knowledge Catalog を試してみました:載せ方2つと、エンリッチメント](https://zenn.dev/yuji_sakurai/articles/02d19020c88fab) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [「論理が AI を賢くする」と予想して目隠し試験をしたら、私が選んでいたのは「魚」だった](https://zenn.dev/kisaburo_y/articles/i-was-choosing-the-fish) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [2027年に生成AIが大化けすると確信した、たった二つの根拠 -Astra 6.3 Persistent モードの感想-](https://zenn.dev/tsh_world_tech/articles/fd4645c9e849bc) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [900ページ超ある本 "Understanding the Linux Kernel" を構造化してみた](https://zenn.dev/coffeecupjp/articles/8782d0906734fa) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [OpenCodeで1回指示するとAPI料金はいくら？ Pythonでリクエストごとに検算する](https://zenn.dev/antirefusal/articles/4066260bac0ff2) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [営業自動化はツール導入ではなく「業務設計」から始める](https://zenn.dev/salesopsdesign/articles/c51d1c380362fb) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [はじめてのUnity 〜2,500点の生物標本を収蔵するバーチャル博物館をつくってみた〜](https://zenn.dev/sikkim/articles/0ff1fd1dab2c42) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [【図解】「画面案、Claude Designで出しました」←これ何？話しながら描く間取り図の話](https://zenn.dev/hrn_dev_work/articles/claude-design-canvas-meeting) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [方策勾配法をゼロから理解する：REINFORCEの導出とPyTorch実装【方策勾配法からPPOまで①】](https://zenn.dev/beyond_fuji/articles/78b8d371559fa7) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-19 [Goodbye TensorFlow 〜コミュニティ運営を通じた11年を振り返る〜](https://zenn.dev/ohtaman/articles/goodbye-tensorflow) *(Zenn – トピック 機械学習)*
