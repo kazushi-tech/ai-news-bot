@@ -184340,3 +184340,395 @@
 - [ ] 2026-12-18 [AIでQA工数を削減しようとしたら、品質向上につながった話](https://zenn.dev/qa_kawacchi/articles/b7f5719c3579fc) *(Zenn – トピック AI)*
 - [ ] 2026-12-18 [祖母の古い肖像を話させたら、それはいたずらではなかった](https://zenn.dev/panjunyu123/articles/721f4d35b64904) *(Zenn – トピック AI)*
 - [ ] 2026-12-18 [Irodori-TTS v5をVocosに蒸留して70倍高速化するぞ！ (惨敗)](https://zenn.dev/shin7303/articles/irodori-vocos-distillation) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-19T02:47:14.220Z
+- [ ] 2026-12-18 [Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-18 [I’m resigning from Google DeepMind. We must slow AI development – now \| Neel Nanda](https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-18 [Christmas: never as starry as advertised \| Brief letters](https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-18 [Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit](https://futurism.com/artificial-intelligence/grok-gambling-addiction-suicide-lawsuit) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-18 [Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies](https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-18 [It Turns Google’s Attempt to Force AI on Children Was Even Worse Than It Sounded](https://futurism.com/artificial-intelligence/google-attempt-force-ai-children) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-18 [Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks](https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-18 [Accenture’s $12 Bn Cybersecurity Biz is Outgrowing Rest of the Company](https://analyticsindiamag.com/it-services/accentures-12-bn-cybersecurity-biz-is-outgrowing-rest-of-the-company) *(Analytics India Magazine)*
+- [ ] 2026-12-19 [Amazon Plans to Back Vistra Nuclear Project in Pennsylvania](https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan](https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo](https://www.bloomberg.com/news/articles/2026-12-19/australian-discounter-kmart-joins-hacked-brands-blaming-yotpo) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [Tesla Falters in California DMV Fight Over Autopilot Marketing](https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [Global Funds Bet on ‘New India’ in Search of Growth Beyond AI](https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status](https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months](https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Wall Street Rally Broadens as Consumer & Energy Stocks Lead](https://www.bloomberg.com/news/videos/2026-12-18/the-close-12-18-2026-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [JD Sports CEO on Shopping Trends, Retail Outlook](https://www.bloomberg.com/news/videos/2026-12-18/jd-sports-ceo-on-shopping-trends-retail-outlook-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Guggenheim’s Siegel on Nike Earnings, Turnaround Plans](https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety](https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Bitcoin Paper Losses Top $400 Billion After Painful Rout](https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Bumble Taps $300 Million Private Credit Loan for Take-Private](https://www.bloomberg.com/news/articles/2026-12-18/bumble-taps-300-million-private-credit-loan-for-take-private) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [University of Toronto Tells Staff to Plan to Work Offline During Cyberattacks](https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [OpenAI, Anthropic Aim to Set Limits on Self-Improving AI](https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Amazon Taps Rival Zipline for Drone Deliveries in 2027](https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Synopsys Marks 40 Years as AI Reshapes Chip Design](https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Everybody’s Business: Is Elon Musk’s Next Frontier Mobile?](https://www.bloomberg.com/news/videos/2026-12-18/everybody-s-business-is-musk-s-next-frontier-mobile-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Tech Pay Overtakes Finance for Stanford MBA Graduates](https://www.bloomberg.com/news/videos/2026-12-18/tech-pay-overtakes-finance-for-stanford-mba-graduates-video) *(Bloomberg Technology)*
+- [ ] 2026-12-18 [Whistleblower Says FAA’s AI Tools Are Making Flying More Dangerous](https://gizmodo.com/whistleblower-says-faas-ai-tools-are-making-flying-more-dangerous-2000854394) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Green Yuri Fans Are Gonna Be Eating Good With Its Anime Adaptation](https://gizmodo.com/the-guy-she-was-interested-in-wasnt-a-guy-at-all-green-yuri-anime-2000854323) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Nvidia: We Had No Choice But to Bring Back Our Philandering CEO](https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [OpenAI’s Latest Model Sees the World Around You, Screams](https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [The Circle Is Now Complete: George Lucas Is a ‘Star Wars’ Action Figure](https://gizmodo.com/the-circle-is-now-complete-george-lucas-is-a-star-wars-action-figure-2000854331) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Geneviève Bujold, Star of David Cronenberg’s ‘Dead Ringers,’ Has Died](https://gizmodo.com/genevieve-bujold-star-of-david-cronenbergs-dead-ringers-has-died-2000854372) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Disney Gets Its Hands on the Tech Behind Chatbots It Called ‘Harmful and Dangerous to Children’](https://gizmodo.com/disney-gets-its-hands-on-the-tech-behind-chatbots-it-called-harmful-and-dangerous-to-children-2000854298) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Hackers May Be Making America’s Job Market Look Better Than It Is](https://gizmodo.com/hackers-may-be-making-americas-job-market-look-better-than-it-is-2000854260) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [AI Agent Graduates From College With a Little Help From Human Deception](https://gizmodo.com/ai-agent-graduates-from-college-with-a-little-help-from-human-deception-2000854163) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Denis Villeneuve Reveals His Favorite James Bond Movies](https://gizmodo.com/denis-villeneuve-reveals-his-favorite-james-bond-movies-2000854268) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Ozempic’s Maker Just Got FDA Approval for Its Most Powerful Weight Loss Drug Yet](https://gizmodo.com/ozempics-maker-just-got-fda-approval-for-its-most-powerful-weight-loss-drug-yet-2000854253) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [Anker Soundcore Space 2 Pro Review: A Perfect 10 in One Category](https://gizmodo.com/anker-soundcore-space-2-pro-review-2000853455) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [‘Spaceballs 2’ Is Already Taking Aim at ‘Avengers: Doomsday’](https://gizmodo.com/spaceballs-2-is-already-taking-aim-at-avengers-doomsday-2000854264) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [SpaceX Plans to Retry the Starship Double Catch This Weekend. Here’s How to Watch](https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162) *(Gizmodo – Technology)*
+- [ ] 2026-12-18 [We Had One Big Problem With ‘Dune: Part Three’](https://gizmodo.com/we-had-one-big-problem-with-dune-part-three-2000853593) *(Gizmodo – Technology)*
+- [ ] 2026-12-19 [Meta can use your Muse conversations to personalize ads on Facebook and Instagram](https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/) *(Engadget)*
+- [ ] 2026-12-18 [6 tech gifts for the dad who has everything](https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/) *(Engadget)*
+- [ ] 2026-12-18 [Fender changes its online store's instructions for AI agents after accusations of prompt injection](https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/) *(Engadget)*
+- [ ] 2026-12-18 [Why you shouldn't trust every CAPTCHA you see](https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/) *(Engadget)*
+- [ ] 2026-12-18 [7 tech gifts for mom that are anything but boring](https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/) *(Engadget)*
+- [ ] 2026-12-18 [Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking](https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/) *(Engadget)*
+- [ ] 2026-12-18 [SpaceX will attempt a Starship double catch again this weekend](https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/) *(Engadget)*
+- [ ] 2026-12-18 [Last-minute tech gifts that will still arrive in time for Christmas](https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery/) *(Engadget)*
+- [ ] 2026-12-18 [There's a Nintendo Direct about the Zelda movie scheduled for December 22](https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/) *(Engadget)*
+- [ ] 2026-12-18 [5 cool 3D-printed gift ideas for DIYers](https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/) *(Engadget)*
+- [ ] 2026-12-18 [How hot is too hot for a graphics card?](https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot/) *(Engadget)*
+- [ ] 2026-12-18 [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) *(OpenAI News)*
+- [ ] 2026-12-18 [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) *(OpenAI News)*
+- [ ] 2026-12-18 [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) *(OpenAI News)*
+- [ ] 2026-12-18 [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) *(OpenAI News)*
+- [ ] 2026-12-18 [Market beyond your means](https://openai.com/index/market-beyond-your-means) *(OpenAI News)*
+- [ ] 2026-12-18 [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) *(OpenAI News)*
+- [ ] 2026-12-18 [Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis](https://arxiv.org/abs/2612.27266) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization](https://arxiv.org/abs/2612.27307) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [LeShell: Planning on the Gaussian Shell of LeWorldModel](https://arxiv.org/abs/2612.27309) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models](https://arxiv.org/abs/2612.27313) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [$\mathbf{CoreX}$-RdNN: A Unified Framework for Stable, Balanced, and Structured Shallow \& ensemble deep Randomized Learning](https://arxiv.org/abs/2612.27321) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior](https://arxiv.org/abs/2612.27328) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Model Compression and Inference Acceleration for Large Language Models: A Survey](https://arxiv.org/abs/2612.27335) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Landau theory of regularized neural networks: critical exponents and initialization](https://arxiv.org/abs/2612.27377) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Heterogeneous Graph Reinforcement Learning with Edge Pruning and Rollout Enhancement for Dual-Resource Constrained Lithography Scheduling](https://arxiv.org/abs/2612.27419) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Learning a Distribution Can Be Exponentially Easier Than Learning Its Score](https://arxiv.org/abs/2612.27425) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [STOP: Sparse Task-Orthogonal Projections for Controlled Sharing in Multi-Task Recommendation](https://arxiv.org/abs/2612.27439) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [On Target Update Schedules in Q-learning Under Independent and Markovian Sampling](https://arxiv.org/abs/2612.27450) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Score Accuracy and the Query Complexity of Diffusion Sampling](https://arxiv.org/abs/2612.27482) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment](https://arxiv.org/abs/2612.27497) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Robust Class-Incremental Learning from Noisy Data](https://arxiv.org/abs/2612.27500) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Training-Free Label Ranking with Tabular Foundation Models](https://arxiv.org/abs/2612.27505) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [IsoExec: Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems](https://arxiv.org/abs/2612.27534) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [ULoC: A Sparse Foundation Model for the Unified Ladder of Causation](https://arxiv.org/abs/2612.27545) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [From Coarse Grids to Sparse Chambers: Simulation-Observation Integrated Learning for Global Methane Uptake Prediction](https://arxiv.org/abs/2612.27610) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Online Subspace Tracking for Kronecker Preconditioners: Partial-Refresh SOAP and Low-Rank Coupled KL-Shampoo](https://arxiv.org/abs/2612.27616) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations](https://arxiv.org/abs/2612.27628) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Solving the Inverse Problem for the Bloch--McConnell Equations in Quantitative CEST MRI](https://arxiv.org/abs/2612.27629) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Fulfillment Networks as Random Graphs: Two Degree Distributions Predict Aggregate Behavior](https://arxiv.org/abs/2612.27640) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval](https://arxiv.org/abs/2612.27648) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models](https://arxiv.org/abs/2612.27657) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [PhysOne 1.0: Geometry-Aware Attention and Mixture-of-Experts for Physics Foundation Model](https://arxiv.org/abs/2612.27674) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Implicit Manifold Reconstruction by Potential Learning with Diffusion Score Function](https://arxiv.org/abs/2612.27677) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [NuXS: Efficient Execution of Adaptive-Compute MoEs](https://arxiv.org/abs/2612.27681) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A Modular Multi agent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease](https://arxiv.org/abs/2612.27684) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [StruJEPA for Elastic AI-RAN Inference: Structure-Masked Predictive Learning and Budget-Aware Deployment](https://arxiv.org/abs/2612.27688) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [AutoDP: Automating Model Deployment on Heterogeneous Embedded Devices](https://arxiv.org/abs/2612.27689) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Improving AI forecasts through bias correction: Application to heatwaves](https://arxiv.org/abs/2612.27690) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Stem Fission: Source Separation Using Pre-learned Embeddings](https://arxiv.org/abs/2612.27694) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Secant-Guided Counterfactual Evolution of Dynamical Systems via Physics-Informed Inverse Learning](https://arxiv.org/abs/2612.27697) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [PreFira: Historical Prescaling for Subspace Optimization](https://arxiv.org/abs/2612.27732) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [SOLAR: Neural Operator Training with Solver Online Labeling and Replay](https://arxiv.org/abs/2612.27738) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models](https://arxiv.org/abs/2612.27840) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks](https://arxiv.org/abs/2612.27854) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [When Can We Trust LLM Personas? Stress-Testing Behavioral Validity Beyond a Single Scenario](https://arxiv.org/abs/2612.27857) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.27867) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Evaluating the epidemiological fidelity of LLM-generated synthetic cardiovascular cohorts: A multi-country benchmarking study](https://arxiv.org/abs/2612.27883) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Learning symbolic Koopman representations to discover governing equations from sparse observations](https://arxiv.org/abs/2612.27891) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [NOMUS-preview, A Neural Operator Model for Universal Simulation](https://arxiv.org/abs/2612.27896) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models](https://arxiv.org/abs/2612.27897) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Don't Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs](https://arxiv.org/abs/2612.27907) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Surrogate Tracking for Single-Loop Hessian-Free Bilevel Optimization: Sharp $\kappa^4$ Scaling and Tight Step Sizes](https://arxiv.org/abs/2612.27908) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Accelerated-JKO: Discretizing Wasserstein Accelerated-Information Gradient Flow](https://arxiv.org/abs/2612.27910) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [HMS: Bounded Harmonic-Mean Parameter Perturbations for Stochastic Regression Optimization](https://arxiv.org/abs/2612.27937) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback](https://arxiv.org/abs/2612.27957) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Do Wide Neural Networks Prefer the Same Training Data?](https://arxiv.org/abs/2612.28017) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Scalable Topological Clustering through the Lens of Persistent Distributions](https://arxiv.org/abs/2612.28022) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [The Matched-Outcome Paradox: Minimax Topologies for Credit Assignment in Verifiable RL](https://arxiv.org/abs/2612.28033) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization](https://arxiv.org/abs/2612.28041) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models](https://arxiv.org/abs/2612.28043) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [The Supervision Ladder for Tabular Foundation Models](https://arxiv.org/abs/2612.28081) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task](https://arxiv.org/abs/2612.28098) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions](https://arxiv.org/abs/2612.28113) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Graft: Scaling Gaussian Splatting Training through Gradient Factorization](https://arxiv.org/abs/2612.28181) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction](https://arxiv.org/abs/2612.28193) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28196) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance](https://arxiv.org/abs/2612.28197) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Localized Probabilistic Conformal Prediction in the Space of Shapley Profiles](https://arxiv.org/abs/2612.28204) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Koopman-Guided Diffusion for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2612.28221) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Spherical Prototype-Guided Graph Clustering with Hard-Node Awareness](https://arxiv.org/abs/2612.28242) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Benchmarking design-of-experiments guidance in physics-grounded engineering simulations](https://arxiv.org/abs/2612.28262) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Demystifying Black-box Models with Symbolic Metamodels](https://arxiv.org/abs/2612.28269) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization](https://arxiv.org/abs/2612.28305) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Nambu World Model with Volume Preservation](https://arxiv.org/abs/2612.28314) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies](https://arxiv.org/abs/2612.28322) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration](https://arxiv.org/abs/2612.28330) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Counterfactual Value-Guided Adversarial Training in Self-Play for Robust Autonomous Driving](https://arxiv.org/abs/2612.28405) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits](https://arxiv.org/abs/2612.28430) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Optimal Acceleration from Arbitrary First-Order Histories](https://arxiv.org/abs/2612.28443) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Operator representations of maximal-update limits for neural networks and pathwise continuous couplings with uniform error bounds on compacta](https://arxiv.org/abs/2612.28452) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning](https://arxiv.org/abs/2612.28453) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)](https://arxiv.org/abs/2612.28483) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Filter, Learn, Anchor: Verified Transition Amplification for Recursive Synthetic Data](https://arxiv.org/abs/2612.28498) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Label-Efficient Driver Behavior Assessment through Self-Supervised Multiscale Learning from Smartphone Inertial Signals](https://arxiv.org/abs/2612.28500) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [When Can Randomization and Time Forecasts Help Exact Model Comparison?](https://arxiv.org/abs/2612.28508) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](https://arxiv.org/abs/2612.28528) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems](https://arxiv.org/abs/2612.28538) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition](https://arxiv.org/abs/2612.28615) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Tangent Geometry Structures Fine-Tuning Forgetting](https://arxiv.org/abs/2612.28623) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [TRACE: Temporal Relevance Attribution for Clinical Explanations](https://arxiv.org/abs/2612.28628) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Safe to Switch: Target-Covered Off-Policy Evaluation via Policy Replacement](https://arxiv.org/abs/2612.28655) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models](https://arxiv.org/abs/2612.28670) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation](https://arxiv.org/abs/2612.28687) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs](https://arxiv.org/abs/2612.28713) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A Foundation Model for Small-Molecule Annotation from Tandem Mass Spectra](https://arxiv.org/abs/2612.28738) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding](https://arxiv.org/abs/2612.28739) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models](https://arxiv.org/abs/2612.28745) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators](https://arxiv.org/abs/2612.28750) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Order-Invariant Online Learning Forces an Exponential Family](https://arxiv.org/abs/2612.28764) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Optimization subject to Approachability](https://arxiv.org/abs/2612.28776) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Discovering internal states for multi-scale constitutive modelling of granular materials](https://arxiv.org/abs/2612.28812) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Denoising L\'evy Scores for Generative Modeling](https://arxiv.org/abs/2612.28815) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Geometric Decomposition of Reasoning Logic in Latent Spaces](https://arxiv.org/abs/2612.28819) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice](https://arxiv.org/abs/2612.28835) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Checkpoint accuracy is insufficient for deployable AI virtual sensing](https://arxiv.org/abs/2612.28839) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence](https://arxiv.org/abs/2612.28845) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning](https://arxiv.org/abs/2612.28849) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR](https://arxiv.org/abs/2612.28864) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Approximation Theory for Transformers](https://arxiv.org/abs/2612.28866) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Aligning and Folding: What Networks Do Before They Learn](https://arxiv.org/abs/2612.28867) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Learning Self-Explainable Edge Representations via Compositional Geometry](https://arxiv.org/abs/2612.28869) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Decoding the Living Organism: A Deep Learning Digital Twin for Plant Stress Forecasting](https://arxiv.org/abs/2612.28875) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Plan Globally, Act Locally: Adaptive Segment Forecasting for Long-Horizon Human Mobility](https://arxiv.org/abs/2612.28895) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits](https://arxiv.org/abs/2612.28906) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?](https://arxiv.org/abs/2612.28912) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Faster, lighter, better: compressed earth observation foundation models](https://arxiv.org/abs/2612.28965) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Near-optimal PAC Learning for Low-rank MDPs](https://arxiv.org/abs/2612.28975) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference](https://arxiv.org/abs/2612.29011) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?](https://arxiv.org/abs/2612.29026) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [HyperBeam: Codebook-based beamforming for NextG networks](https://arxiv.org/abs/2612.29033) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Stability of deep test-time-training memories: divergence and silent collapse](https://arxiv.org/abs/2612.29065) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families](https://arxiv.org/abs/2612.29083) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Iditarod: What Makes a Good Distributed Trace Representation?](https://arxiv.org/abs/2612.29133) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [MirageBench: When Does Lagged Causal Discovery Survive Latent Confounding?](https://arxiv.org/abs/2612.29138) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion](https://arxiv.org/abs/2612.29153) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention](https://arxiv.org/abs/2612.29156) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments](https://arxiv.org/abs/2612.29176) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [EpiSTAGE-Net: An Epidemic Spatial-Temporal Age-Aware Graph Network for Direct Multi-Horizon Forecasting](https://arxiv.org/abs/2612.29196) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets](https://arxiv.org/abs/2612.29203) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Logical Distillation of Transformer Encoders](https://arxiv.org/abs/2612.29214) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden](https://arxiv.org/abs/2612.29300) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [ReAdam: Reformulating Adam for Low-bit Quantization](https://arxiv.org/abs/2612.29311) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](https://arxiv.org/abs/2612.29341) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint](https://arxiv.org/abs/2612.29385) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](https://arxiv.org/abs/2612.29390) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Benchmarking synthetic tabular data generators for structural coherence of behavioral and educational datasets](https://arxiv.org/abs/2612.13735) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation](https://arxiv.org/abs/2612.26436) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [KAN-WiFi: Benchmarking Kolmogorov-Arnold Networks for Wi-Fi CSI-Based Human Activity Recognition](https://arxiv.org/abs/2612.27242) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A Linear Reparameterization of PROMETHEE I and II Methods, with Applications to Achievable Flow Scores and Robust Ordinal Regression](https://arxiv.org/abs/2612.27252) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Channel-State-Aware Decoder Routing Using Conformal Prediction](https://arxiv.org/abs/2612.27253) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study](https://arxiv.org/abs/2612.27269) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Fuzzy Join of Data with Shared Features](https://arxiv.org/abs/2612.27291) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Gx: Prefix-Coded Floating-Point Words with a Fitted Per-Tensor Precision Allocation](https://arxiv.org/abs/2612.27294) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces](https://arxiv.org/abs/2612.27316) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Hysteretic dynamics of nonlinear learning in neural networks](https://arxiv.org/abs/2612.27349) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Kernelized Koopman Representation Geometry Governs Transient Amplification in Neural Dynamical Systems](https://arxiv.org/abs/2612.27407) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Interpret Like A Radiologist: Deliberative (System 2) Inference for Medical Vision-Language Models](https://arxiv.org/abs/2612.27418) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [VLM-Guided Cross-Encoders for Scalable Search Relevance](https://arxiv.org/abs/2612.27420) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [From Explainability to Operational Verification using Symbolic AI for Deep Reinforcement Learning in Mobile Networks](https://arxiv.org/abs/2612.27424) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Randomized Block and Parallel Proximal Linearization without Mandatory Sweeps](https://arxiv.org/abs/2612.27491) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Algorithmic Stability of LTL Safety Specification Mining for LLM Agent Runtime Monitors](https://arxiv.org/abs/2612.27492) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [End-to-End Test-Time Training for Object Navigation](https://arxiv.org/abs/2612.27496) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2](https://arxiv.org/abs/2612.27511) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Learning Shared Crystal-Language Representations through Progressive Alignment](https://arxiv.org/abs/2612.27570) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation](https://arxiv.org/abs/2612.27576) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A Description is Worth a Million Clicks](https://arxiv.org/abs/2612.27582) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory](https://arxiv.org/abs/2612.27603) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Inlining MLIR with Machine Learning Guided Optimization](https://arxiv.org/abs/2612.27620) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A Generative Computational Calculus of Physical Complexity](https://arxiv.org/abs/2612.27622) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Energy-Efficient LLM-Based Decompilation via a Two-Stage Pipeline on Constrained Hardware](https://arxiv.org/abs/2612.27649) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping](https://arxiv.org/abs/2612.27671) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Structured Brain-to-Image Decoding via Manifold Alignment](https://arxiv.org/abs/2612.27718) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO](https://arxiv.org/abs/2612.27721) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Why can SGD prefer flatter minima? A pedagogical toy model](https://arxiv.org/abs/2612.27731) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting](https://arxiv.org/abs/2612.27750) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations](https://arxiv.org/abs/2612.27764) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [AI-Assisted Software as a Medical Device (SaMD) Development with MAEA](https://arxiv.org/abs/2612.27836) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Sparse Factor Rotation on the Manifold of Orthogonal Matrices](https://arxiv.org/abs/2612.27856) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Estimation of the Stress Concentration Factor and Stress Gradient around Weld Beads Using Machine Learning](https://arxiv.org/abs/2612.27946) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Multiple Shooting for Gradient-Based Planning with World Models](https://arxiv.org/abs/2612.27954) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation](https://arxiv.org/abs/2612.27965) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL](https://arxiv.org/abs/2612.28005) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Better Than a Perfect Match? When Soft-DTW Divergences Reward Distortion](https://arxiv.org/abs/2612.28056) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Fast Band Structure Calculation of Photonic Crystals via Rayleigh-Ritz Method on DEN Subspace](https://arxiv.org/abs/2612.28068) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks](https://arxiv.org/abs/2612.28138) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Composable and Exact Context Parallelism for Million-Token LLM Training](https://arxiv.org/abs/2612.28227) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://arxiv.org/abs/2612.28290) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference](https://arxiv.org/abs/2612.28329) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Differential-Inclusion-Robust Control Barrier Functions for Safe Control with On-the-Fly Learning](https://arxiv.org/abs/2612.28358) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference](https://arxiv.org/abs/2612.28386) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Data centres on the distribution grid underuse their connection capacity](https://arxiv.org/abs/2612.28439) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification](https://arxiv.org/abs/2612.28445) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [The Price of Missing Labels under Routed Binary Readout](https://arxiv.org/abs/2612.28473) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2612.28478) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Multivariate ScoringBench: Benchmarking Multivariate Joint Distributional Regression](https://arxiv.org/abs/2612.28489) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation](https://arxiv.org/abs/2612.28530) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Thermodynamic Screening of Pharmaceutical Routes for Strongly Exothermic Steps Using Machine Learning](https://arxiv.org/abs/2612.28550) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Let It Go: Reliable Online Evolution of System Policies with Humans Out of the Loop](https://arxiv.org/abs/2612.28558) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Budget-Aware State Criticality via Optimal Interventions under Decaying Agency](https://arxiv.org/abs/2612.28610) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds](https://arxiv.org/abs/2612.28650) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Music Emotion Recognition Using Interpretable MIDI Features: An Empirical Study of 6,000 XMIDI Files](https://arxiv.org/abs/2612.28653) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](https://arxiv.org/abs/2612.28716) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [MosaicPFN: Behavioral Operator Tables for Agent World Modeling](https://arxiv.org/abs/2612.28765) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M](https://arxiv.org/abs/2612.28787) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams](https://arxiv.org/abs/2612.28801) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning](https://arxiv.org/abs/2612.28804) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies](https://arxiv.org/abs/2612.28806) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Molecularizing Modern AI Models](https://arxiv.org/abs/2612.28996) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Feature-Based Transfer Learning via Dependence-Adjusted False Negative Control](https://arxiv.org/abs/2612.29006) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians](https://arxiv.org/abs/2612.29050) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks](https://arxiv.org/abs/2612.29078) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback](https://arxiv.org/abs/2612.29096) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs](https://arxiv.org/abs/2612.29121) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Curvilinear search via constraint curvature](https://arxiv.org/abs/2612.29158) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2](https://arxiv.org/abs/2612.29172) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [When can repeated queries dominate a single query?](https://arxiv.org/abs/2612.29194) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Learning to Bargain Through an Allocation-Sensitive Value Bridge](https://arxiv.org/abs/2612.29219) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors](https://arxiv.org/abs/2612.29251) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](https://arxiv.org/abs/2612.29267) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Fast Local Graph Clustering via $\ell_1$ Diffusion](https://arxiv.org/abs/2612.29304) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation](https://arxiv.org/abs/2612.29305) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026](https://arxiv.org/abs/2612.29308) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold](https://arxiv.org/abs/2612.29319) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt](https://arxiv.org/abs/2612.29398) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Curse of Corpus: Do Models Reason Beyond Counting and Composition?](https://arxiv.org/abs/2612.29403) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion](https://arxiv.org/abs/2612.29405) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Hybrid Analytic Differentiability for Physics Simulation](https://arxiv.org/abs/2612.29429) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Forecasting Honey Production from Hive Weight: Model Choice and the Value of Weather](https://arxiv.org/abs/2304.01215) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Probably Approximately Correct Federated Learning](https://arxiv.org/abs/2304.04641) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Learning to Defer in Congested Systems: The Speed-Accuracy Interplay](https://arxiv.org/abs/2402.12237) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [FastDC: Fast KV Dimensionality Compression for Decompression-Free and Attention-Accelerated LLM Inference](https://arxiv.org/abs/2408.04107) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Adaptive Measurement via Posterior Variance Minimization](https://arxiv.org/abs/2502.06076) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Exploring L2-Phase Transitions on Error Landscapes](https://arxiv.org/abs/2505.06597) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A universal policy wrapper with guarantees](https://arxiv.org/abs/2505.12354) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [On Weak-to-Strong Generalization and f-Divergence](https://arxiv.org/abs/2506.03109) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Stop Blaming Aggregation in Deep GNNs Based on Incomplete Evidence](https://arxiv.org/abs/2506.04653) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [The Boundary of Quantum Advantage in Machine Learning: A Learning-Theoretic Review](https://arxiv.org/abs/2507.08379) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Chemical Priors for Deciding Where to Search Tackle Cold Starts in Bayesian Reaction Optimization](https://arxiv.org/abs/2509.08736) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Chronologically Consistent Reasoning Models](https://arxiv.org/abs/2510.11677) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Compressed Computation under $L^4$ Loss is likely Computation in Superposition](https://arxiv.org/abs/2607.04800) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A Journey to the Edge of Stability](https://arxiv.org/abs/2609.32290) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [MoGround: Measuring and Mitigating Modality Distraction in Vision-Language Models](https://arxiv.org/abs/2609.33431) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [MAGIC: Topology-Aware Analytic Graph Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2610.04963) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [FlashCart: Fast Cartesian Tensor Products for Equivariant Interatomic Potentials](https://arxiv.org/abs/2610.06409) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention](https://arxiv.org/abs/2611.01022) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [FACET: Feasibility-Automaton Complete Enumeration and Truncation-Free Scoring of Molecular Formulas from MS/MS](https://arxiv.org/abs/2611.01352) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Dissecting Geometric Constraints in Grokking: Interaction-Dependent Acceleration in Modular Arithmetic](https://arxiv.org/abs/2611.03156) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Online Class Posteriors for Interpretable and Controllable Discrete Diffusion](https://arxiv.org/abs/2611.03454) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [An Information Budget for Label-Noise Memorization in Multilayer Perceptrons: What Does Statistical Complexity Track?](https://arxiv.org/abs/2611.04199) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Active Feature Acquisition by Distilling an Oracle Teacher](https://arxiv.org/abs/2611.26598) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Predicting Rare-Mode Collapse in Recursive Generative Training from Single-Generation Calibration](https://arxiv.org/abs/2611.30897) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Improved Regret in Adversarial MDPs via Model-Free Self-Normalized Policy Optimization](https://arxiv.org/abs/2611.36067) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Object-Flow Machine Learning: Operation-Level Surrogate Modeling for Self-Driving Laboratories](https://arxiv.org/abs/2611.36987) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [How Multilayer Perceptrons Lose Plasticity: Confident Predictions, Carried-Over Sinking, and Vanishing Derivatives](https://arxiv.org/abs/2611.40882) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Rank as a memory dial: structure and limits of low-rank echo state networks](https://arxiv.org/abs/2612.05144) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4](https://arxiv.org/abs/2612.10752) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits](https://arxiv.org/abs/2612.19213) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model](https://arxiv.org/abs/2612.19656) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Trust-Aware Recommenders in Multi-Armed Bandits](https://arxiv.org/abs/2612.21285) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [On the Complexity of Computing G\"odel Numbers](https://arxiv.org/abs/2302.04213) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Quantum Algorithms for the Pathwise Lasso](https://arxiv.org/abs/2312.14141) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [PEACE: Preemptive and Efficient Cluster Scheduling for LLM Inference with Mixed Prompts](https://arxiv.org/abs/2409.15104) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference](https://arxiv.org/abs/2502.03589) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [General Coded Computing: Adversarial Settings](https://arxiv.org/abs/2502.08058) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [AI2STOW: End-to-End Deep Reinforcement Learning for Master Stowage Planning with Revenue Management under Demand Uncertainty](https://arxiv.org/abs/2504.04469) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [A fast algorithm based on differential inclusions for solving the lasso problem exactly without homotopy](https://arxiv.org/abs/2507.05562) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Complexity Dependent Error Rates for Physics-informed Statistical Learning via the Small-ball Method](https://arxiv.org/abs/2510.23149) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection](https://arxiv.org/abs/2610.16219) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Optimization-based lane-changing trajectory planning in mixed traffic with embedded input convex neural networks](https://arxiv.org/abs/2610.38939) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [SADL: On the Demand-Supply Geometry of Representation Collapse](https://arxiv.org/abs/2611.21596) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Two reversals in the block-level entropy production of language models: sentence order and generation order](https://arxiv.org/abs/2611.23049) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Online V-Learning with Adaptive Longitudinal Data](https://arxiv.org/abs/2611.32947) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Efficient Inference for Distributional Treatment Effects with Partially Observed Outcomes](https://arxiv.org/abs/2611.35570) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Explicit authorization scope improves LLM-based permission checking in coding agents](https://arxiv.org/abs/2611.39420) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Sharp error asymptotics for expected batch optimal transport plans: the semidiscrete case](https://arxiv.org/abs/2612.01230) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](https://arxiv.org/abs/2612.07421) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Governing Model Weight Files: Identity, Declared Edits, Revision Records and a Runtime Watch](https://arxiv.org/abs/2612.08178) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning](https://arxiv.org/abs/2612.20311) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Multi-Agent Differentiable Simulators](https://arxiv.org/abs/2612.22657) *(arXiv cs.LG (Machine Learning))*
+- [ ] 2026-12-18 [Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供](https://www.itmedia.co.jp/news/article/2612/19/2000004199/) *(ITmedia AI＋)*
+- [ ] 2026-12-19 [「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに](https://forest.watch.impress.co.jp/docs/news/2166278.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [GitHub - anthropics/rattle](https://github.com/anthropics/rattle) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [AI導入で新たな業務が発生して忙しいのだが。 - Everything you've ever Dreamed](https://delete-all.hatenablog.com/entry/2026/12/18/214500) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [フィジカルAI 「ノエトラ」 初めての言語モデルを公開 \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261218de93748) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】](https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [SBI系提供の銀行アプリに不正アクセス　脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか](https://www.itmedia.co.jp/news/article/2612/18/2000004170/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった](https://anond.hatelabo.jp/20261205023035) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-19 [2026年度 年末年始におけるセキュリティ対策について \| 情報セキュリティ \| IPA 独立行政法人 情報処理推進機構](https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog](https://engineers.ntt.com/entry/202612-cognium-world-model/entry) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告](https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [置き配後の盗難、原則として宅配業者の補償対象外　国交省が指針](https://japan.cnet.com/article/35256619/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ](https://www.family.co.jp/info/info_20261218.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [GitHub - jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.](https://github.com/jonathanmuller/NoModem) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [複合機のメールが止まっても「仕様通り」　Exchange OnlineのSMTP基本認証、1月末から無効化](https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [e-honサイトの一時停止について│全国書店ネットワーク e-hon](https://www.e-hon.ne.jp/Sorry.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog](https://techblog.goinc.jp/entry/2026/12/20/090000) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功](https://gigazine.net/news/20261218-ai-finding-shakespeare/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [今年使ったGo周りの技術スタック](https://zenn.dev/aqyuki/articles/2026-go-tech-stack) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [1Password Autofill Leaked Name, Email & Card Digits](https://www.terra.security/blog/1leak-1password-autofill-leak) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [カバヤ食品に不正アクセス　全商品の出荷停止（共同通信） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [LLMを包むPython設計の技術書4選](https://zenn.dev/komatsu_ops/articles/20261219_book_ref) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [AIに足滑りを探させた。目視チェックはどこまで減る？](https://zenn.dev/kyusuya/articles/ai-foot-slide-frame-sampling) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [LLMで作った2つの配車アプリが同じ所で間違えた ― 禁止ルールでは塞げなかった穴](https://zenn.dev/optibuddy/articles/c4ea19f2323fd0) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [ローカル LLM を qwen3-coder 30B から qwen4 に替えた ── 7 月に選んだモデルを、30 件の課題で比べ直した](https://zenn.dev/chooser/articles/lc-081-local-llm) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [作ったはいいけど… ベストクラフト2026(研究部アドベントカレンダー19日目)](https://zenn.dev/yugorou/articles/37267abe35fe79) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [Cloud Run GPU + vLLM のコールドスタートを約277秒から約41秒に短縮した話](https://zenn.dev/hukusuke/articles/6c1a73d80967dd) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [M4 Mac mini 16GBのKVキャッシュ量子化とUSB4外付けSSD配置検証](https://zenn.dev/auto_tool_lab/articles/apple-silicon-kv-cache-usb4) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [特徴量選択で除外される相乗情報を全相関量の差で判定する](https://zenn.dev/id774/articles/6c980fb4842eb8) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [ターミナルはなぜ Claude Code の「許可待ち」が分かるのか ― OSC 7501 の仕組み](https://zenn.dev/safie_inc/articles/9cf3386915d654) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [ローカルLLM（35B-A3B）にコールグラフMCPを繋いだら、入力トークン合計-69.4%（中央値-90%）＆正答率2倍になった](https://zenn.dev/warifu_dev/articles/8beb6665ebe17b) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [AI向け人工言語を作って測ったら、36実行すべて満点で形式差が測れなかった ― 構造化日本語との比較実験](https://zenn.dev/penguin_2026/articles/9fd0ac27c2d9f0) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [Claude Code Mods入門：JS/TSで画面とツール呼び出しを書き換える拡張](https://zenn.dev/miyan/articles/claude-code-mods-guide) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [日本語 AI の OSS を 12 本公開しました ── 業務で作って分かった「本番で動く AI」の 5 つの勘所](https://zenn.dev/zck/articles/b38708a7d9ecc2) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [Qwen4-35B-A3B（Q8）と Qwen3.8-Flash-Next（Q4）はどちらが賢いか──同じ 109 問を解かせて比べた](https://zenn.dev/engchina/articles/2c96c139904a50) *(Zenn – トピック LLM)*
+- [ ] 2026-12-18 [475.3 GiBのDeepSeek-V4.1-Flash-1214を32 GB M1 Pro Macと外付けUSB HDDで動かした話](https://zenn.dev/yuuichie/articles/df1ac80ba08018) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [AIが書いたSTとFHマクロをClaudeにレビューさせるスキルを作り始めた——コードが原因の危険の見積りと実機確認の項目まで](https://zenn.dev/kensho_ya/articles/claude-skill-review-ai-st-fh-code-risk) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [Museで定期チェックを仕組み化した話：失敗記録→回帰チェックまで](https://zenn.dev/shikumi_memo_ai/articles/3116b810a54f0a) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [5ステップでAIツールを用いたプログラミング学習の壁打ち手順とエラー文から原因を特定するプロンプト設計法](https://zenn.dev/andyailab/articles/3f6a77fa34eee3) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AIでチーム開発はどう変わるのか](https://zenn.dev/timetree/articles/1d7749def785ea) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AI秘書を1週間運用した｜発火は7/7、提案の軸になるカテゴリは1日おきに交代](https://zenn.dev/hajimeru_steps/articles/3589a07c758303) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [【アドベントカレンダー18日目】デザイン特化のJuice-1はClaudeより良い画面を作れるのか比べてみた](https://zenn.dev/kamijoharuto/articles/advent-2026-juice-1) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [Amazon Echoの中にMuseを住ませる方法](https://zenn.dev/nuits_jp/articles/2026-12-19-echo-show-5-muse) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [Claude Code の web 調査は、調べ方を4段階に決めて、フックで毎回思い出させると安定した](https://zenn.dev/uzunaru/articles/a8344ca8450f31) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [半日で反響とアイデアが閃いて、AI実験日記らしい人による手動APIを活用した占い研究所が出来ました😂](https://zenn.dev/fuetas/articles/5e93cead752af3) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [Claude Code が記録を見ずに web 検索するので、検索したかを確かめるフックを作った](https://zenn.dev/uzunaru/articles/57499ed7be8528) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [GenerateContent APIのマルチモーダルFunction Responseを検証: 頼んだモデルが来なかった](https://zenn.dev/unote/articles/generatecontent-multimodal-function-response) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AI時代にあなたは今手を動かせますか？](https://zenn.dev/kudosho/articles/ai-era-can-you-still-build) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AI動画生成パイプラインを1モデルで完結させない設計：4エンジン分業と非同期403対策](https://zenn.dev/getapipro/articles/6cc52ca900c02f) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [非エンジニアがChatGPT・Codex・DotsでAI開発チームを構築した話](https://zenn.dev/zakky_lab/articles/ff1f0f1b1ebc4d) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [Geminiの出力をJSONスキーマで固定したら、翻訳機能が一気に安定した話](https://zenn.dev/hiro_appdev/articles/23cfbf55abf038) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [AI エージェント向けの shadcn UI ライブラリ「Cilo」を作りました](https://zenn.dev/jahaganiev/articles/75c6f4df510df3) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [MuseにノリでE2Eテストを依頼したら、UXレビューまでやってくれた話](https://zenn.dev/hiro_appdev/articles/87618169ee4e29) *(Zenn – トピック AI)*
+- [ ] 2026-12-18 [コードを知らなくても曲はできた：適当に弾いたギターに、AIが伴奏とミックスをつけてくれた](https://zenn.dev/oikko/articles/studio-one-mcp-ai-band) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [エッジ VLM による動画解析入門：MiniCPM-V 4.7-1B による技能標準化のための一人称動画の解析](https://zenn.dev/shure/articles/minicpm-v47-osmo-nano) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-18 [Databricks AI/BIダッシュボード 試してみた](https://zenn.dev/fusic/articles/9710c99da5f962) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-18 [Databricks SQLのアラート機能 試してみた](https://zenn.dev/fusic/articles/7eb0d30e180913) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-18 [ライブラリなしでニューラルネットワークを作る by Kotlin ③MNISTで学習する](https://zenn.dev/wansuko_cmd/articles/9b595e6e0a6a0e) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-18 [拡散モデルで「次の画面」を夢見る世界モデルを作る — 壁の当たり判定を誰も教えていないのに](https://zenn.dev/oggata/articles/996ef67f9ae489) *(Zenn – トピック 機械学習)*
