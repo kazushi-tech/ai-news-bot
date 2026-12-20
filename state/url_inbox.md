@@ -185078,3 +185078,59 @@
 - [ ] 2026-12-20 [ChatGPTとClaudeに互いの盲点を突かせる UC_AutoMaiL β版のブラインド検証](https://zenn.dev/okamasaya/articles/diy-automl-beta-blind-validation) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-20 [Databricksのシークレット試してみた](https://zenn.dev/fusic/articles/09716d09b86df2) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-20 [Databricks Unity Catalogのボリュームで生ファイルとモデル評価の成果物を管理してみた](https://zenn.dev/fusic/articles/bf881b56a68053) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-20T20:49:03.031Z
+- [ ] 2026-12-20 [Grisly Ad Campaign Shows What It Would Be Like If Parents Talked to Their Kids Like AI Is Doing Without Their Knowledge](https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-20 [‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026](https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-20 [Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders](https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders) *(Bloomberg Technology)*
+- [ ] 2026-12-20 [The Big New Trailers and Info From Jump Festa 2027](https://gizmodo.com/the-big-new-trailers-and-info-from-jump-festa-2027-2000854573) *(Gizmodo – Technology)*
+- [ ] 2026-12-20 [Open Channel: What’d You Think of ‘Avengers: Doomsday’ and ‘Dune: Part Three’?](https://gizmodo.com/open-channel-whatd-you-think-of-avengers-doomsday-and-dune-part-three-2000854554) *(Gizmodo – Technology)*
+- [ ] 2026-12-20 [You’ll Never Guess What the Wokest Walmart Heiress Is Speaking Out Against](https://gizmodo.com/youll-never-guess-what-the-wokest-walmart-heiress-is-speaking-out-against-2000854580) *(Gizmodo – Technology)*
+- [ ] 2026-12-20 [Flock Moves to Delete Old Police Searches as Another Cop is Charged With LPR-Based Stalking](https://gizmodo.com/flock-moves-to-delete-old-police-searches-as-another-cop-is-charged-with-lpr-based-stalking-2000854575) *(Gizmodo – Technology)*
+- [ ] 2026-12-20 [Apple's iOS won't autocorrect certain words and phrases for you — here's why](https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/) *(Engadget)*
+- [ ] 2026-12-20 [5 signs you need to replace your home security camera](https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/) *(Engadget)*
+- [ ] 2026-12-20 [5 underrated Xbox Series X features you'll want to use](https://www.engadget.com/2345346/underrated-xbox-series-x-features/) *(Engadget)*
+- [ ] 2026-12-20 [3 cool AI features you can try on your Apple Watch](https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/) *(Engadget)*
+- [ ] 2026-12-20 [Before you replace your Wi-Fi router, do this first](https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/) *(Engadget)*
+- [ ] 2026-12-20 [How to hide your notification previews on Mac](https://www.engadget.com/2345364/hide-notification-previews-on-mac/) *(Engadget)*
+- [ ] 2026-12-20 [This common mistake could be eating gigabytes of your MacBook's storage](https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/) *(Engadget)*
+- [ ] 2026-12-20 [3 ways to reduce cord clutter in your car](https://www.engadget.com/2337875/car-cord-clutter-management-tips/) *(Engadget)*
+- [ ] 2026-12-20 [What are those white squares on top of traffic lights actually for?](https://www.engadget.com/2345408/traffic-light-white-squares-purpose/) *(Engadget)*
+- [ ] 2026-12-20 [Those black boxes mounted near traffic lights serve a little-known purpose](https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/) *(Engadget)*
+- [ ] 2026-12-20 [Change these settings on your Blink security cameras right away](https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/) *(Engadget)*
+- [ ] 2026-12-20 [How to turn off the MacBook Pro glowing LED logo](https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/) *(Engadget)*
+- [ ] 2026-12-20 [11 Gmail alternatives with better privacy protections](https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/) *(Engadget)*
+- [ ] 2026-12-20 [4 warning signs a Play Store app could threaten your security](https://www.engadget.com/2345432/signs-play-store-app-threatens-security/) *(Engadget)*
+- [ ] 2026-12-20 [5 recent Gmail features every Android user should know](https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/) *(Engadget)*
+- [ ] 2026-12-20 [20 unexpected gadgets you're allowed to take through TSA](https://www.engadget.com/2345444/unexpected-gadgets-allowed-take-through-tsa/) *(Engadget)*
+- [ ] 2026-12-20 [Does your phone keep a history of who you've shared your location with?](https://www.engadget.com/2345446/does-phone-keep-sharing-location-history/) *(Engadget)*
+- [ ] 2026-12-20 [A Samsung One UI 9 issue that broke Android Auto has been fixed](https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/) *(Engadget)*
+- [ ] 2026-12-20 [キオクシアに熱狂、半導体市場は空前の拡大期　メモリー頼みの危うさも](https://xtech.nikkei.com/atcl/nxt/column/18/03828/120800002/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [未曽有の情報漏洩が相次ぐ、脆弱性の嵐も　AIが変えたセキュリティーの常識](https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100006/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [過去から未来の状態を予測する、動画生成の基礎を理解する](https://xtech.nikkei.com/atcl/nxt/column/18/03814/110900001/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [3位は「Microsoft 365障害、被害企業への補償を試算　申請期限は2026年末」40代の注目トップ10](https://xtech.nikkei.com/atcl/nxt/column/18/02156/120200434/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [AIエージェント開発が「万年PoC」止まり、本格運用に進めるにはどうするか](https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800006/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [LINEヤフーがAIエージェント機能を強化、激化する競争を勝ち抜けるか](https://xtech.nikkei.com/atcl/nxt/column/18/00086/00432/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [低軌道衛星を基地局として使う「D2C」、従来の圏外でもスマホから直接通信](https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400313/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [AIが就職氷河期の下請け技術者から職を奪う、SIerはY2Kに落とし前つけよ](https://xtech.nikkei.com/atcl/nxt/column/18/00148/121000469/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [スマホ向けSoCを採用した「MacBook Neo」、Windowsノートブックの対抗馬に](https://xtech.nikkei.com/atcl/nxt/column/18/03818/110400001/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [OpenAI「1強」変化、競争激化　生成AIの業界地図](https://xtech.nikkei.com/atcl/nxt/column/18/03852/121400003/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [自治体システム標準化、「移行7割」も不具合相次ぐ　ベンダーが議会で証言](https://xtech.nikkei.com/atcl/nxt/column/18/03860/121700001/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [OPPO Find X10シリーズを使い比べ、カメラ性能や5万円の価格差をどう見るか](https://xtech.nikkei.com/atcl/nxt/column/18/02980/121800058/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [IC-5030](https://xtech.nikkei.com/atcl/nxt/mag/ncr/18/00008/121000599/) *(日経クロステック IT)*
+- [ ] 2026-12-20 [AIで米中への依存リスクの懸念強まる 日本はどうする？ \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261214de91238) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-20 [出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ](https://togetter.com/li/2786760) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [Semantic Versioning is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [I put macOS on top of Windows 11 and now I get why people love Macs](https://www.makeuseof.com/i-put-macos-on-top-of-windows-11-and-now-i-get-why-people-love-macs/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [推しが燃えた。ぼくが燃やしたらしい。｜しすい](https://note.com/shisui_kyo/n/n4a21efccbc79) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF · Hugging Face](https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [自律レッドチームAIエージェント「Decepticon」のRoEスコープエンジンをコードレベルで検証した](https://zenn.dev/matsushima_a/articles/day-081-decepticon-roe-fail-closed-check) *(Zenn – トピック LLM)*
+- [ ] 2026-12-20 [AI の回答に「結局どうすれば？」が残る。結論と次の行動を先に返すスキルを作った](https://zenn.dev/53able/articles/3f0b5c784f229c) *(Zenn – トピック LLM)*
+- [ ] 2026-12-20 [共有する前に個人情報を手元で探す: 8 言語に対応したローカルモデル pii-sentinel を 1 コマンドで試す](https://zenn.dev/chataclaw/articles/501d8a7461d92a) *(Zenn – トピック AI)*
+- [ ] 2026-12-20 [「二つ付けといて」で終わる、新しいUI/UX体験](https://zenn.dev/thirota_dev/articles/natural-language-interface) *(Zenn – トピック AI)*
+- [ ] 2026-12-20 [Guillermo Rauch氏の投稿を見て、AI時代にテストが増える理由を考えた](https://zenn.dev/taketake_skills/articles/rauch-ai-testing-loop) *(Zenn – トピック AI)*
+- [ ] 2026-12-20 [Karpathy氏のvibe coding投稿を見て、忘れていいコードと忘れてはいけないコードを考えた](https://zenn.dev/taketake_skills/articles/karpathy-vibe-coding-distance) *(Zenn – トピック AI)*
+- [ ] 2026-12-20 [Google Stitchを使ってみたけど、まだAIっぽいデザインから抜けきれなかった話](https://zenn.dev/taketake_skills/articles/google-stitch-ai-design-gap) *(Zenn – トピック AI)*
+- [ ] 2026-12-20 [AIに毎晩の集計を書かせて入力を1つ壊したら、10本中10本が昨日の数字を残した](https://zenn.dev/rickorphen/articles/ac2dda37e88d38) *(Zenn – トピック AI)*
+- [ ] 2026-12-20 [子どもに遊んでもらうのが楽しみでアプリを作ってリリースした話](https://zenn.dev/isarag/articles/d14d3b2df9186d) *(Zenn – トピック AI)*
+- [ ] 2026-12-20 [Claude Code と Codex を定額だけで夜間無人運転する ― 調べる・書く・AI2体の審査・投稿の実物](https://zenn.dev/hitorishacho_ai/books/7b43b6ec622db6) *(Zenn – トピック AI)*
