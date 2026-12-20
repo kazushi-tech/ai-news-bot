@@ -184909,3 +184909,67 @@
 - [ ] 2026-12-19 [G検定2027年第1回の申込締切はいつ？受験料・申込方法と間違えやすい3つの点](https://zenn.dev/tsuginoteworks/articles/4c03fa6617eb38) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-19 [p-bit型ネットワークが自分で計算を止める：推定した行動選択の期待損失が動かなくなったら止める](https://zenn.dev/mst_design2020/articles/2cecb161fab39e) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-19 [ブレインセンシングと機械学習 01 計測5方式とAIの分担](https://zenn.dev/cannabinoid/articles/995bcb8a016ebe) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-20T02:29:35.091Z
+- [ ] 2026-12-20 [Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse \| Josh Taylor](https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-20 [Wall Street’s China Stock Bets Go Awry After 20% Market Rout](https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks](https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks) *(Bloomberg Technology)*
+- [ ] 2026-12-19 [Skydance Will Try Making ‘Halo’ and ‘Warcraft’ Adaptation-Worthy Again](https://gizmodo.com/skydance-will-try-making-halo-and-warcraft-adaptation-worthy-again-2000854536) *(Gizmodo – Technology)*
+- [ ] 2026-12-20 [What do the different lines mean on Google Maps?](https://www.engadget.com/2345348/google-maps-different-lines-meaning/) *(Engadget)*
+- [ ] 2026-12-20 [What does it mean when your Roku player has a red light?](https://www.engadget.com/2345343/red-light-on-roku-player-meaning/) *(Engadget)*
+- [ ] 2026-12-20 [These Chromebooks will stop getting updates in 2027](https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/) *(Engadget)*
+- [ ] 2026-12-20 [9 things you should never do with lithium-ion batteries](https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/) *(Engadget)*
+- [ ] 2026-12-20 [You can turn your old DVD player into a media center using Raspberry Pi](https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/) *(Engadget)*
+- [ ] 2026-12-19 [How big is Tesla's Supercharger network (and can any EV use it)?](https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/) *(Engadget)*
+- [ ] 2026-12-19 [The keyboard settings you should be using on your Apple TV 4K for faster typing](https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/) *(Engadget)*
+- [ ] 2026-12-19 [How AI solved a 200-year-old art mystery in less than 30 minutes](https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/) *(Engadget)*
+- [ ] 2026-12-19 [What's the difference between a power strip and a surge protector?](https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/) *(Engadget)*
+- [ ] 2026-12-19 [Everything on your PS5 you can (and can't) store on a USB external drive](https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/) *(Engadget)*
+- [ ] 2026-12-19 [4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button](https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/) *(Engadget)*
+- [ ] 2026-12-19 [You can mass-delete all of your iCloud emails in only a few clicks](https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/) *(Engadget)*
+- [ ] 2026-12-19 [Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え](https://www.itmedia.co.jp/news/article/2612/20/2000004210/) *(ITmedia AI＋)*
+- [ ] 2026-12-19 [Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も](https://www.itmedia.co.jp/news/article/2612/20/2000004209/) *(ITmedia AI＋)*
+- [ ] 2026-12-20 [「いかにもAI漫画」から脱却する。ChatGPT（Codex）と会話するだけで漫画がまるごと作れる制作キットと完全ガイド｜てけてけ](https://note.com/fresh_kiwi2408/n/nb4332c4e27f4) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-20 [知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena](https://nowokay.hatenablog.com/entry/2026/12/20/003534) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-20 [神託を検算する — LLM が信頼の root を作る時代の処理系づくり - Islands in the byte stream](https://gfx.hatenablog.com/entry/2026/12/19/224758) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-20 [国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に](https://www.itmedia.co.jp/news/article/2612/18/2000004195/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-20 [Google、ログインなしでの検索結果表示を3ページに制限したことが明らかに。AI対策か【やじうまWatch】](https://internet.watch.impress.co.jp/docs/yajiuma/2165921.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-20 [SBI系の銀行アプリ、提供先13行すべてが停止　原因はアプリ基盤Volt MXの脆弱性と判明（ビジネス＋IT） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [1.PostgreSQLでデータレイク！？2026年現在の状況を確認する](https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能](https://gigazine.net/news/20261219-opentodo/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し、仕様が開発者の意図に沿っているかも確認 \| gihyo.jp](https://gihyo.jp/article/2026/12/pdd-kit-mit-license) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [Claudeがメールから2段階認証コードを探し、承認後に入力　正式提供](https://japan.cnet.com/article/35256635/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [Recommended WAF Rule Order - AWS Security Services Best Practices](https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ  \| サポート \| NHN テコラス](https://nhn-techorus.com/support/detail/2026_1218_1) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス](https://www.itmedia.co.jp/news/article/2612/19/2000004205/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-20 [SBI系の銀行アプリ、提供先13行すべてが停止　原因はアプリ基盤Volt MXの脆弱性と判明](https://www.sbbit.jp/article/fj/189462) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-19 [毎日2回、人が見ていない時間に動くAI「社員」に渡している指示文と、その読みどころ](https://zenn.dev/chiisana_bin/articles/ai-agent-prompt-full-text) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [モデルを変えず「入力1フィールド」を直したら、誤答していたLLMが全問満点になった話 ── 確定事実入力の再検証と軽量モデルの下限測量](https://zenn.dev/sinonomelab202/articles/42047dd3c9b42f) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [社員5,300人にAIエージェント43,000体｜Anthropicが示した2027年の企業とエンジニアの未来](https://zenn.dev/zhao_xinyou/articles/01ff95f2f8e892) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [位置エンコーダ入門 〜LLMはどうやって「順番」を学ぶのか〜](https://zenn.dev/yoshinn/books/positional_encoder) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [LLM Wiki型の状態管理を常駐AI運用で実装した話 ― 台帳・記憶・棚卸しの実測](https://zenn.dev/ferretbites/articles/a3925a0711d0eb) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [harnesstax で Claude Code と Codex のトークン費用の内訳を測った](https://zenn.dev/dmorita/articles/086470d452c73e) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [MetaのMuse Glimmer 1.5をRTX PRO 6000で動かしてみた](https://zenn.dev/neoai/articles/0f11b8e0eadbb5) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [Qwen4-35B-A3B（26年12月公開）とQwen3.8-Flash-Nextを比べてみた](https://zenn.dev/mtk0/articles/qwen4-35b-vs-qwen38-flash-next-local) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [安全なGGUFの選び方・見分け方｜偽Qwen4-35B-A3Bに学ぶチャットテンプレートの確認手順](https://zenn.dev/localai_lab/articles/safe-gguf-chat-template-check) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [位置エンコーディングの実装箇所について](https://zenn.dev/wansuko_cmd/articles/9b8b1f388baecd) *(Zenn – トピック LLM)*
+- [ ] 2026-12-19 [ゲートは全部合格した。でもモデルは可愛くない――LLM 3D「鞭」方式を自前で再現した失敗の記録](https://zenn.dev/gogashare/articles/ecda713212146c) *(Zenn – トピック LLM)*
+- [ ] 2026-12-20 [QAの現場にAIのチームができるまで #4 AIに声を与えたら、資料の説明と質疑応答まで任せられた](https://zenn.dev/deepgroove_blog/articles/ff66ec42c61ca6) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [AI時代と周利槃特 ── 欲望が増幅される世界で、「これしかできない」を問う](https://zenn.dev/masafuro/articles/a6d4d0c0e5bd2a) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [AIリサーチで重複を防ぐスプレッドシート項目設計と整理手順【8項目チェック】](https://zenn.dev/andyailab/articles/285c12cd1f8064) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [SSE vs WebSocket: AIストリーミングUIでの使い分けと再接続戦略](https://zenn.dev/aman179102/articles/sse_vs_websockets_ai_streaming-2026) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [AI時代のコードレビューを品質ゲートとして設計する](https://zenn.dev/autoenglab/articles/04-ai-review-quality-gates) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [Rattle入門：AIが書いたコードと、証明が保証すること](https://zenn.dev/kyusuya/articles/rattle-proof-before-trust) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [AI と人間の認識を統一する MAP.md でバイブコーディングを全否定する](https://zenn.dev/tkszenn/articles/1f4a3bf85b6bac) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [チャットの画面の中でスライドを確かめる \| Spec-Driven Presentation Maker (SDPM) 実践 #10](https://zenn.dev/aws_japan/articles/sdpm-practice-10) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [国がAIの暗号研究にブレーキ？NSAの制限案](https://zenn.dev/sugawara_ai/articles/ai-news-20261208) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [自宅でつくる「Claudeふう」ローカルAIエージェント](https://zenn.dev/tokeisan081/articles/zcommunity-post-0142) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [育休中にスマホからAIに頼んでゲーム作ってた話](https://zenn.dev/sdb_blog/articles/007-ikukyu-ai-game) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [AI のための言語「Rattle」を原文で読む：Rust との関係とディスクの使い方](https://zenn.dev/kiratomato/articles/ef6fd87b8e0a38) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [開発開始から72時間で新サービスのbetaをリリース — Tessvia誕生の記録](https://zenn.dev/chooser/articles/tess-006-product-story) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [第八弾 Bee Admin 開発記録](https://zenn.dev/narasuzume/articles/6c0f986742b1ee) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [AIは本当に自分でAPIを見つけられるのか](https://zenn.dev/mp48691/articles/0706ddcbcd0d6f) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [AIを呼ぶな、AIに呼ばせろ](https://zenn.dev/mp48691/articles/1cd92a819a1ec7) *(Zenn – トピック AI)*
+- [ ] 2026-12-19 [学校検索を作りながら学ぶ、ベクトル検索のきほん](https://zenn.dev/handy_inc/articles/8f595408c7230e) *(Zenn – トピック AI)*
+- [ ] 2026-12-20 [考えることは、話すことだった。ループ型Transformerは言葉なしで伝え合えるらしい](https://zenn.dev/lonebula/articles/thinking-is-talking-looped-transformer) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-19 [G検定のシラバス2024は4回直されていた。消えた語・名前が変わった語を第1.4版まで追う](https://zenn.dev/akisawa_takashi/articles/1683e035ccf7ef) *(Zenn – トピック 機械学習)*
