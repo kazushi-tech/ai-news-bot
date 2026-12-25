@@ -188742,3 +188742,60 @@
 - [ ] 2026-12-25 [AIの会社で働く私が、AIを使わない提案も楽しんでいる理由](https://zenn.dev/sboai_tech/articles/f77e88612dc193) *(Zenn – トピック AI)*
 - [ ] 2026-12-25 [Rattleで機械学習ライブラリを作ったら、どんな設計になるだろう？](https://zenn.dev/sunyeul89/articles/rattle-ml-library) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-25 [店舗×週データでWeb広告の追加予算を配分する（2）ランダムフォレストの予測精度と配分の罠](https://zenn.dev/haruguri/articles/ad-budget-analysis-2) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-25T22:14:01.285Z
+- [ ] 2026-12-25 [OpenAI’s rogue model must do better, just like me \| Brief letters](https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-25 [The Guardian view on facing the challenges of AI: time for a new politics of the human \| Editorial](https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-25 [King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-25 [Buying AI Training Images? Check the License, Shutterstock Expert Says](https://www.techrepublic.com/article/news-ai-training-image-license-shutterstock/) *(TechRepublic – Artificial Intelligence)*
+- [ ] 2026-12-25 [Skyroot Expands Into Andhra with New ₹400 Cr Rocket Manufacturing Campus in Tirupati](https://analyticsindiamag.com/ai-news/skyroot-expands-into-andhra-with-new-400-cr-rocket-manufacturing-campus-in-tirupati) *(Analytics India Magazine)*
+- [ ] 2026-12-25 [‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI](https://gizmodo.com/pope-christmas-ai-2000856705) *(Gizmodo – Technology)*
+- [ ] 2026-12-25 [Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’](https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458) *(Gizmodo – Technology)*
+- [ ] 2026-12-25 [Our Favorite io9 Stories of 2026](https://gizmodo.com/our-favorite-io9-stories-of-2026-2000856689) *(Gizmodo – Technology)*
+- [ ] 2026-12-25 [2026 Was Crypto’s Worst Year Ever (and It Isn’t Even Close)](https://gizmodo.com/2026-was-cryptos-worst-year-ever-and-it-isnt-even-close-2000854214) *(Gizmodo – Technology)*
+- [ ] 2026-12-25 [Your next set of power tools may include Bluetooth — here's why](https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/) *(Engadget)*
+- [ ] 2026-12-25 [Here's how much AppleCare cost in 2020 vs. 2026](https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/) *(Engadget)*
+- [ ] 2026-12-25 [Common reasons your iPhone battery can drain while charging](https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/) *(Engadget)*
+- [ ] 2026-12-25 [5 ways Apple's accessibility features have updated with iOS 27](https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/) *(Engadget)*
+- [ ] 2026-12-25 [6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者](https://note.com/min10green/n/nb10d9584369b) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-25 [無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応](https://forest.watch.impress.co.jp/docs/news/2168153.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-25 [AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計](https://gigazine.net/news/20261225-ai-credit-citations/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-25 [『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か - AUTOMATON](https://automaton-media.com/articles/newsjp/20261225-487147/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-25 [OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？](https://gigazine.net/news/20261225-artificial-movie-amazon-studio/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-25 [DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox） \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/25/6165.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-25 [ローカル開発環境をDependabotで安全に更新する \| おそらくはそれさえも平凡な日々](https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-25 [Museでおうちのセキュリティを強化しよう｜アイマスP](https://note.com/freeturn/n/n4107e5f1ace0) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-25 [客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」](https://togetter.com/li/2789654) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ](https://migawari-iv.hatenablog.com/entry/2026/12/25/213021) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [プロと読み解くRuby 4.1 NEWS - STORES Product Blog](https://product.st.inc/entry/2026/12/25/232243) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [モンスト DB の Aurora 移行奮闘記](https://zenn.dev/mixi/articles/3f3206091ff47f) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [「OpenCode」の開発元が新たなプログラミング言語「Blood」を公開。ガベージコレクションを使わず、Rustと同じ「所有権」でメモリを管理｜ゲームメーカーズ](https://gamemakers.jp/article/2026_12_25_155332/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」](https://gigazine.net/news/20261225-disc-image-studio/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか](https://gigazine.net/news/20261225-meta-lawsuit-problem/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [Go 1.28 で答えが変わる、小さな変更の詰め合わせ](https://zenn.dev/mattn/articles/162d0bfd272384) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [食べログ開発本部の2026年振り返り ― 食べログなりのAIエージェント駆動開発を模索した1年 - Tabelog Tech Blog](https://tech-blog.tabelog.com/entry/advent-calendar-20261225) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [@NewsFromGoogle のポスト on X（2026-12-24 00:46） / X](https://x.com/NewsFromGoogle/status/2135763894199050439) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2026/12/25/173726) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [GitHub - data-privacy-stack/presidio: An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.](https://github.com/data-privacy-stack/presidio) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-25 [Jevは速くて安い。では精度は？ 商品選び1,600問で確かめた](https://zenn.dev/aishift/articles/6dc044078cde4b) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [AI開発環境42選を分類したら、最多はIDEでもCLIでもなくADEだった](https://zenn.dev/charge0315/articles/ai-dev-environment-42-ade) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [APIキー管理なしで30以上の動画・音声モデルを横断するローカル編集ワークフロー（OpenMontage Studio V2）](https://zenn.dev/openmontage/articles/3b3b501d2d0dd5) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [証明は通った。0を返すミキサーで ── Anthropic の Rattle で契約の穴を18回のビルドで測る](https://zenn.dev/ryok/articles/rattle-weak-contract-mutation) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [画像・動画生成AIのWebフロントエンド実装：キーフレーム先行ワークフローと生成キュー管理（TypeScript）](https://zenn.dev/lyknjharod/articles/552b3007948caa) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [なぜ、多くの人がAIによってこれまでの人生の努力が無駄になると嘆くのか？](https://zenn.dev/pdfractal/articles/fdb3f58c9a9106) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [AIアシュアランスの導入と実務――保証の質と経済性を両立するために](https://zenn.dev/ghostdrift/articles/46be20095dcd28) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [Safariで暮らすキャラクターを作って、AIに行動を選ばせてみた](https://zenn.dev/batakox/articles/aiboko-autonomous-character) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第2回 ― AIに渡せる情報は、日本の法律が物差し](https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [ダークファクトリーを作るためのメンタルモデルと実装例](https://zenn.dev/ito/articles/a1631a5b666a67) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [Claude Codeで環境変数が効かない原因：settings.jsonのenv上書きと従量課金の切替](https://zenn.dev/detong_hopbase/articles/1f21a4dbd68a4b) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [Coding Agentの並列ツール呼び出しと差分規律：httpx実測で見えたDeepSeek・Kimi・GLM-5.4の設計差](https://zenn.dev/boluoji/articles/0a79c8ac76c71f) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [たった9バイトのコードを書くのに38日かかった話](https://zenn.dev/loach/articles/nine-bytes-in-38-days) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [AI画像生成のプロンプトを再現可能に設計し、ビジュアルの一貫性を確認する方法](https://zenn.dev/codefashiondev/articles/806dbdb20db7ac) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [中小企業庁「AX実装ガイドライン（意見募集版）」を読んで考えた、PDFとGit／PRの併用運用](https://zenn.dev/ai_nexus_jp/articles/sme-ax-guideline-docs-as-code) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [会計AIの条文ハルシネーションをどう見抜くか：公認会計士・星野宇潮がJFinBenchの誤答検証から組んだ4段階チェック](https://zenn.dev/ushikundesu/articles/jfinbench-hallucination-check) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [Claude Code v2.1.337：プラグインを git アドレスで直接導入、実行中のスキルをバックグラウンドへ](https://zenn.dev/miyan/articles/claude-code-plugin-git-install-background-skills) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [１年半でこうなった僕の秘書AI変遷](https://zenn.dev/stafes_blog/articles/nano72mkn-ai-secretary) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [MetaのAI「Muse」で、プログラムを一切書かずに、無料でダイエットアプリを作った話](https://zenn.dev/tamashimon/articles/oreore-dietter) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [自己改善ループが事業全体へ広がる時代のデータ・基盤・組織](https://zenn.dev/biscuit/articles/agent-self-improvement-enterprise-design) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [その日、日本企業は思い出した　サイバー攻撃がいつ来るか、防げるのか分からない恐怖を](https://zenn.dev/zuck3r/articles/a7bae143a17d6d) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [DeBERTa 抜きで原版並みの音質。73 MiB 単一 ONNX 日本語 TTS「KotoLite v1.0」](https://zenn.dev/guangchen233/articles/7aa086316afc46) *(Zenn – トピック 機械学習)*
