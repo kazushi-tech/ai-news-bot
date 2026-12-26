@@ -188799,3 +188799,42 @@
 - [ ] 2026-12-25 [自己改善ループが事業全体へ広がる時代のデータ・基盤・組織](https://zenn.dev/biscuit/articles/agent-self-improvement-enterprise-design) *(Zenn – トピック AI)*
 - [ ] 2026-12-25 [その日、日本企業は思い出した　サイバー攻撃がいつ来るか、防げるのか分からない恐怖を](https://zenn.dev/zuck3r/articles/a7bae143a17d6d) *(Zenn – トピック AI)*
 - [ ] 2026-12-25 [DeBERTa 抜きで原版並みの音質。73 MiB 単一 ONNX 日本語 TTS「KotoLite v1.0」](https://zenn.dev/guangchen233/articles/7aa086316afc46) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-26T03:29:38.895Z
+- [ ] 2026-12-26 [The Cypher 2026 Talks People Still Quote, Two Months On](https://analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote) *(Analytics India Magazine)*
+- [ ] 2026-12-26 [The Best Moments From the 2026 GCC Summit in Goa, in Pictures](https://analyticsindiamag.com/ai-highlights/gcc-summit-2026-best-moments) *(Analytics India Magazine)*
+- [ ] 2026-12-25 [1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026](https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for) *(Analytics India Magazine)*
+- [ ] 2026-12-26 [Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’](https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708) *(Gizmodo – Technology)*
+- [ ] 2026-12-25 [人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由](https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html) *(ITmedia AI＋)*
+- [ ] 2026-12-25 [NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？](https://www.itmedia.co.jp/business/articles/2612/26/news007.html) *(ITmedia AI＋)*
+- [ ] 2026-12-26 [デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった](https://zenn.dev/gixo/articles/ai-digital-design-system) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-26 [エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara](https://note.com/universax/n/n24a54bb0d268) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-26 [神はChatGPT Plusユーザーだった](https://anond.hatelabo.jp/20261225184750) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-26 [美しい鰭はどこまで美しい鰭か](https://anond.hatelabo.jp/20261225154040) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-26 [オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中](https://gigazine.net/news/20261225-open-source-ai-organizing/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-26 [Exner 日本語入力](https://exner.jp/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-26 [1エンジニアで1事業を回すためAI時代にやったこと・やめたこと - inSmartBank](https://blog.smartbank.co.jp/entry/2026/12/25/one-engineer-one-business) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-26 [「Windows Server」で元日0時ちょうどのタスクが実行されないかも、マイクロソフトが注意喚起／回避策は“1分ずらし”](https://forest.watch.impress.co.jp/docs/news/2167905.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-26 [Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方](https://zenn.dev/gemcook/articles/claude-projects-intro) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-26 [Self-evolving Company - 企業の再帰的自己改善｜福島良典 \| LayerX](https://note.com/fukkyy/n/n23f67018410f) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-26 [中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能](https://gigazine.net/news/20261225-tencent-hy4-1-flash/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-26 [GPUレンタルの収益性分析：6機種の試算と不動産投資との比較](https://zenn.dev/phpmyadmin/articles/gpu-rental-vs-real-estate) *(Zenn – トピック LLM)*
+- [ ] 2026-12-26 [AIエージェント開発の教科書 — AI Agent Engineering](https://zenn.dev/chameleon/books/ai-agent-engineering) *(Zenn – トピック LLM)*
+- [ ] 2026-12-26 [AIの効果は、入れる前に測らないと分からない｜海外AI記事ウォッチ #4](https://zenn.dev/dairab001/articles/ai-watch-2026-w52) *(Zenn – トピック LLM)*
+- [ ] 2026-12-26 [DESIGN.mdの現在地：トークンは思った以上に効く。ただし丸投げはできない](https://zenn.dev/ait/articles/design-md-current-state) *(Zenn – トピック LLM)*
+- [ ] 2026-12-26 [AIを使うなら知っておきたい、トークンの基本](https://zenn.dev/hyuunyackman/articles/tokens-basics) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [ローカルLLMを自分で比べたら、間違っていたのは採点のほうだった](https://zenn.dev/tpdd_gm/articles/local-llm-comparison-scoring-trap) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [確定事実（補助輪）を剥がしたら何が割れたか ── 主要10モデル・1,380コール対照で見えた「牌理断層」とV字崩壊](https://zenn.dev/sinonomelab202/articles/0db6bbb490f9b4) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [Kura開発記(3) LLMのSSEストリーミングを止めずにトークン数だけ拾う話](https://zenn.dev/northfield/articles/kura-dev-03-sse-streaming-intercept) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [top_pで消える単語はtemperatureで変わるのか、適用順ごとにPythonで計算してみた](https://zenn.dev/bestaitools/articles/1bbc4f3101e5c2) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [MLflow 3.19で評価データがトレースからサクッと追加できた](https://zenn.dev/rrioh/articles/a9afcc7eab8d0b) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [毎朝のAIリサーチを『リサーチスキル』にやらせてみた(last30days-skill検証)](https://zenn.dev/matsushima_a/articles/day-086-last30days-research-skill) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [ベクトルDBを使わないRAG。PageIndexの「目次をたどる」検索を触ってみた](https://zenn.dev/lonebula/articles/pageindex-toc-reasoning-rag) *(Zenn – トピック LLM)*
+- [ ] 2026-12-25 [RTX 4070 Laptop (8GB) で 253 ページの英語文書を 100% ローカル翻訳して完走するまでにやった全最適化](https://zenn.dev/repogami/articles/b89aee5221c8a2) *(Zenn – トピック LLM)*
+- [ ] 2026-12-26 [リバーシは引き分けだった｜疑問が連鎖してCPUとGPU、将棋、チェスまで行った話](https://zenn.dev/fuetas/articles/30dfa928a2d637) *(Zenn – トピック AI)*
+- [ ] 2026-12-26 [AIエージェントが自分たちの開発環境を改善する仕組み](https://zenn.dev/autoenglab/articles/06-self-improving-agents) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [画面をAIに任せる前に、閉じるものと止め方を決める ― Skydive発表で見えた「確認が入る操作」の線引き](https://zenn.dev/ai_secretary/articles/dddd5ce19de0dd) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [制作のコストと時間を測る \| Spec-Driven Presentation Maker (SDPM) 実践 #16](https://zenn.dev/aws_japan/articles/sdpm-practice-16) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [Claude Code の rm を止めるフックが、git commit まで止めていませんか](https://zenn.dev/uzunaru/articles/claude-code-rm-hook-git-commit) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [第十二弾　Bee Admin 開発記録 （完結編）](https://zenn.dev/narasuzume/articles/738648389c01f2) *(Zenn – トピック AI)*
+- [ ] 2026-12-25 [Google Cloud公式Antigravity 3層メモリ記事に震えた：個人開発で辿り着いた「壊れないAI協働設計」が同じだった話](https://zenn.dev/nexdoor_works/articles/antigravity-3tier-memory-nexdoor-field-report) *(Zenn – トピック AI)*
