@@ -189307,3 +189307,30 @@
 - [ ] 2026-12-26 [同じモデル・同じデータでRecall@5が0.91から0.15に落ちた — 構造化データRAGで仮説を2回捨てた評価設計](https://zenn.dev/tatsuya7899/articles/69_structured-rag-eval-design) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-26 [【アドベントカレンダー24日目】1歩で画像を作るDrifting Modelを拡散モデルと並べて、形のでき方の違いを見てみた](https://zenn.dev/kamijoharuto/articles/advent-2026-drifting-model) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-24 [RTX 4070でQwen3.5-4Bの指示追従を42%→62.7%に伸ばした全記録](https://zenn.dev/youshin/articles/syki-lite-v8-muon-release) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-26T21:07:06.594Z
+- [ ] 2026-12-26 [McKinsey Cracks Down on AI Use by Its Consultants](https://futurism.com/artificial-intelligence/mckinsey-cracks-down-on-ai-use-by-its-consultants) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-26 [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027) *(KDnuggets)*
+- [ ] 2026-12-26 [This North Korean Face-Stealing Hack Was a Masterpiece of Evil](https://gizmodo.com/this-north-korean-face-stealing-hack-was-a-masterpiece-of-evil-2000856779) *(Gizmodo – Technology)*
+- [ ] 2026-12-26 [The ‘Oswald the Lucky Rabbit’ Special Hops to Disney+ in February](https://gizmodo.com/the-oswald-the-lucky-rabbit-special-hops-to-disney-in-february-2000856734) *(Gizmodo – Technology)*
+- [ ] 2026-12-26 [2026 Is the Year Video Games Were the World](https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469) *(Gizmodo – Technology)*
+- [ ] 2026-12-26 [How Fitbits Have Changed From 2009 Vs 2026](https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/) *(Engadget)*
+- [ ] 2026-12-26 [What is the most powerful handheld PC in 2026?](https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/) *(Engadget)*
+- [ ] 2026-12-26 [The 5 coolest new iOS 27 features that came out in 2026](https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/) *(Engadget)*
+- [ ] 2026-12-26 [These older iPad models are less likely to update in 2027](https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/) *(Engadget)*
+- [ ] 2026-12-26 [Microsoft Edge has a built-in feature that can read your articles out loud](https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/) *(Engadget)*
+- [ ] 2026-12-26 [The risks of using old lithium-ion batteries you should know about](https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/) *(Engadget)*
+- [ ] 2026-12-26 [Your Roku got some nifty new features in October 2026](https://www.engadget.com/2352662/roku-new-features-october-2026/) *(Engadget)*
+- [ ] 2026-12-26 [5 Safari alternatives for those looking to ditch Apple's web browser](https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/) *(Engadget)*
+- [ ] 2026-12-26 [How Brick is supposed to help stop you from doomscrolling](https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling/) *(Engadget)*
+- [ ] 2026-12-26 [What is Samsung's One UI Home app and do you need it?](https://www.engadget.com/2352656/samsung-one-ui-home-app-explained/) *(Engadget)*
+- [ ] 2026-12-26 [The One UI 9 security settings you may want to have on](https://www.engadget.com/2352653/one-ui-9-security-settings-have-on/) *(Engadget)*
+- [ ] 2026-12-26 [Why doesn't SpaceX's Starship rocket have landing legs?](https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs/) *(Engadget)*
+- [ ] 2026-12-26 [6 apps we wish we could use with Android Auto](https://www.engadget.com/2354311/apps-we-want-on-android-auto/) *(Engadget)*
+- [ ] 2026-12-26 [You can turn your smartphone into a satellite phone — here's how](https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/) *(Engadget)*
+- [ ] 2026-12-26 [Some of our favorite gadgets serve an extra purpose in winter](https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose/) *(Engadget)*
+- [ ] 2026-12-26 [The simple reason your iPhone's Notification swipe isn't working](https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/) *(Engadget)*
+- [ ] 2026-12-26 [Does the color of your HDMI cable really matter?](https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter/) *(Engadget)*
+- [ ] 2026-12-26 [大半の現役世代は社会に支えられていない｜八月革命](https://note.com/clean_macaw118/n/n3b44cacd76d0) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-26 [3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来／](https://forest.watch.impress.co.jp/docs/news/2160251.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-26 [Transformerが表現できる解を、なぜ勾配降下は見つけられないのか](https://zenn.dev/ai_practitioner/articles/308a72cb9c61cf) *(Zenn – トピック LLM)*
