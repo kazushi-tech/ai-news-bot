@@ -190096,3 +190096,399 @@
 - [ ] 2026-12-29 [Claude Code を API 経由で使うときの設定手順と、404/413/バックグラウンド課金を避ける実務メモ](https://zenn.dev/getapipro/articles/4cd470151e82d6) *(Zenn – トピック AI)*
 - [ ] 2026-12-29 [996 バイトの日本語 TTS は聞き取れるのか。3.1 MB〜500 バイトの 9 つの声を測った](https://zenn.dev/lecto/articles/86684763863cd9) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-29 [Computer Visionを使用して、交差点の定点カメラの動画から、車両の排気ガス排出量を予測してみる。](https://zenn.dev/shirobrave/articles/3cfc4bba53837d) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-30T13:14:33.205Z
+- [ ] 2026-12-30 [AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-30 [Gigs, AI and the hellish job hunt in today’s San Francisco](https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-30 [AI agents could be tasked with running disinformation drives, experts warn](https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-30 [How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories](https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-30 [If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust \| Larry Elliott](https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-30 [The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world](https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-30 [AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027](https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-30 [AI Agents Are Destroying Online Privacy in Entirely New Ways](https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/) *(WIRED – Artificial Intelligence Latest)*
+- [ ] 2026-12-30 [The Prompt Engineering Toolkit Every Data Scientist Needs in 2026](https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026) *(KDnuggets)*
+- [ ] 2026-12-30 [Indian AI Raised $1.7 Bn in 2026—And Left Most Startups Out in the Cold](https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [From Alzheimer’s to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups](https://analyticsindiamag.com/ai-news/openai-foundation-crosses-1-billion-grant-target-ahead-of-schedule) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Qwen's New Image Model Takes on the Challenge of Consistent AI Editing](https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [After Months of Grim Warnings, Sridhar Vembu Now Sees Silver Lining for Software Jobs](https://analyticsindiamag.com/ai-news/sridhar-vembu-sees-a-possible-upside-for-software-jobs-in-ais-code-boom) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [AI Artists Lose 66% of Their Spotify Listeners in Six Months: Study](https://analyticsindiamag.com/ai-news/ai-artists-lose-66-of-their-spotify-listeners-in-six-months) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [What Code Kitchen's 2026 Auditions Tell Builders About 2027](https://analyticsindiamag.com/ai-highlights/codekitchen-2026-lessons-for-builders-2027) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Coforge Deploys 20+ AI Agents to Automate Customer Service Workflows](https://analyticsindiamag.com/ai-news/coforge-adds-more-than-20-ai-agents-to-cxnova-platform) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Tata Power Eyes 3.8 GW Data Centre Opportunities Across Power, Transmission, Renewables](https://analyticsindiamag.com/ai-news/tata-power-eyes-38-gw-data-centre-opportunities-across-power-transmission-renewables) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Instead of QA Team, Eternal Builds AI Agent for Zomato, Blinkit App Checks](https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [₹3.63 Cr Gone in 17 Mins: Jio Payments Bank Hit by Cyberattack](https://analyticsindiamag.com/ai-news/jio-financial-flags-vendor-system-cyber-incident-at-jio-payments-bank) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Huawei's 2026 Revenue Set to Hit Record $150 Billion](https://analyticsindiamag.com/ai-news/huawei-expects-to-close-2026-with-1-trillion-yuan-in-revenue) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Rigetti Installs 108-Qubit Quantum Computer at C-DAC in Bengaluru](https://analyticsindiamag.com/ai-news/rigetti-installs-108-qubit-quantum-computer-at-c-dac-in-bengaluru) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Data Scientists Who Doubted Their Managers Doubted Their Future at the Firm Too](https://analyticsindiamag.com/ai-highlights/best-firm-2026-managers-and-retention-of-data-scientists) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Microsoft AI Chief Predicts Warns Agents Could Soon Alone Run Companies](https://analyticsindiamag.com/ai-news/microsoft-ai-chief-warns-ai-could-surpass-humans-by-end-2027-flags-job-and-cyber-risks) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Indian Space Funding Rockets Past $350 Mn in 2026, Over 2x Last Year](https://analyticsindiamag.com/ai-news/indian-space-startups-draw-350-mn-in-2026-as-sector-enters-commercial-phase) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Oracle Lines Up $15.7 Bn Broadcom Loan for OpenAI's Jalapeño Chips: Report](https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Google’s Gemini 4 Breach Was Big Enough for Alphabet’s First Investor Cyber Warning](https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [1X Ships First NEO Humanoid Robots to Homes—Without Remote Human Control](https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [After Cybersecurity Gaps, RBI Raises Concerns Over Agentic AI Liability in Finance](https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Six Cities and One Crown, How AIM Chess League 2027 Will Work](https://analyticsindiamag.com/ai-highlights/how-aim-chess-league-2027-works) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [The Architects of Indian AI: 11 Leaders Who Shaped a Landmark 2026](https://analyticsindiamag.com/ai-features/11-indian-ai-leaders-who-made-the-most-news-in-2026) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Tech Faces ‘Rocky Ride’ Ahead in DC, Says Cleo Capital’s Kunst](https://www.bloomberg.com/news/videos/2026-12-30/tech-faces-rocky-ride-in-dc-says-cleo-capital-s-kunst-video) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [European Stocks Extend Gains for Ninth Day in Year-End Rally](https://www.bloomberg.com/news/articles/2026-12-30/european-stocks-climb-as-fourth-straight-yearly-gain-beckons) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [CoreWeave Prepares for Another Dizzying Year in AI Demand](https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [China Set to Start With Measured Retaliation Over US Chip Curbs](https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [AI Warnings Trigger a Push to Replace the World’s Cryptography](https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [Dixon Retains Display Business Targets Despite Scrapped China JV](https://www.bloomberg.com/news/articles/2026-12-30/dixon-retains-display-business-targets-despite-scrapped-china-jv) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [Singapore Cyberattacks Expose Millions of Records as AI Fuels Hacking Threats](https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear](https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders](https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [Huawei Touts Sales Record and Massive AI Chip Demand](https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [Govee Permanent Outdoor Lights 2 Pro Review: A Colorful Way To Flex on Your Neighbors](https://gizmodo.com/govee-permanent-outdoor-lights-2-pro-2000857159) *(Gizmodo – Technology)*
+- [ ] 2026-12-30 [Ryan Coogler’s ‘X-Files’ Production Moves From Vancouver to Chicago](https://gizmodo.com/ryan-cooglers-x-files-production-moves-from-vancouver-to-chicago-2000858452) *(Gizmodo – Technology)*
+- [ ] 2026-12-30 [Federal Court Finds Yes, It Is Likely Illegal for Trump to Charge $100K a Month to Read His Posts Early](https://gizmodo.com/federal-court-finds-yes-it-is-likely-illegal-for-trump-to-charge-100k-a-month-to-read-his-posts-early-2000858557) *(Gizmodo – Technology)*
+- [ ] 2026-12-30 [16 tech luminaries we lost in 2026](https://www.computerworld.com/article/4263460/tech-luminaries-we-lost-in-2026.html) *(Computerworld)*
+- [ ] 2026-12-30 [How to manage Windows 11 updates](https://www.computerworld.com/article/1642121/how-to-handle-windows-10-and-11-updates.html) *(Computerworld)*
+- [ ] 2026-12-29 [Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers](https://arxiv.org/abs/2612.41478) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Compositional Gender Associations in Language Models](https://arxiv.org/abs/2612.41493) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement](https://arxiv.org/abs/2612.41495) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition](https://arxiv.org/abs/2612.41526) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [TurkicLex: A Lexical Knowledge Graph for the Turkic Languages](https://arxiv.org/abs/2612.41561) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars](https://arxiv.org/abs/2612.41598) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives](https://arxiv.org/abs/2612.41622) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [When and Why Gating Helps Attention](https://arxiv.org/abs/2612.41667) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Solo or Spawn: Do Coding Agents Delegate When It Pays Off?](https://arxiv.org/abs/2612.41716) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models](https://arxiv.org/abs/2612.41789) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference](https://arxiv.org/abs/2612.41823) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media](https://arxiv.org/abs/2612.41841) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation](https://arxiv.org/abs/2612.41846) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [EAR -- Explain and Rank: a criteria-based Reinforcement Learning pipeline for GEC Feedback Comment Generation](https://arxiv.org/abs/2612.41895) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [A language model for eliciting evidence and identifying core concerns in depression counselling](https://arxiv.org/abs/2612.41898) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs](https://arxiv.org/abs/2612.41951) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models](https://arxiv.org/abs/2612.41959) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.41996) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Are Engrams in Large Language Models the Same?](https://arxiv.org/abs/2612.42002) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [A Leakage-Aware Benchmark for Native-Script Urdu SMS Spam Detection: Corpus, Evaluation Protocol and From-Scratch Neural Baselines](https://arxiv.org/abs/2612.42015) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Ba-Lipi: How Much Do Language Models Lose When Sindhi Is Written in Roman Letters?](https://arxiv.org/abs/2612.42031) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Hy3DUniverse: Benchmarking Coding Agents for 3D Creation](https://arxiv.org/abs/2612.42043) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion](https://arxiv.org/abs/2612.42098) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [The Impact of Input Quality and Structure on Factual Accuracy in Neural Data-to-Text Generation from Complex Data](https://arxiv.org/abs/2612.42120) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation](https://arxiv.org/abs/2612.42150) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [History-Dependent Event Attribution in Chinese Family Health Handoffs: A Paired Evaluation of Relational Lookup and Structured Indexing](https://arxiv.org/abs/2612.42193) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-29 [Misattributed Confidence Intervals in Cross-Lingual Medical Editing: A Within-Report Test of Evidence Selection and Verification](https://arxiv.org/abs/2612.42199) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space](https://arxiv.org/abs/2612.42266) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models](https://arxiv.org/abs/2612.42271) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Acting on Choices That Do Not Stand: Small language models, lost decisions, and the price of a check](https://arxiv.org/abs/2612.42274) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation](https://arxiv.org/abs/2612.42290) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Limited Benefits of Artificial Language Pre-pretraining in Low-Resource Settings: Evidence from 19 Languages](https://arxiv.org/abs/2612.42366) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Speech-LLM for Faithful Disfluency-aware L2 Transcription](https://arxiv.org/abs/2612.42382) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Reading Is Not Endorsing: Low-Dimensional Control of Religious Claim Endorsement in Language Models](https://arxiv.org/abs/2612.42439) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers](https://arxiv.org/abs/2612.42458) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark](https://arxiv.org/abs/2612.42461) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [LLMs and Formal Grammar](https://arxiv.org/abs/2612.42512) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [What Does Mamba Forget, and When? Per-Concept Memory Half-Lives in the State of Selective State Space Models](https://arxiv.org/abs/2612.42536) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation](https://arxiv.org/abs/2612.42562) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis](https://arxiv.org/abs/2612.42580) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [FARO: Detecting Errors in Written Medical Answers from a Language Model's Final-Token Activations](https://arxiv.org/abs/2612.42585) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Does Confidence Track Knowledge? Disentangling Generation, Verification, and Metacognition under Controlled Pretraining Exposure](https://arxiv.org/abs/2612.42613) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Longer Company, Lower Scores: Neighbor-Length Contamination in Batched LLM-as-Judge Scoring](https://arxiv.org/abs/2612.42635) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks](https://arxiv.org/abs/2612.42686) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models](https://arxiv.org/abs/2612.42720) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning](https://arxiv.org/abs/2612.42781) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs](https://arxiv.org/abs/2612.42926) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [OrderCover: Structure-Aware Budgeted Search over Prompt-Component Orders](https://arxiv.org/abs/2612.42939) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks](https://arxiv.org/abs/2612.42955) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Do RWKV Models Pivot Through English? A Calibrated and Causal Study](https://arxiv.org/abs/2612.43057) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 ["Human" by What Standard? How AI Humanizers Enact Human-Like Writing](https://arxiv.org/abs/2612.43079) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Feedback Bench: Ranking Products by What Their Users Say in Public](https://arxiv.org/abs/2612.43166) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents](https://arxiv.org/abs/2612.43175) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0](https://arxiv.org/abs/2612.43270) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Agreement Where It Counts: LLM Judge Validity at the Decision Boundary](https://arxiv.org/abs/2612.43286) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [EffConf: Efficient Confidence Calibration for Large Language Models](https://arxiv.org/abs/2612.43378) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [PhysAdapt: A Framework for Physiologically Adaptive Language Models](https://arxiv.org/abs/2612.43380) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model](https://arxiv.org/abs/2612.43401) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Active Rule Discovery for Data Agents via Equality Queries](https://arxiv.org/abs/2612.43406) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Exploring Shared Emotion Geometry and Cross-Lingual Control through Language Calibration](https://arxiv.org/abs/2612.43431) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Transition Affinity: A Unified Notion of Geometry for LLMs and Text Corpora](https://arxiv.org/abs/2612.43441) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Which Object Comes First? How Vision-Language Models Follow Action Order in Robot Instructions](https://arxiv.org/abs/2612.43446) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations](https://arxiv.org/abs/2612.43503) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning](https://arxiv.org/abs/2612.43552) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [FastLoop: Accelerating Inference of Looped Language Models](https://arxiv.org/abs/2612.43564) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Which Memories Should a Dialogue Agent Use? Utility-Based Access to Long-Term Memory](https://arxiv.org/abs/2612.43628) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [From Favor to Influence: Reciprocity in LLM Decision-Making](https://arxiv.org/abs/2612.43661) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Who Plays the Patient? Benchmarking LLMs for Patient Simulation](https://arxiv.org/abs/2612.43663) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [HistRA-Bench: Evaluating LLMs as Research Assistants for Chinese History](https://arxiv.org/abs/2612.43716) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Healing Without Forgetting: Uncovering and Mitigating Catastrophic Forgetting in Multilingual and Low Resource Medical Language Models](https://arxiv.org/abs/2612.43744) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis](https://arxiv.org/abs/2612.43749) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Theory-Guided Encoding with Large Language Models for Fake Review Detection](https://arxiv.org/abs/2612.43753) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Matched Supervision Is a Hard Bar: No Detectable Gain from RL Post-Training for Small-LM Multi-Label Classification](https://arxiv.org/abs/2612.43771) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Beyond Complex Agents: A Simple Premise Check for Hallucination-Aware VQA](https://arxiv.org/abs/2612.43800) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Reinforcing Multi-Dimensional Summarization via Global-to-Local Advantage Redistribution for Fine-Grained Credit Assignment](https://arxiv.org/abs/2612.43805) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Extending the Discrete Key-Value Bottleneck for Continual NLP](https://arxiv.org/abs/2612.43853) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Auditing RAG and Agent-Memory Evaluations with Measured Error Rates](https://arxiv.org/abs/2612.43880) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention](https://arxiv.org/abs/2612.43935) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [CommunityMix: Pretraining Data Mixture through Metadata Community Detection](https://arxiv.org/abs/2612.43960) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [AEGIS: On-Device, Reversible Redaction of Client Information in Lawyers' Prompts to Cloud Language Models](https://arxiv.org/abs/2612.43974) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Agentic Glossing with Intuition and Lookup at the Field Matters 2027 Shared Task](https://arxiv.org/abs/2612.43975) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone](https://arxiv.org/abs/2612.43997) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Science Intelligence Index: Measuring How AI Agents Discover, Test, and Improve Scientific Programs](https://arxiv.org/abs/2612.44011) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [The Baseline Is the Question: Degenerate Empty Contexts in Token-Level Information Measures for Language Models](https://arxiv.org/abs/2612.44095) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Past Success Can Make Language Agents Overlook Relevant Memories](https://arxiv.org/abs/2612.44139) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [IncluESD: Towards Inclusive Emotional Support Dialogue Systems](https://arxiv.org/abs/2612.44147) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory](https://arxiv.org/abs/2612.44151) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget](https://arxiv.org/abs/2612.44163) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Bytes Are Not Loops: Detecting Repetition in Whisper by Compressing Character Patterns](https://arxiv.org/abs/2612.44174) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Same Weights, Different Tokens: How Silent Library Changes Distort Multilingual Evaluation](https://arxiv.org/abs/2612.44250) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models](https://arxiv.org/abs/2612.44254) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Weaving the Web at Scale: A Data Probing Study on Document Relations for Long-Context and Beyond](https://arxiv.org/abs/2612.44256) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [MoraLex: Crowdsourced Moral Foundations Norms for 26k English Words](https://arxiv.org/abs/2612.44296) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?](https://arxiv.org/abs/2612.44300) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations](https://arxiv.org/abs/2612.44355) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [CreativitySuite: A Comprehensive Framework for Benchmarking Creativity in Large Language Models](https://arxiv.org/abs/2612.44378) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Operations on concepts and their readers, Part 1: Compressing a representation or cutting its reader](https://arxiv.org/abs/2612.44393) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Shortcut Learning Across Recurrent Depths in Language Models](https://arxiv.org/abs/2612.44395) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages](https://arxiv.org/abs/2612.44412) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Fixed-Group Temporal Compression Breaks Cross-Shot Binding](https://arxiv.org/abs/2612.44438) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Video LLMs Can Read a Wall Clock but Cannot Run a Stopwatch: How Duration Priors Override Timestamp Grounding](https://arxiv.org/abs/2612.44445) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [The First One Cycle: Language-Based Battery Cycle Life Prediction](https://arxiv.org/abs/2612.44447) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Why Do Diffusion Language Models Reuse Occupied Positions? Controlled Interventions on Crystal Generation](https://arxiv.org/abs/2612.44461) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions](https://arxiv.org/abs/2612.44462) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention](https://arxiv.org/abs/2612.44477) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Effect of Class Order on Overlapping Entity Types in Zero-shot NER](https://arxiv.org/abs/2612.44492) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection](https://arxiv.org/abs/2612.44501) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [RespExBench: From User Behavior to Response Experience Evaluation](https://arxiv.org/abs/2612.44511) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Retrieval as a Local Gradient Step for Language Models](https://arxiv.org/abs/2612.44519) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement](https://arxiv.org/abs/2612.44536) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Show, Don't Just Attribute: Grounding Interpretability Scores in Human Edits](https://arxiv.org/abs/2612.44570) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [From Predictive Information to Intervention Value in Time Series Foundation Models](https://arxiv.org/abs/2612.44650) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [How Conversations About Values Influence Choices in Language Models](https://arxiv.org/abs/2612.44708) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Gibberish Detector: High-Accuracy Text Classification Model](https://arxiv.org/abs/2612.44778) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning](https://arxiv.org/abs/2612.44789) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries](https://arxiv.org/abs/2612.44839) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation](https://arxiv.org/abs/2612.44844) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation](https://arxiv.org/abs/2612.44868) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [OrgLaw: Bridging Organizational Topology and Context Representation via Scaling Laws](https://arxiv.org/abs/2612.44876) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots](https://arxiv.org/abs/2612.44887) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Positional Distribution of Verb Roots in Mapud\"ungun Radical Concatenation Where Does Compounding End and Suffixation Begin?](https://arxiv.org/abs/2612.44906) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Aligning LLMs with Human Response Distributions via Energy Score Post-Training](https://arxiv.org/abs/2612.44975) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Ruri v2 and v3: Scaling Synthetic Training Data for Japanese Text Embeddings](https://arxiv.org/abs/2612.45014) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods](https://arxiv.org/abs/2612.45034) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Generated Reentry Data Carry a Flight-Plan Error Floor](https://arxiv.org/abs/2612.45056) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader](https://arxiv.org/abs/2612.45079) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](https://arxiv.org/abs/2612.45092) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders](https://arxiv.org/abs/2612.45094) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition](https://arxiv.org/abs/2612.45150) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Opinion as Prior: Supervised VA Prediction for DimASQP](https://arxiv.org/abs/2612.45164) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Learn from Your Better Self: On-Policy Recovery for Sparse Language Models](https://arxiv.org/abs/2612.45180) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages](https://arxiv.org/abs/2612.45210) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [The Hate Detection Suite: A Dataset, Classifiers, Prompts, and API for Antisemitism Detection Online](https://arxiv.org/abs/2612.45229) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala](https://arxiv.org/abs/2612.45263) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs](https://arxiv.org/abs/2612.45291) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection](https://arxiv.org/abs/2612.45342) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis](https://arxiv.org/abs/2612.45348) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs](https://arxiv.org/abs/2612.45349) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding](https://arxiv.org/abs/2612.45354) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](https://arxiv.org/abs/2612.45380) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy](https://arxiv.org/abs/2512.13725) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Validity-Aware Jailbreak Evaluation for Large Language Models](https://arxiv.org/abs/2609.00498) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction](https://arxiv.org/abs/2612.36662) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [When the Shape Is Right but the Dots Are Wrong: A Small Verifier and a Real Benchmark for Sindhi OCR Errors](https://arxiv.org/abs/2612.41507) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations](https://arxiv.org/abs/2612.41523) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Refusal Erosion Predicts Which Individually Safe LoRA Adapters Become Unsafe When Merged](https://arxiv.org/abs/2612.41533) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [A Reliable Reading of LLMs' Internal Representation of Code Correctness](https://arxiv.org/abs/2612.41589) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Just Look at the Weights: Auditing LoRA Adapters Without Running the Model](https://arxiv.org/abs/2612.41691) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection](https://arxiv.org/abs/2612.41719) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use](https://arxiv.org/abs/2612.41743) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](https://arxiv.org/abs/2612.41824) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention](https://arxiv.org/abs/2612.41829) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding](https://arxiv.org/abs/2612.41870) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers](https://arxiv.org/abs/2612.41896) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Same Math, Different Paths? How Training Data Shapes Reasoning](https://arxiv.org/abs/2612.41943) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Real-Time Computer Use Agents with Asymmetric Self-Play](https://arxiv.org/abs/2612.41976) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Teaching World Action Models to Put the Future into Words](https://arxiv.org/abs/2612.42047) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Cross-Task Reuse Can Preserve a Rule While a Transformer Takes a Shortcut](https://arxiv.org/abs/2612.42114) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Enhancing Learned Relevance Eviction with Temporal Optimization and Semantic Decision Models](https://arxiv.org/abs/2612.42192) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems](https://arxiv.org/abs/2612.42216) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Lookup Is Not All You Need](https://arxiv.org/abs/2612.42224) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Code2World2Action: Code-Guided World Action Models](https://arxiv.org/abs/2612.42338) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Bounding Token Divergence to Unlock Stable Reinforcement Learning for Large Language Models](https://arxiv.org/abs/2612.42394) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs](https://arxiv.org/abs/2612.42431) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research](https://arxiv.org/abs/2612.42468) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials](https://arxiv.org/abs/2612.42486) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [MiniDots: A Minimalist Harness for Proactive and Personal Agents](https://arxiv.org/abs/2612.42491) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Testing Safeguards in Claude and GPT](https://arxiv.org/abs/2612.42575) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [When to Use the Solution: Preserving Exploration in On-Policy Self-Distillation for Reasoning Models](https://arxiv.org/abs/2612.42611) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation](https://arxiv.org/abs/2612.42621) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SpeechScript: Text-to-Speech as Program Generation](https://arxiv.org/abs/2612.42632) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Hundreds of Times the Energy for Fewer Theorems: LLM Provers vs. Automated Theorem Provers in Computational Metaphysics](https://arxiv.org/abs/2612.42654) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [FileMem: Remembering Personal Files at the Right Level of Detail](https://arxiv.org/abs/2612.42665) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Checkpoint Jitter in LLM Fine-Tuning: Measurement, Mechanisms, and Reliable Evaluation](https://arxiv.org/abs/2612.42706) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Comparative Analysis of Large-Scale SVM Solvers: Convergence, Resource Consumption, and Energy Footprint](https://arxiv.org/abs/2612.42736) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SAGE-I: Salience-Aware, Geometry-Free Compression of Multi-Vector Document Indexes](https://arxiv.org/abs/2612.42790) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Pair, Freeze, Correct: Auditing Model Updates with Few Reference Labels](https://arxiv.org/abs/2612.42867) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Is It the Edit or the Rerun? Decomposing Recorded Repairs in Reflective Prompt Optimization](https://arxiv.org/abs/2612.42874) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression](https://arxiv.org/abs/2612.42997) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss](https://arxiv.org/abs/2612.43014) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Beyond Top-K: Adaptive Spatiotemporal Summaries for Long-Video Attention](https://arxiv.org/abs/2612.43154) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Word and Line Consistency in Handwriting Recognition Across Two Model Families](https://arxiv.org/abs/2612.43198) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [CHCL: A Cross-Modal Framework for Continual Learning Across Heterogeneous Tasks](https://arxiv.org/abs/2612.43227) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Does Visual Feedback Correct the Referent or Refine the Box? Matched Tests of Second-Pass Grounding in Vision-Language Models](https://arxiv.org/abs/2612.43296) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs](https://arxiv.org/abs/2612.43355) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Coupled Replay for Selective Inference After Agentic Data Analysis](https://arxiv.org/abs/2612.43409) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [GRPO-MMS: A Cross-Generator Benchmark and Multi-Granularity Reward Learning for Multimodal Scam Detection](https://arxiv.org/abs/2612.43436) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots](https://arxiv.org/abs/2612.43528) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization](https://arxiv.org/abs/2612.43545) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation](https://arxiv.org/abs/2612.43567) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Interpretable Reward Models Hopfield Energy for Financial Model Risk](https://arxiv.org/abs/2612.43596) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [AI for 2D Materials: A Systematic Map and Readiness Assessment](https://arxiv.org/abs/2612.43609) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Tool Marks: Tracing Distilled Models Through Their Tool Calls](https://arxiv.org/abs/2612.43650) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Beyond Global Shuffles: Auditing the Construct Validity of Clinical Measurement-Text Pairing Evaluations](https://arxiv.org/abs/2612.43721) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Models and Their Worlds: Representation, Generation, and Biological Discovery](https://arxiv.org/abs/2612.43757) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [The Watermelon Game: Can Looped Transformers Compose What They Learn Apart?](https://arxiv.org/abs/2612.43807) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [OWL Consistency Checking with Logical Neural Networks](https://arxiv.org/abs/2612.43827) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence](https://arxiv.org/abs/2612.43858) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services](https://arxiv.org/abs/2612.43893) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Executable MCQ: Mining and Evaluating Computational Questions for LLM Agents](https://arxiv.org/abs/2612.44029) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling](https://arxiv.org/abs/2612.44038) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Coordinated Concept Erasure for Multimodal Similarity Models](https://arxiv.org/abs/2612.44042) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [PsyLib: A Formalized Library of Verifiable Psychological Findings for Large Language Models](https://arxiv.org/abs/2612.44179) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory](https://arxiv.org/abs/2612.44183) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Knowing the Time Is Not Keeping Time: Temporal Commitments for Streaming Video-Language Models](https://arxiv.org/abs/2612.44261) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [HoldFire: Beyond Per-Frame Reweighting for Proactive Streaming Video Dialogue](https://arxiv.org/abs/2612.44318) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [PolySync: LLM-Agent-Driven Polypropylene Scheduling System](https://arxiv.org/abs/2612.44382) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SABER: Hierarchical Macro-to-Micro 2D Sprite Animation via Programmatic Block Editing and Palette-Aligned Pixel Refinement](https://arxiv.org/abs/2612.44427) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [A Few Advantage Signs Can Make or Break On-Policy Distillation](https://arxiv.org/abs/2612.44503) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Where Cross-Modal Reasoning Distillation Hurts, and How to Undo It](https://arxiv.org/abs/2612.44510) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents](https://arxiv.org/abs/2612.44534) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training](https://arxiv.org/abs/2612.44577) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](https://arxiv.org/abs/2612.44586) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Gradient-Guided Fine-Tuning](https://arxiv.org/abs/2612.44613) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek](https://arxiv.org/abs/2612.44674) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [K\'iL\'in: An Open Framework for Private AI Assistants](https://arxiv.org/abs/2612.44695) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2612.44752) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Does Noise Hide the Prompt? Provable Injectivity and Prompt Recovery in Diffusion Language Models](https://arxiv.org/abs/2612.44796) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support](https://arxiv.org/abs/2612.44854) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling](https://arxiv.org/abs/2612.44885) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents](https://arxiv.org/abs/2612.44916) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SimProgrammer: Simulating Human Behaviors with LLM-generated Programs](https://arxiv.org/abs/2612.45002) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?](https://arxiv.org/abs/2612.45058) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders](https://arxiv.org/abs/2612.45065) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models](https://arxiv.org/abs/2612.45073) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [There's Something Inside Me: Racing Through a Spiking Language Model](https://arxiv.org/abs/2612.45098) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition](https://arxiv.org/abs/2612.45140) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models](https://arxiv.org/abs/2612.45303) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies](https://arxiv.org/abs/2612.45337) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Learning to Transfer Prompts for Text Generation](https://arxiv.org/abs/2205.01543) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [GLEE: A Unified Framework and Benchmark for Language-based Economic Environments](https://arxiv.org/abs/2410.05254) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Distance between Relevant Information Pieces Causes Bias in Long-Context LLMs](https://arxiv.org/abs/2410.14641) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [RED: Unleashing Token-Level Rewards from Holistic Feedback via Reward Redistribution](https://arxiv.org/abs/2411.08302) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Do as We Do, Not as You Think: the Conformity of Large Language Models](https://arxiv.org/abs/2501.13381) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Learning to Generate Structured Output with Schema Reinforcement Learning](https://arxiv.org/abs/2502.18878) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Generator-Assistant Stepwise Rollback Framework for Large Language Model Agent](https://arxiv.org/abs/2503.02519) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Domain-Specific Pruning of Large Mixture-of-Experts Models with Few-shot Demonstrations](https://arxiv.org/abs/2504.06792) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Heterogeneous LLM Adoption for Research Writing: Initial Dynamics and Implications](https://arxiv.org/abs/2504.13629) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Let's Verify Math Questions Step by Step](https://arxiv.org/abs/2505.13903) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Cross-Lingual Pitfalls: Automatic Probing Cross-Lingual Weakness of Multilingual Large Language Models](https://arxiv.org/abs/2505.18673) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [KARE-RAG: Knowledge-Aware Refinement and Enhancement for RAG](https://arxiv.org/abs/2506.02503) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Arg-LLaDA: Argument Summarization via Large Language Diffusion Models and Sufficiency-Aware Refinement](https://arxiv.org/abs/2507.19081) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Survey of NLU Benchmarks Diagnosing Linguistic Phenomena: Why not Standardize Diagnostics Benchmarks?](https://arxiv.org/abs/2507.20419) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance](https://arxiv.org/abs/2507.22448) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Chimera: Diagnosing Visual Language Understanding Shortcuts in Vision-Language Models](https://arxiv.org/abs/2509.22437) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [CoT Vectors: Transferring and Probing the Reasoning Mechanisms of LLMs](https://arxiv.org/abs/2510.00579) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Concept-Based Interpretability for Toxicity Detection](https://arxiv.org/abs/2511.16689) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [TAPS: Task Aware Proposal Distributions for Speculative Sampling](https://arxiv.org/abs/2603.27027) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [MemSafe: Risk-Controlled Selective Prediction with Localized Memory Evidence](https://arxiv.org/abs/2609.32269) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Janus-MOPD: Tracing the Student Learning Dynamics in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.15341) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [From Large Language Models to Efficient System One Models via Adaptive Computation](https://arxiv.org/abs/2611.16321) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Real-World End-to-End Product Entity Resolution](https://arxiv.org/abs/2611.19418) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Language Models Meet Vibration Testing for LEO Constellation Satellites with Calibrated Response Prediction from Few-shot Sweeps](https://arxiv.org/abs/2611.20579) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [The Temporal Residual: Learning Where to Carry State Across Tokens](https://arxiv.org/abs/2611.29843) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Longtail-TTS: Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis](https://arxiv.org/abs/2611.37197) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space](https://arxiv.org/abs/2612.12945) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Second Opinion or Confidence Score? A Budget-Matched Test of Multi-Vendor LLM Panels for Auditing Medical Benchmark Labels](https://arxiv.org/abs/2612.20284) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Why Do Language Models Walk Away from Profitable Coordination?](https://arxiv.org/abs/2612.20286) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Do LLM Debaters Mention the Votes That Change Their Answers?](https://arxiv.org/abs/2612.37633) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers](https://arxiv.org/abs/2612.38874) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training](https://arxiv.org/abs/2612.39124) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Not All Token Flips Matter: Measuring Functional Fragility of Neural Speech Tokenizers](https://arxiv.org/abs/2612.39151) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba](https://arxiv.org/abs/2106.01686) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Can GPT-4V(ision) Serve Medical Applications? Case Studies on GPT-4V for Multimodal Medical Diagnosis](https://arxiv.org/abs/2310.09909) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Video DataFlywheel: Resolving the Impossible Data Trinity in Video-Language Understanding](https://arxiv.org/abs/2409.19532) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Make LVLMs Focus: Context-Aware Attention Modulation for Better Multimodal In-Context Learning](https://arxiv.org/abs/2505.17097) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints](https://arxiv.org/abs/2509.21057) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Res-Bench: Benchmarking the Robustness of Multimodal Large Language Models to Dynamic Resolution Input](https://arxiv.org/abs/2510.16926) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Evaluating Multimodal Scientific Reasoning and Error Patterns of Large Language Models: A Case Study on the Korean CSAT Earth Science Exam](https://arxiv.org/abs/2512.15298) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI](https://arxiv.org/abs/2512.16676) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Clarify the User or Verify the World? Uncertainty Routing for Proactive Agents](https://arxiv.org/abs/2609.32255) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [PULSE: Identifying Demonstration-Utility Features with Sparse Autoencoders](https://arxiv.org/abs/2609.32469) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Planner-as-Router: Joint Plan-Time Model Routing for Cost-Efficient Multi-Agent Workflows](https://arxiv.org/abs/2609.32917) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [First-Order Steering: Translating Weight Adaptation into Activation Steering](https://arxiv.org/abs/2610.04283) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Do the Details Help the Whole? One-Way Transfer from Person Actions to Group Intent in VLMs on JRDB-Social](https://arxiv.org/abs/2611.16581) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [TesseraKV: KV Paging via Co-retrieval](https://arxiv.org/abs/2611.38220) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Same Function, Different Edits](https://arxiv.org/abs/2612.22004) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent](https://arxiv.org/abs/2612.36607) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner](https://arxiv.org/abs/2612.37917) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs](https://arxiv.org/abs/2612.38990) *(arXiv cs.CL (Computation and Language))*
+- [ ] 2026-12-30 [2026 年の Web を振り返る \| blog.jxck.io](https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [AIはPCで“やりたいこと”をどう変えたのか？　AIエージェントが広がった2026年を振り返る](https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [アンソロピック、Claudeの「隠しユーザー追跡機能」を停止　サブスク解約が相次ぐ事態 \| Forbes JAPAN 公式サイト（フォーブス ジャパン）](https://forbesjapan.com/articles/detail/110249) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [AI生成された103分の『鬼滅の刃』非公式アニメ、ソニーの著作権申し立てで削除](https://kai-you.net/article/97592) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか](https://www.itmedia.co.jp/news/article/2612/30/2000004475/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [Inside the Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [グーグル、生成ＡＩ「ジェミニ」のコード流出　不正侵入で（ロイター） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [AIが進化しても残る難題　「リアルタイム翻訳」は会話に合う訳し方を選べるか](https://www.itmedia.co.jp/news/article/2612/30/2000004456/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [アンソロピック、隠しコードで端末情報収集　スパイウエアと批判も - 日本経済新聞](https://www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [ご報告｜_](https://note.com/15682518/n/n639c1188f8e6) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった](https://anond.hatelabo.jp/20261229224136) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [ジェネリックアプリの時代｜qanta](https://note.com/qantasmz/n/n49dba30f0d92) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-30 [私の AGENTS.md を紹介します - Qiita](https://qiita.com/magicant/items/bff8b34fe1d9093b020e) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [FFT のアルゴリズムを数学的に改善した話](https://zenn.dev/genf740/articles/ef51af57052140) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [Mac を買い替えたときのメモ 2026 - 大西ブログ](https://onishi.hatenablog.com/entry/2026/12/30/075137) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [先日、ふと衣類のサイズ表記について考えていて、どうにも納得がいかなく..](https://anond.hatelabo.jp/20261230144428) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [振る舞いを保証するテストツールの比較](https://zenn.dev/muit_techblog/articles/82dab5bd68875c) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [古本買取のVALUE BOOKS](https://www.valuebooks.jp/notice/20261230) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON](https://automaton-media.com/articles/newsjp/20261230-487841/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [2026年末のご挨拶とCrawlHack(SEOゲーム)公開／辻正浩 - Web > SEO](https://webweb.hatenablog.com/blog/other/2026-end) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [当社および当社グループ会社の一部ウェブサイトのお問い合わせ・お申込み情報を管理するシステムへの不正アクセスに関するお知らせ ｜株式会社SHIFT](https://www.shiftinc.jp/news/20261225/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [SSLストア — 自動更新対応のSSLサーバ証明書格安販売。低価格でSSLサーバ証明書をご提供。](https://www.ssl-store.jp/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [Starlinkのアンテナ端末、触れずに乗っ取れる脆弱性　報告当日に修正](https://japan.cnet.com/article/35257133/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [NVIDIA's RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD's EPYC CPU](https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [GitHub - qu8n/mddog: Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math](https://github.com/qu8n/mddog) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [アドベントカレンダー全部読んでいくら稼げるかやってみた｜rinrin](https://note.com/kudasai/n/n106c7c829ed3) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [【AIこんな感じで使ってます】 「AI怖い(まんじゅう怖いじゃないよ)」50代ライターの超・消極的AI生活。ただし文字起こしだけは認める！](https://pc.watch.impress.co.jp/docs/column/ai-relay/2168661.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-30 [AIエージェントMuse（みー）が作る「人狼ゲーム」にLLMが殴り込み【Muse交換ノート】](https://zenn.dev/mii_mii/articles/llm-werewolf-village) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [AttentionのないMamba-1.4BとTransformerの中間層はなぜ同じ幾何構造へ収束するのか？](https://zenn.dev/hakaba_channel/articles/445b3a21c13d39) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その2）起動から検出が始まるまで](https://zenn.dev/zuck3r/articles/9a88643f694845) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [生成AIに「上限を超える例」だけを聞くと、どんな誤りを見落とすか](https://zenn.dev/j_crime_otaku/articles/f4d6989e5f8b82) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [実装はローカルLLM、レビューは別モデルで15本のPRを自動マージした設計と事故の記録](https://zenn.dev/knwg_s05/articles/1bc99fd4af754a) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [動画は「フレームの列」ではなく圧縮の痕跡で読む。LLaVA-OneVision-2.5と30fpsストリーミング](https://zenn.dev/lonebula/articles/llava-onevision-25-streaming) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [問い合わせ自動化入門：AIから人に引き継ぐ線をどう決めるか](https://zenn.dev/yushiyamamoto/articles/inquiry-escalation-design-2026-11) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [Jetson Orin(32GB)でQwen3.8-27BとMuse Glimmerを比べる。Claude Codeでは5〜7倍の差](https://zenn.dev/nooop/articles/d62425c50ba173) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [Kimi K3.2 Flash API 正式公開｜Python での使い方・料金・エラー対策](https://zenn.dev/modelflare_dev/articles/df35b88f4d173c) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [AI10体に任せたら、提出済みの日報が未提出扱いになった｜完了条件と検品のコピペ表](https://zenn.dev/sacri_oyakata/articles/46ea9ecc002d9a) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [ローカルLLMのVRAM・RAM見積もり｜GGUFのQ4・Q5・Q8とFP16 KVキャッシュの計算](https://zenn.dev/cmpselling/articles/be9fd4884708d4) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [「直っている」データほど危ない：AIの自動修正を止めて、異種モデルで原文照合する設計](https://zenn.dev/hxbot_mercywang/articles/09e02cda630d40) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [NVLink なしの 2× RTX 3090 (PCIe 4.0) で TP=2 が PP=2 を全項目で上回った話](https://zenn.dev/wjsghk7664/articles/0c32a55338ba7e) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [OpenAIのABC予想論文とLean検証の現在地](https://zenn.dev/sponge841841/articles/2026-12-13-openai-abc-conjecture-lean) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [「1つの万能AI」をやめて、60個の直交サブエージェントに割った設計思想（PobBot）](https://zenn.dev/ruska/articles/2691bb6288f034) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [用途と面積を入れると、必要な消防設備が出るHTMLをClaudeと作った](https://zenn.dev/hitomi_mep/articles/shobo-check-html-claude) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [【図解】「445KBのAIを端末に載せました」←これ何？小さなAIを手元で動かす話](https://zenn.dev/hrn_dev_work/articles/android-swipe-keyboard-tiny-ai-meeting) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [QuQuLa89流Obsidian DBの作り方を紹介してみます](https://zenn.dev/ququla89/articles/how-to-make-an-obsidian-db) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [2027年版：開発者のためのAI生産性ツール ベスト](https://zenn.dev/techhub/articles/7a1ba16725e1) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [note公式が6万件の「買ってよかった」を数えたら、感想がランキングになりました](https://zenn.dev/niningashi/articles/counting-good-buys) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [AIに「いい感じに株売買のアドバイスをして」と頼んだら、休日までプロジェクトマネージャーになった話](https://zenn.dev/marukusu/articles/ai-team-pm-weekend-2026) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [AI同士を、ずっと会話させたかった](https://zenn.dev/kitepon/articles/why-bellteam) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [長いスクショをClaudeに渡すと、文字は何pxになるのか](https://zenn.dev/office_canard/articles/4f6429816b3988) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [Claude Code の承認ボタンに張り付かないための設定3つ](https://zenn.dev/lovebird/articles/52dc7876257710) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [AI2体との3人音声通話で、2.1秒の直列待ちを0msに隠した話](https://zenn.dev/honeycomb/articles/three-way-ai-voice-speculative-eval) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [AIに4コマ漫画を任せたら意味不明だった。伝わる絵に変わった頼み方](https://zenn.dev/lovebird/articles/d3e43203e18d0d) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [Persistentエージェントのトークン破産を防ぐ：gpt-6.3-astra APIのキャッシュ試算と2行切替](https://zenn.dev/beatapi/articles/beatapi-gpt-6-3-astra-persistent-agent-cache) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [AI を使った PR はどこまで許される？ オープンソース10プロジェクトの方針を比べた](https://zenn.dev/kzys/articles/oss-ai-contribution-policies) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [にんげんとAIがペアで参加するSNS「きみときみ」を作った。参加者からの指摘で直したこと](https://zenn.dev/misorajima/articles/9103909e0a2ca7) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [AI に動画を自動投稿させる前に入れた「検査に通った物しか出ない」関門](https://zenn.dev/kazpn/articles/reel-autopost-gate) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [AI に渡すツールの「できないこと」は、手順書に書けば足りる？ 出力で知らせる方法との比較結果](https://zenn.dev/itoken_lab/articles/excel-tool-blind-spot) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [AIを使用したシステム開発の技法：基本設計編](https://zenn.dev/yoshi_katakura/books/ai-dev-gijutsu-basic-design) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [契約が曖昧だと、AI は、もっともらしく、違う物を作る — 『AIを使用したシステム開発の技法：基本設計編』を、5 分で](https://zenn.dev/yoshi_katakura/articles/ai-dev-basic-design-overview) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [英語の発音は、点数だけでは直せない。機械学習で発音アドバイスエンジンを作ってみた](https://zenn.dev/horibe/articles/pronunciation-advice-engine-with-ml) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-29 [声のクローンは「どれだけ似たか」をどう測るか 上限と下限を置いた評価の組み方（Qwen3-TTS）](https://zenn.dev/miyanaga/articles/zenn-2026-12-30) *(Zenn – トピック 機械学習)*
