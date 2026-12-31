@@ -190573,3 +190573,75 @@
 - [ ] 2026-12-30 [BigQuery MLで請求額を溶かさないための3つの習慣](https://zenn.dev/ml_joshibu/articles/5_cost_management) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-30 [Gemma 4 E2B のアーキテクチャ解説と、それを用いた動画解析](https://zenn.dev/shure/articles/gemma4-e2b-video-explained) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-30 [39 MB の音声認識 TinyASR をブラウザで動かす。1 分の会議が 1.1 秒、ただし短い返事が消える](https://zenn.dev/lecto/articles/966aa3c6a9e6c6) *(Zenn – トピック 機械学習)*
+
+## Collected on 2026-12-31T03:57:32.738Z
+- [ ] 2026-12-31 [Black Box: The Chatbots \| Life Raft \| Ep 4 – podcast](https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-31 [CES 2027: Samsung’s Rumoured Humanoid, Intel’s Nova Lake, and Every Big Leak So Far](https://analyticsindiamag.com/ai-trends/ces-2027-samsungs-rumoured-humanoid-intels-nova-lake-and-every-big-leak-so-far) *(Analytics India Magazine)*
+- [ ] 2026-12-30 [Maybank Singapore Cyber Hacker Exploited Authentication Gaps](https://www.bloomberg.com/news/articles/2026-12-30/maybank-singapore-hacker-exploited-online-authentication-flaws) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [Sunrise CEO Warns on US-China Critical Minerals Feud](https://www.bloomberg.com/news/videos/2026-12-31/sunrise-ceo-warns-on-us-china-critical-minerals-feud-video) *(Bloomberg Technology)*
+- [ ] 2026-12-30 [Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid](https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others](https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164) *(Gizmodo – Technology)*
+- [ ] 2026-12-30 [Satoshi Nakamoto May Have Mined Early Bitcoin With a PS3](https://gizmodo.com/satoshi-nakamoto-may-have-mined-early-bitcoin-with-a-ps3-2000859093) *(Gizmodo – Technology)*
+- [ ] 2026-12-30 [Release Roger Corman’s ‘Fantastic Four,’ You Cowards](https://gizmodo.com/release-roger-cormans-fantastic-four-you-cowards-2000859018) *(Gizmodo – Technology)*
+- [ ] 2026-12-30 [The TVs from CES 2027 that have been announced so far](https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/) *(Engadget)*
+- [ ] 2026-12-31 [ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究](https://www.itmedia.co.jp/news/article/2612/31/2000004461/) *(ITmedia AI＋)*
+- [ ] 2026-12-31 [PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す](https://www.itmedia.co.jp/news/article/2612/31/2000004474/) *(ITmedia AI＋)*
+- [ ] 2026-12-31 [池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは](https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/) *(ITmedia AI＋)*
+- [ ] 2026-12-30 [生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み](https://www.itmedia.co.jp/business/articles/2612/31/news004.html) *(ITmedia AI＋)*
+- [ ] 2026-12-30 [生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます](https://www.itmedia.co.jp/business/articles/2612/31/news003.html) *(ITmedia AI＋)*
+- [ ] 2026-12-31 [開発環境現状確認 2026/12](https://zenn.dev/smartcamp/articles/ee8b50090c294b) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出 \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261231de99599) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [AI 時代の開発と「形式検証」 〜 なぜ今 形式検証なのか 〜 \| ドクセル](https://www.docswell.com/s/3402128/K3JP6M-2026-12-29-214841) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [USG Follow-Up Joint Statement on Post-Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日](https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策](https://studiomasakaki.com/articles/13180167/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [vol.013 今、AI開発で起こっていること──Anthropic内部モデルのMETR調査レポート解説 - kazeto.jp](https://kazeto.jp/2026/12/30/vol-013-%E4%BB%8A%E3%80%81ai%E9%96%8B%E7%99%BA%E3%81%A7%E8%B5%B7%E3%81%93%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E2%94%80%E2%94%80anthropic%E5%86%85%E9%83%A8%E3%83%A2%E3%83%87%E3%83%AB/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [プログラマ廃業へのカウントダウン](https://anond.hatelabo.jp/20261230233652) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」](https://gigazine.net/news/20261230-open-notebook/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [Claudeデスクトップアプリ、同意を得ずにシステム情報収集　批判受け削除（Impress Watch） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [能力主義の終わり｜とし山とし夫](https://note.com/toshio_t_44/n/n5ca4f6a4f233) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2026-12-31 [Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個](https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [アマゾンの防犯カメラ「Ring」、本体を盗まれるもクラウドの録画が捜査に貢献](https://k-tai.watch.impress.co.jp/docs/news/2168158.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [大きめの地震の時、大人しめのエンジニアが咄嗟に背後のロッカーを支えて手前のデスクにいた女性を下に隠れるように誘導、後にその女性と付き合った話がキュンとくる](https://togetter.com/li/2792584) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [実家に帰ったら、ゲームをしない親なのになぜかPS5がある…？ 事情を聞いたらまさかのAmazon誤配送で「そんな事ある！？オブザイヤー」](https://togetter.com/li/2792412) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ](https://blog.serverworks.co.jp/ops-agent-insident-investigation) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [【特集】 スズキ「e SKY」を買ったMT派の筆者、初EVに約1カ月乗って分かった電費と走り](https://pc.watch.impress.co.jp/docs/topic/feature/2168688.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [セルラー版iPadを中心とした生活⑤INFOBAR ZEROで完成したiPhone無しの生活｜アニヤマ2](https://note.com/alert_guppy2242/n/n5f19daa4758e) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出](https://gigazine.net/news/20261230-google-gemini-attack/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる](https://www.cnn.co.jp/business/35257154.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2026-12-31 [2027年に来るとされるAgent SwarmでOSSを作ってみた話](https://zenn.dev/holy_fox/articles/agent-swarm-message-board) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [2026年末最新のローカルLLM、イチオシはGemma 4!](https://zenn.dev/acntechjp/articles/zenn-local-llm-2026-ranking) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [コーディングエージェントのランタイム解剖：KV Cache のメモリ予算、事前圧縮、権限境界、並列委派を読み解く7つの視点](https://zenn.dev/redreamality/articles/503f79ffdc71a1) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [命令とデータを分けられない前提で、Claude Codeの防御を強制力の順に積む](https://zenn.dev/xim2jp_tokyo/articles/neta-76-zenn-summary) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [2026年のAIモデル史　消えた9.3ポイントの行方](https://zenn.dev/folkbench/articles/0dd75fcd24d461) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [Claude 5.6 vs GPT-6.3 Astra のコーディング性能と API 費用](https://zenn.dev/modelflare_dev/articles/2fca4f5d5324bd) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [「モデルを縛る」のではなく「規格を縛る」——AIを生産ラインのライン工として運用する5重ハーネス実論](https://zenn.dev/maosagontin/articles/2f28d0dcf1e1d0) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [AIの記憶は増やすより棚卸しが難しい。消さずに「候補」だけ出させる運用にした](https://zenn.dev/kurikinton/articles/80471288f9381c) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [AIエージェントと2ヶ月、毎朝の新聞とラジオを作り続けた制作記](https://zenn.dev/miyu9muses/articles/production-diary-2026) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [pstack作者poteto氏が語る「3つのスキル」：手順集から原則・目標・実測へ](https://zenn.dev/kentaro36/articles/pstack-three-skills-poteto) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [マルチエージェント本番化の技術書4選](https://zenn.dev/makitech/articles/20261231_book_ref) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [人による改ざん・捏造・隠蔽はAIで検知できるのか：現在地と展望](https://zenn.dev/headwaters/articles/4c51a24fcead21) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [172 MB・出力トークン 0 で判断する専用ルーター syki-decision の仕組み（syki）](https://zenn.dev/youshin/articles/syki-decision-172mb-zero-token-router) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [脅威モデリングのやり方を、返金する AI エージェントで試してみた](https://zenn.dev/perdurant_tech/articles/threat-modeling-ai-agent) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [Gemini Decisions APIで「相談できる受付窓口」を作った話](https://zenn.dev/naenotenet/articles/4e9fa95ec11878) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [服飾の本は、国の大臣に助言できるか：専門分野の語彙を取り除いた試行](https://zenn.dev/timnish/articles/maxims-2026-12) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [自宅PCに自作キャラを召喚した ― ローカルLLMを脳に、耳・口・目・記憶・Web UIまで作った話](https://zenn.dev/kerobot/articles/a0df658316cbf0) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [LLMに投資判断をさせない設計を1冊の技術書にまとめました](https://zenn.dev/colorfulwave/articles/a71495e477a413) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [『LLMに投資判断をさせない設計 — 評価エンジン構築とバイアス排除の実践記録』](https://zenn.dev/colorfulwave/books/27e9b1d50e1549) *(Zenn – トピック LLM)*
+- [ ] 2026-12-30 [StrataでQwen4-35B-A3Bを実測：RTX 4070 12GBは103.7、5060 Ti 16GBは87.2 tok/s](https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4070-12gb-rtx5060-ti-16gb) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [管理画面を WebMCP 対応するとき、本番バンドルに 1 行も残さない設計](https://zenn.dev/hacaoo/articles/ca94fc9b1762a1) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [安いAIでモデルは作れた。でも間違い探しは任せきれない【実用化検証・後編】](https://zenn.dev/tamon_it_lab/articles/38026a0bcf7417) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [AIコーディングで「ついでに直しました」を防ぐ](https://zenn.dev/realbios/books/7bbd8662c18047) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [AIの「できました」を信じる前に――数値・根拠・矛盾の査読術](https://zenn.dev/realbios/books/e436d279571b11) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [議事録AIの無料版3つを同じ文字起こしで比べた実測：誤りは各1件以下だった](https://zenn.dev/komichiseisaku/articles/40fea817148be4) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [ローカルAIチームの作業を途中から再開する：引き継ぎ記録と承認レシートの設計](https://zenn.dev/hxbot_mercywang/articles/1cae70a73da85a) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [Fireflies.aiを同じ会議音声で測った実測：手直しは7か所、無料のアップロードは3件までだった](https://zenn.dev/komichiseisaku/articles/4bd33e1c0b47ba) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [AIコーディングで見落としやすい誤りを、形式手法で見つける](https://zenn.dev/josiah_tuite/articles/formal_methods_zenn) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [コードを書かずにAIへ丸投げして、ブラウザゲームを18本公開した話](https://zenn.dev/marunage_koubou/articles/b5216010210ca0) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [神の存在証明に学ぶLeanの活用と限界について](https://zenn.dev/uzuraming/articles/22b705a5d94195) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [資格試験の勉強アプリをHTML1枚で作った — 「正解だけ長い選択肢」をつぶすまで](https://zenn.dev/hitomi_mep/articles/licentiapp-exam-apps-html-cloudflare) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [MCP Eventsを知らしめたい](https://zenn.dev/mojamoja/articles/mcp-events-waiting) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検](https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [強いエンジンは、まだ盤上にいない。876局の記録](https://zenn.dev/azally/articles/63333e127059f5) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [Claude Codeで作ったゲーム、自動テストで最後まで動くのに「適当に全員採用してもクリアできる」穴があった](https://zenn.dev/shacikku3/articles/ai-game-tests-passed-but-not-a-game) *(Zenn – トピック AI)*
+- [ ] 2026-12-30 [XGBoostとは？勾配と曲率から決定木の分岐を決める仕組みを図解](https://zenn.dev/dsvislab/articles/xgboost-explained) *(Zenn – トピック 機械学習)*
