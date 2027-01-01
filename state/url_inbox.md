@@ -190913,3 +190913,68 @@
 - [ ] 2027-01-01 [LLM の Attention で使う Q・K・V はどうやって作るのか（Query・Key・Value）](https://zenn.dev/dt6m6t9/articles/llm-attention-qkv) *(Zenn – トピック 機械学習)*
 - [ ] 2027-01-01 [LLM の Attention は Q・K・V で何を計算しているのか（Query・Key・Value）](https://zenn.dev/dt6m6t9/articles/llm-attention-qkv-calculation) *(Zenn – トピック 機械学習)*
 - [ ] 2027-01-01 [ロボットの模倣学習で1ステップ予測と20ステップ予測を比較してみた。16回ずつ学習して見えた成功率のばらつき](https://zenn.dev/aungkaung1928/articles/d59f72c1ce2d58) *(Zenn – トピック 機械学習)*
+
+## Collected on 2027-01-01T22:56:51.317Z
+- [ ] 2027-01-01 [How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality](https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [CT scans on asymptomatic patients are not the best use of resources \| Letter](https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [Inside the lobbying war over the US AI laws](https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [Martin Rowson on new year 2027 – cartoon](https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [China proposes law to curb runaway AI models, raising hope of US safety pact](https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [Black Box: The Chatbots \| The Line \| Episode 5](https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [Anthropic Apologizes for Sharing Claude Chat and Location Data](https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data) *(Bloomberg Technology)*
+- [ ] 2027-01-01 [Top Democrat Jeffries Calls for AI Development Pause, FT Says](https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says) *(Bloomberg Technology)*
+- [ ] 2027-01-01 [US Says It’s Giving Nearly $475 Million of the Crypto It Seized From Iran to Terrorism Victims](https://gizmodo.com/us-says-its-giving-nearly-475-million-of-the-crypto-it-seized-from-iran-to-terrorism-victims-2000859408) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [Anthropic Apologizes for Another Privacy Mishap While Everyone’s Celebrating the New Year](https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks](https://gizmodo.com/virginia-becomes-the-latest-state-to-declare-a-state-of-emergency-over-cyberattacks-2000859372) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [The Films and Shows You Should Be Streaming in January 2027](https://gizmodo.com/the-films-and-shows-you-should-be-streaming-in-january-2027-2000857399) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [Trump’s Ban on Chinese EVs Surely Is a Win for Detroit, Right?](https://gizmodo.com/trumps-ban-on-chinese-evs-surely-is-a-win-for-detroit-right-2000859346) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [77 New Sci-Fi, Fantasy, and Horror Books Releasing in January](https://gizmodo.com/77-new-sci-fi-fantasy-and-horror-books-releasing-in-january-2000856315) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [Historian Finds Unknown Lawsuit Against Shakespeare, Filling a ‘Crucial Gap’ in His Life Story](https://gizmodo.com/historian-finds-unknown-lawsuit-against-shakespeare-filling-a-crucial-gap-in-his-life-story-2000859022) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor](https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/) *(Engadget)*
+- [ ] 2027-01-01 [Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach](https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/) *(Engadget)*
+- [ ] 2027-01-01 [2027年を“AI実装元年”にできるか否かの分かれ道とは](https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html) *(ITmedia AI＋)*
+- [ ] 2027-01-01 [セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した - Qiita](https://qiita.com/01rabbit/items/7c7e48b517f43945182a) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 \| ソフトアンテナ](https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [How we exposed customer account details on December 30](https://37signals.com/notice/2026-12-30/post-mortem) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ](https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [人に見せるREADMEをもっとリッチにしよう](https://zenn.dev/9me/articles/a56f10b524878f) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [ESP32-S3を小型サーバーにするOSを個人が開発 - FabScene（ファブシーン）](https://fabscene.com/new/news/espix-esp32-s3-unix-like-os-ssh-server/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ](https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [組織観点から�IAM Identity CenterとIAMの設計を考える](https://speakerdeck.com/nrinetcom/zu-zhi-guan-dian-kara-iam-identity-centertoiamnoshe-ji-wokao-eru) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [typeretの紹介 — typeret](https://typeret.app/blog/introducing-typeret/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [2冊目のKindleのEPUB、電子書籍が出ました！『すいすいすいようび2 今日も頑張りましょう！』TRI-CHILIAD // ver.54.772 - すいすいすいようび](https://suisuisuiyoubi.hatenadiary.jp/entry/2026/12/31/075705) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [5社AI協働の実機デモ動画公開と、Python+SQLite 9/9→v2.2（23/23）実測ガバナンス——異種AI協働の実験報告（6）](https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-06) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [Git を知らなくても使える agent-native-paper-repo ガイド――「たこつぼ」に入らない研究記録の残し方](https://zenn.dev/vitroid/articles/agent-native-paper-repo-guide-2026) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [AIに還元率を推定させたら、4/20件で数字が合わなかった話](https://zenn.dev/tachibanana0/articles/ai-return-rate-estimation) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [70万リクエスト実測で学ぶ X (Twitter) API 設計：レイテンシ・twitterapi.io移行・MCP連携](https://zenn.dev/jqzdev/articles/f742f749d9fe64) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [AIエージェントのためのソフトウェア開発スキル集「agent-skills」を公開しました](https://zenn.dev/naoyoshinori/articles/b51b4a9e805209) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [stream-jsonの過去エラー残骸で正常回答が上書きされる問題とPython中継デーモンの修正](https://zenn.dev/df_blogger/articles/daemon-error-masking-ai-response-quota-trap) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [Chrome拡張 MV3 で YouTube 字幕を7秒以内に64言語翻訳する設計（HTTP 206 部分配信）](https://zenn.dev/jamaknara/articles/f400e8d189aad3) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [非対称 6× V100 と 2 ノード 9× V100 (RoCEv2) で 95B / 422B MoE を回した話](https://zenn.dev/wjsghk7664/articles/cecec15bd6ae95) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [DeepSeek V4.1 Flash の TTFT・TPS を Node.js で実測し、Cline の体感を改善する](https://zenn.dev/bujuantools/articles/510caed70c4dfb) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [Anthropicの新言語Rattleが気になったのでZip解凍ツールを作ったら、テスト3,000回でも見えない1行があった](https://zenn.dev/kei013144/articles/648fc54547c955) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [AIが¥32,480を732,480円と読んだ。検算の結果は「一致」だった](https://zenn.dev/kensaurus/articles/d6e30b5ced99bc) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [ローカルLLMに実務を任せてみた：最初の落とし穴は推論パラメータ（第1回）](https://zenn.dev/hushed_lantern/articles/19c59ba17018e2) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [RAG（検索拡張生成）とは？LLMに資料を探して読ませる仕組みを図解](https://zenn.dev/dsvislab/articles/rag-explained) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [32K で KV を量子化しても検索結果は落ちるのか](https://zenn.dev/harkbox/articles/ca104499fda445) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [ローカルの翻訳 AI と Claude で、試験問題の訳を6言語で比べた — ミャンマー語とネパール語で、日本語のまま返すモデルがあった](https://zenn.dev/suisei498/articles/4aa18a742a407b) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [AI Agent Development: What CTOs Need Before Production](https://zenn.dev/vincent_dev/articles/95e8a011f4a711) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [iPhoneで文字を打ちたくなくて、日本語キーボードを自作した](https://zenn.dev/libart/articles/6053c5908edb69) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [既存大規模コード（SVN/C++）でAIに「壊さない修正パッチ」を作らせるSKILL設計と品質ゲート](https://zenn.dev/bean_circle_eng/articles/76c4b32131c6cd) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [SaaSの製品デモ動画を自動化する技術設計：クラウドブラウザ操作×音声同期ワークフロー（2027）](https://zenn.dev/demotoolai/articles/fba3e820437a34) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [既存大規模コードでAIに「壊さない修正とレビュー」を任せるSKILL設計実践ガイド](https://zenn.dev/bean_circle_eng/books/350857fc3416a7) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [社員約90人の会社が約600時間を減らした順序 ― AIが提案し、人が決め、承認済みだけをつなぐ](https://zenn.dev/ai_secretary/articles/6ebf8623f71d8c) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [Google マップのAPI代が高い。AIと一緒に原因を探してみた](https://zenn.dev/shin0yamaao/articles/maps-api-ai-testing-draft-12) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [AIに任せた定期タスクの完了判定を「実行した」ではなく「成果物URL・実ファイル確認」にする運用設計](https://zenn.dev/sarary_holiday/articles/8954416f78932b) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [Claude Code Agent Teams入門｜複数セッションの連携とサブエージェントとの違いを公式ドキュメントで整理](https://zenn.dev/ai_lab_0358/articles/agent-teams-intro) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [年末に辞書が検証され、元日に予想が降ってきた — ラングランズとOpenAI math 55本](https://zenn.dev/bartomo/articles/langlands-openai-math-55) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [今日の市場ブリーフィング](https://zenn.dev/bambampurin/articles/2026-10-06-market-daily) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [国内コールセンターのAI活用約一割を読み解く、電話対応の記録設計](https://zenn.dev/mokudesignworks/articles/ai-phone-support-metrics) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [AI時代の理解負債 — DIKUWモデルで考える開発の引き継ぎ](https://zenn.dev/bur/articles/ai-understanding-debt-dikuw) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [「システム設計を学ぶゲーム」を作り始めたら、1週間で夜の街を歩くゲームになった](https://zenn.dev/chouakira/articles/debagu-game-found-its-core) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [Claude Codeで設計してCodexに疑わせる 4回レビューさせて分かった癖](https://zenn.dev/masayan1126/articles/claude-code-design-codex-review) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [新年に何か始めたいけど、何をしよう。画面をなぞるとキッカケが出てくるアプリを作った](https://zenn.dev/lecto/articles/23a4739092928c) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [Before calling the return an answer / 返ってきたものを答えと呼ぶ前に](https://zenn.dev/irisworlds/articles/16a843402298ed) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [鳥やカエルの鳴き声を聞き分ける Kaggle コンペ「BirdCLEF+ 2026」の解法：CPU だけで動かす](https://zenn.dev/t5kit/articles/birdclef-2026-perch-cpu) *(Zenn – トピック 機械学習)*
+- [ ] 2027-01-01 [法律用語向けに Qwen3-ASR を追加学習した 2 か月の全記録：合成音声 6 万本、聞き取りの崩れ、重みの混ぜ合わせ、TTS の誤読](https://zenn.dev/toridelaw/articles/qwen3-asr-legal-finetune-record) *(Zenn – トピック 機械学習)*
+- [ ] 2027-01-01 [【MiniCPM-o 5.5】見ながら、話しながら、考えてツールも使う AI のアーキテクチャと技術検証](https://zenn.dev/shure/articles/minicpm-o-55-video-explained) *(Zenn – トピック 機械学習)*
