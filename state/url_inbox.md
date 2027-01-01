@@ -190741,3 +190741,111 @@
 - [ ] 2026-12-31 [需要予測の精度を wMAPE で測ると、売れない日が多い品目は 0% になる: 理由と測り直し方](https://zenn.dev/onocchi0037/articles/0d22c980327ab6) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-31 [推薦が481回表示されて、受け入れられたのは10回。小売AIの効果をどう測るか](https://zenn.dev/paxdare_labo/articles/online-grocery-swap-recommendations) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-31 [検証ログ96本と「0件の朝」が変えた、理由を残す仕組み｜ALPHA FORGE 年末総決算 2026](https://zenn.dev/charge0315/articles/alpha-forge-2026-yearend) *(Zenn – トピック 機械学習)*
+
+## Collected on 2027-01-01T04:10:59.718Z
+- [ ] 2027-01-01 [Black Box: The Chatbots \| The Line \| Ep 5 – podcast](https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-31 [FTSE 100 ends the year 10% up despite war and rising interest rates](https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-31 [Black Box: The Chatbots \| Life Raft \| Episode 4](https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4) *(The Guardian – Artificial Intelligence)*
+- [ ] 2026-12-31 [Ohio State President Remakes University Around AI, Says Students Are “Guinea Pigs of Our Time”](https://futurism.com/artificial-intelligence/ohio-state-president-university-ai-students-guinea-pigs) *(Futurism – Artificial Intelligence)*
+- [ ] 2026-12-31 [How long will I live, doc? AI may one day tell you](https://theconversation.com/how-long-will-i-live-doc-ai-may-one-day-tell-you-291453) *(The Conversation – Artificial intelligence (AI))*
+- [ ] 2026-12-31 [Here’s to a Year of Innovating Interestingly](https://spectrum.ieee.org/weird-times-in-tech) *(IEEE Spectrum – Artificial Intelligence)*
+- [ ] 2026-12-31 [Joe Gatto and Syntilay Launch 3D-Printed Shoe](https://www.bloomberg.com/news/videos/2026-12-31/joe-gatto-and-syntilay-launch-3d-printed-shoe-video) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [Virginia Is Fifth State to Declare Emergency After Cyberattacks](https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera](https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls](https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [Gary Gensler on IPO Market Outlook for 2027](https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [Tesla Heads for Yearly Decline; Micron Falls Again \| Stock Movers](https://www.bloomberg.com/news/videos/2026-12-31/tesla-heads-for-yearly-decline-micron-falls-again-video) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [Dan Ives Sees Markets Mispricing Tech Opportunities in 2027](https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video) *(Bloomberg Technology)*
+- [ ] 2026-12-31 [Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler](https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler) *(Bloomberg Technology)*
+- [ ] 2027-01-01 [‘Ahsoka’ Season 2 Trailer Shows Off Lightsaber Action](https://gizmodo.com/ahsoka-season-2-trailer-shows-off-lightsaber-action-2000859299) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [Tesla’s Robot Soccer Promo Addresses Criticism, Raises More Questions](https://gizmodo.com/teslas-robot-soccer-promo-addresses-criticism-raises-more-questions-2000859302) *(Gizmodo – Technology)*
+- [ ] 2026-12-31 [Basecamp Owner Reports Breach of 76,000 Accounts, Says It Accidentally Left Key in Public for a Year](https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288) *(Gizmodo – Technology)*
+- [ ] 2026-12-31 [Bitcoin Takes Major Step Toward Securing Itself Against Quantum, AI Attacks](https://gizmodo.com/bitcoin-takes-major-step-toward-securing-itself-against-quantum-ai-attacks-2000859286) *(Gizmodo – Technology)*
+- [ ] 2026-12-31 [Deflating New Tesla Cybercab Details Emerge, Clarifying What ‘Owners’ Actually Own](https://gizmodo.com/deflating-new-tesla-cybercab-details-emerge-clarifying-what-owners-actually-own-2000859284) *(Gizmodo – Technology)*
+- [ ] 2026-12-31 [Everything to Remember About ‘3 Body Problem’ Ahead of Season 2](https://gizmodo.com/everything-to-remember-about-3-body-problem-ahead-of-season-2-2000857380) *(Gizmodo – Technology)*
+- [ ] 2026-12-31 [YouTuber Plays GTA VI on Pregnancy Test](https://gizmodo.com/youtuber-plays-gta-vi-on-pregnancy-test-2000857082) *(Gizmodo – Technology)*
+- [ ] 2026-12-31 [A Mysterious Germ May Have Killed a Dog in Illinois. Scientists Want to Know If It’s Spreading](https://gizmodo.com/a-mysterious-germ-may-have-killed-a-dog-in-illinois-scientists-want-to-know-if-its-spreading-2000858322) *(Gizmodo – Technology)*
+- [ ] 2026-12-31 [Marvel, Ninjago, and ‘Star Wars’ Lead a Massive Lego January](https://gizmodo.com/marvel-ninjago-and-star-wars-lead-a-massive-lego-january-2000857458) *(Gizmodo – Technology)*
+- [ ] 2026-12-31 [In 2026, the AI Industry Bet Its Future on Data Centers. Now It’s Getting Nervous](https://gizmodo.com/in-2026-the-ai-industry-bet-its-future-on-data-centers-now-its-getting-nervous-2000855153) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [FCC grants second approval for an orbital AI data center](https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/) *(Engadget)*
+- [ ] 2026-12-31 [Are Googlebooks powerful enough to replace your daily laptop?](https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/) *(Engadget)*
+- [ ] 2026-12-31 [5 free diagnostic apps any PC owner can use](https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/) *(Engadget)*
+- [ ] 2026-12-31 [This Hollywood actress helped pave the way for Wi-Fi and Bluetooth](https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/) *(Engadget)*
+- [ ] 2026-12-30 [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) *(Hugging Face Blog)*
+- [ ] 2027-01-01 [強化学習は人類の敵か味方か　「報酬ハッキング」の深い闇](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100111/122300194/) *(日経クロステック IT)*
+- [ ] 2027-01-01 [スマホ値引き規制の見直し　大手3社と楽天が対立](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100110/122300194/) *(日経クロステック IT)*
+- [ ] 2027-01-01 [AIによる侵入テストに落とし穴　新たな脆弱性を招くおそれ](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/) *(日経クロステック IT)*
+- [ ] 2027-01-01 [LLM改変で「裏口」仕込む新手法　合言葉で攻撃コマンド生成](https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/122300154/) *(日経クロステック IT)*
+- [ ] 2027-01-01 [GPU](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/091900172/121600040/) *(日経クロステック IT)*
+- [ ] 2027-01-01 [PHPの脆弱性、影響が広がったのはなぜ？](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800014/121600115/) *(日経クロステック IT)*
+- [ ] 2027-01-01 [HTTPのバージョンごとの機能を押さえる](https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/071500225/121700018/) *(日経クロステック IT)*
+- [ ] 2027-01-01 [2027年、AI支配の「滑らかすぎる社会」に抗う　凹凸に宿る熟練工の思想](https://xtech.nikkei.com/atcl/nxt/column/18/00139/123000112/) *(日経クロステック IT)*
+- [ ] 2026-12-31 [図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック](https://www.itmedia.co.jp/business/articles/2701/01/news005.html) *(ITmedia AI＋)*
+- [ ] 2027-01-01 [「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono](https://note.com/viz2k/n/naa78d24ee1a5) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [読者の皆さまへの年賀状2027 - しいたげられた🍄‍🟫しいたけ](https://www.watto.nagoya/entry/2027/01/01/003000) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [紅白の裏では一方、テレ東の美川憲一は君の想像を超える…もうバケモノじゃねぇか「左上に体力ゲージがあるのかと思った」「エンタメしてんなぁｗ」](https://togetter.com/li/2793150) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [もっとも効果的な、AI臭のする文章の脱臭スキル](https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先](https://note.com/teba_eleven/n/n33d4e23ac125) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう \| やねうら王 公式サイトやねうら王 公式サイト](https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [Claudeやめた - まいの雑記帳](https://mq1.dev/entry/P3T88MOdMBMY) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/31/6200.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [みんな現状維持が良い。 AIが仕事を奪う恐怖の消費構造](https://anond.hatelabo.jp/20261231134748) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [Excelのガントチャートも高額SaaSもやめた。現役PMPが「HTMLファイル1枚」のPMツールを20日間でv2.4まで育てた記録｜LEE ｜ PMP × 現役インフラエンジニア](https://note.com/joyful_toucan209/n/na2961dee9c61) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [士業vs私立文系ホワイトカラー、先にギュられるのはどっちか｜納豆🔩/Z世代上京上昇エリサラの憂鬱](https://note.com/natto1919/n/ne03b9eda0825) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation](https://github.com/OWASP/CVE-Lite-CLI) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [AI 2027](https://ai-2027.com/ja) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」](https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement](https://github.com/poteto/brainmaxxing) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [「仕事思い出してやめてくれってなった」NHKの「ゆく年くる年」でまさかのサイバーセキュリティ企業（NTT）を中継、休み中のエンジニアにダメージを与えてしまう](https://togetter.com/li/2793261) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [LINEヤフー、地方自治体のAI活用へ社員30人出向　デジタル格差縮小へ - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [2026年振り返り　—ハッカーと画家とマタギ - ゆううきブログ](https://blog.yuuk.io/entry/2026/retrospective2026) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [カシオの電子辞書でLinux 6.12を起動、大学生がコード一式を公開 - FabScene（ファブシーン）](https://fabscene.com/new/make/exhacked-word-casio-ex-word-linux/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [ntw: タブだけの Wayland コンポジタを Go で作成した](https://zenn.dev/shougo/articles/ntw-window-manager) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [GitHub - nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references](https://github.com/nihui/h3-ncnn-vulkan) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [大企業を辞めてFDEを一年やってみた【2026年振り返り】｜こやじま](https://note.com/koyaaarr/n/n8f04fe9ebc08) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [2027年のソフトウェアエンジニアの生存戦略｜サカモト@エンジニアキャリア論](https://note.com/sakamoto_582/n/nbb51e7e59f0d) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [Raspberry Pi Pico 2 W単体でLinuxを起動、個人が開発 - FabScene（ファブシーン）](https://fabscene.com/new/news/raspberry-pi-pico-2-w-picolinux-linux-no-psram/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [データ分析基盤を作ってみよう～設計編～](https://speakerdeck.com/nrinetcom/detafen-xi-ji-pan-wozuo-tutemiyou-she-ji-bian) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [公式ページが3週間止まり、検索が約10倍。ポケふた個人サイトの1年と、復旧後の赤字 - ポケふた巡りと pokefuta.com 開発記](https://mookie.hatenablog.com/entry/2026/12/31/225357) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [AIワームが工場を爆発させる - ラック・セキュリティごった煮ブログ](https://devblog.lac.co.jp/entry/20261218) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [KVキャッシュ約1/60。2K学習で32Kまで外挿する新型LLM「Nova mid-MLA」](https://zenn.dev/nova_ai/articles/7ed209e5a566c3) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [AIの買い物推薦はモデル更新でどう変わるか — 日本のECで推薦シェアを測る設計](https://zenn.dev/paxdare_labo/articles/ai-shopping-recommendation-share) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [AI要約の前にURLの表記ゆれをまとめる｜Pythonで消す差を決めて重複排除](https://zenn.dev/yunisuta/articles/ai-url-python-llm-automation-cdpdzt) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [LoRAとは？仕組みから学習・推論までをPythonで理解する](https://zenn.dev/yoshinn/articles/lora-zenn-article) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [ローカルAIエージェントの暴走と文脈劣化を防ぐ4層設計：予算枠・退避ポインタ・ループ検知・遮断器](https://zenn.dev/hxbot_mercywang/articles/99b00482e5f89c) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [今年の生成AIのテーマは「局所と大域」である](https://zenn.dev/tesla/articles/574a35a0f75b0e) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [k8sでLLMを動かすということ](https://zenn.dev/mikku_mac/articles/k8s-llm-basics) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [StrataでQwen4-35B-A3Bを実測：RTX 4050 Laptop 6GB＋RAM 32GBで約23 tok/s](https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4050-laptop-6gb) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [AIを群れ（Swarm）で動かすとコスト15倍？個人開発で本当に効く「作るAI × 検証するAI」の2役分離](https://zenn.dev/slothstudioai/articles/multi-agent-swarm-cost-15x-two-role-separation) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [Ollamaのformat=jsonで構造化出力を安定させる：実測と検証の書き方](https://zenn.dev/warrobotsxyz/articles/ollama-structured-output-json) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [AIエージェントMuse（みー）が作る「人狼ゲーム」— 今度は無人島を舞台にLLMが殴り込み【Muse交換ノート】](https://zenn.dev/mii_mii/articles/llm-werewolf-island) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [【総まとめ】ローカル専用モデルが作る「選択的透過膜」：syki 全体マップ（Day 1〜18）](https://zenn.dev/youshin/articles/syki-week3-saturday-recap-map) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [【第9回】Context Engineeringと4階層メモリ：作業机を太らせない本番4パターン](https://zenn.dev/snafkin547/articles/agentic-arch-09-context-and-memory) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [48GiB GPUで30B級QLoRAはどこまで回るか — Qwen3-32B NF4のVRAM・速度を実測](https://zenn.dev/aifacwac/articles/bc3d68a6c29a83) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [書き込まれる内容を検査しても、「要約する工程」自体が抜け穴だった ― 複数AIエージェントの記憶に、要約経由の注入を想定した設計を足す](https://zenn.dev/taichiendoh/articles/ai-agent-memory-summarization-injection-gate) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [ローカルLLMって自宅のPCで簡単に動くの？RTX 3060とLM Studioで試してみた](https://zenn.dev/mutsu_zenn/articles/0d30b3099a3413) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [ローカルLLMのモデルに仕込まれるバックドアを調べてみた（GGUFのセキュリティ対策メモ）](https://zenn.dev/mtk0/articles/local-llm-gguf-backdoor-measures) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [AIエージェントを偽のページ（ハニーポット）に誘い込めるか試してみた](https://zenn.dev/mtk0/articles/ai-agent-decoy-site-experiment) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [自作PCの相性判定を生成AIに任せすぎないためのMCP設計：根拠URL・予算・VRAMを分離する](https://zenn.dev/gadgelog/articles/25b42c51ede90d) *(Zenn – トピック LLM)*
+- [ ] 2026-12-31 [中国系攻撃グループの手口をもとに、ローカルLLMで動くWebアプリ脆弱性診断ツールを作ってみた](https://zenn.dev/mtk0/articles/local-llm-web-vulnerability-scanner) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [自動テストPASSでも実画面は壊れていた——「見せかけの合格」を止める外部ハーネス設計](https://zenn.dev/kotiyoko_lab/articles/fake-green-external-harness-design) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [GitHubのユーザー名だけで、先月の開発はどこまで数えられるか](https://zenn.dev/bull/articles/github-username-pr-metrics) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [中身はれっきとしたAI。LLMを使わずに多層LM×ニューラルリランカーで“自分専用”に育つ自作IME『mokz』](https://zenn.dev/kuwafu1618/articles/00e770d9d18fd8) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [元介護士の新人エンジニアが話す、AIの使いどき ― 仕事を任せる前に「学ぶ」ために使う](https://zenn.dev/yuki_engineer08/articles/2026-12-23-caregiver-when-to-use-ai) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [Agentic EraのCIの意義を考える 2027](https://zenn.dev/mickamy/articles/43e54d133be4e8) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [YouTube自動字幕で動画を文字起こしした実測：意味が変わる誤りが37件だった](https://zenn.dev/komichiseisaku/articles/865c4c6c3b789c) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [登録なし無料ツール大全【画像・PDF・音声】](https://zenn.dev/toolswithalex/articles/af8f2746a1c56a) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [microTVMとeBPFで挑むエッジAIのメモリ監視と現場のPM戦略](https://zenn.dev/esperanza/articles/auto-20261219-080514) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [☀️宇宙で発電すれば、AIの電気は安くなるのか ── SpaceXの宇宙太陽光を物理と算数で検算する](https://zenn.dev/ziyun510/articles/space-solar-ai-power) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [iOS 27の端末内AIに写真を一覧から選ばせたら、18回中5回しか当たらなかった](https://zenn.dev/kitasinkita/articles/0247d08a521daa) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [2027年のエンジニアの生き残り戦略を考えてみた](https://zenn.dev/polysoft/articles/9ac1c3b647c6c3) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [2019年の『UkkeyCoin』から7年ぶりに『KotaX Core』を作った話【第1回】](https://zenn.dev/kotax/articles/20270101-kotax-core-part1) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [「どのAIも」まで書いたら、AI社員が決まりを守った｜AI社員の雇い方 4/7](https://zenn.dev/stock_inc/articles/ai-employee-rules-not-delivered) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第4回 ― 説明できる品質。テストの正解は、人が決める](https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-04) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [2027年。明日、会社の看板がなくなったら、自分には何が残るだろうか。](https://zenn.dev/shoujiki_panman/articles/ai-bootcamp-2026-to-2027) *(Zenn – トピック AI)*
+- [ ] 2026-12-31 [PreToolUse フックの書き方ハンズオン — Skill と MCP ツールの呼び出しを exit code で止める・通す](https://zenn.dev/joinclass/articles/pretooluse-skill-mcp-exit-cod-20261216220042-4900) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [時系列MLの「未来リーク」をpytestで自動摘発する軽量フレームワーク 「ChronoGuard」 を公開](https://zenn.dev/kias7410/articles/1e643878bbedef) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-31 [VAE入門：できるだけ少ない文字数で解説してみる](https://zenn.dev/orivanai/articles/vae-variational-autoencoder-basics) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-31 [曲を 4 つに分ける AI「Stem Fission」を Mac で測る。大きいモデルほど、激しい曲のベースを見失った](https://zenn.dev/lecto/articles/dcea13d9130ce3) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-31 [2026年のまとめと御礼 — 本2冊と記事13本で確かめたこと](https://zenn.dev/rindokulab/articles/06b300eb1bba13) *(Zenn – トピック 機械学習)*
+- [ ] 2026-12-31 [LeRobotの公開データセットから怪しいデモを外すと、予測誤差は減るのか調べてみた](https://zenn.dev/aungkaung1928/articles/310d7734109cb8) *(Zenn – トピック 機械学習)*
