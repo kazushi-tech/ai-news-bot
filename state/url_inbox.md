@@ -190849,3 +190849,67 @@
 - [ ] 2026-12-31 [曲を 4 つに分ける AI「Stem Fission」を Mac で測る。大きいモデルほど、激しい曲のベースを見失った](https://zenn.dev/lecto/articles/dcea13d9130ce3) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-31 [2026年のまとめと御礼 — 本2冊と記事13本で確かめたこと](https://zenn.dev/rindokulab/articles/06b300eb1bba13) *(Zenn – トピック 機械学習)*
 - [ ] 2026-12-31 [LeRobotの公開データセットから怪しいデモを外すと、予測誤差は減るのか調べてみた](https://zenn.dev/aungkaung1928/articles/310d7734109cb8) *(Zenn – トピック 機械学習)*
+
+## Collected on 2027-01-01T14:00:06.790Z
+- [ ] 2027-01-01 [‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026](https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [US school group that educates children using AI prepares to open London branch](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [Secondhand electronics marketplaces boomed in 2026 as device prices soared](https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [Risks for economy and environment if datacentre rollout bungled, MP warns](https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027](https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 \| Devi Sridhar](https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-01 [AI Is Specifically Hurting Job Prospects for More Junior Staff](https://futurism.com/artificial-intelligence/ai-hurting-job-market-junior-staff-research) *(Futurism – Artificial Intelligence)*
+- [ ] 2027-01-01 [The Coming of Age for AI Coding Agents](https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents) *(Analytics India Magazine)*
+- [ ] 2027-01-01 [Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?](https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag) *(Bloomberg Technology)*
+- [ ] 2027-01-01 [Adani Eyes AI, Compute Services to Expand Beyond Data Centers](https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers) *(Bloomberg Technology)*
+- [ ] 2027-01-01 [The Odd Lots 2026 AMA Episode](https://www.bloomberg.com/news/videos/2027-01-01/the-odd-lots-2026-ama-episode-video) *(Bloomberg Technology)*
+- [ ] 2027-01-01 [China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill](https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law) *(Bloomberg Technology)*
+- [ ] 2027-01-01 [Smiggle, Chemist Warehouse Are Latest Australian Hacking Targets](https://www.bloomberg.com/news/articles/2027-01-01/smiggle-chemist-warehouse-are-latest-australian-hacking-targets) *(Bloomberg Technology)*
+- [ ] 2027-01-01 [We Visited a Galaxy Far, Far, Away: The Set of ‘Ahsoka’ Season 2](https://gizmodo.com/we-visited-a-galaxy-far-far-away-the-set-of-ahsoka-season-2-2000857296) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [Live Updates From CES 2027 in Las Vegas 🔴](https://gizmodo.com/live-updates-ces-2027-2000841018) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [4chan Bans Huge Swath of NSFW Material](https://gizmodo.com/4chan-bans-huge-swath-of-nsfw-material-2000859318) *(Gizmodo – Technology)*
+- [ ] 2027-01-01 [2027年、新言語Bloodで変わるAI駆動開発](https://zenn.dev/karamage/articles/49662933e2b0ae) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei](https://note.com/goroman/n/n6716ea83390b) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [普段使ってる開発環境 2027 年初 - tokuhirom's blog](https://blog.64p.org/entry/2027/01/01/101550) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [目次 — AI駆動型セキュア設計・開発](https://sorane.dev/books/security/toc) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [Claude Codeと組み合わせるおすすめツール6選 \| Docker](https://www.docker.com/ja-jp/blog/best-tools-claude-code/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [藤井聡太名人、先手有利の現状に私論「将来的には持ち時間を調整」：朝日新聞](https://www.asahi.com/articles/ASVDY5H4KVDYUCVL00PM.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [「神の座」脅かすAI、バチカンの逆襲　宗教が巨大テックの番人に - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUF130GY0T11C26A2000000/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [古本「数十万冊まで買いたい」東京・神田の古書組合にアメリカから届いたメールをたどると…：東京新聞デジタル](https://www.tokyo-np.co.jp/article/538439) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [（PDF）研究を視覚的に伝える 学術情報デザインの基礎 [増補改訂版] 名古屋大学高等教育研究センター 監修=齋藤芳子・茂登山清文 執筆=遠藤潤一・齋藤芳子](https://web.cshe.nagoya-u.ac.jp/publication/handbook/img/design_fundation.pdf) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [富野由悠季氏「人類は終わらない」　AIは恐るるに足らず、ガンダム生みの親の反論 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUE045BU0U6A201C2000000/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models \| Datadog](https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-01 [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜 \| DevelopersIO](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [新しい曲を無限に無料で演奏し続ける、生成AI非使用のジャズ、フュージョン、ボサノヴァのバンドを公開。そして妻がピアノの前に座ってジャズを弾き始めた（CloseBox） \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2027/01/01/6204.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [無限ジャズコンボ：二度と同じ演奏をしないチャージフリーのジャズバンド \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2027/01/01/6201.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [tldrTLS: TLS in plain English](https://tldrtls.com/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [目次 — AI駆動型セキュア設計・開発](https://sorane.dev/books/security/ja/toc) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [Plaudのサイバーセキュリティインシデントについてのお知らせ \| Plaud](https://security.plaud.ai/notice/ja) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [AWSで通知しておくべきセキュリティ設定](https://zenn.dev/hiyanger/articles/1b07db2e85f6da) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [ossperf.com — Open-Source Performance Contributions by Daniel Lockyer](https://ossperf.com/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [無料で今すぐ快適化しよう　Windows 11を使いやすくする定番アプリ特集！ (1/3)](https://ascii.jp/elem/000/004/465/4465285/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [株式会社Stackの2026年開発体制の振り返り｜sonatard](https://sizu.me/sonatard/posts/w8wxxzo2cmm3) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家（ロイター） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/31f923edea96d123f389a8af6099dc82deaf6071) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [ネットワーク機器・通信サービス各社に聞く「今年の注力テーマ」と「昨年のイチオシ」](https://internet.watch.impress.co.jp/docs/special/2164556.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [AIスロップな世界でゲームをあそぶっていうこと。 - 名馬であれば馬のうち](https://proxia.hateblo.jp/entry/2027/01/01/084545) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex](https://github.com/openai/codex/issues/71902) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [Vol.10 第73回NHK紅白歌合戦に見るカメラバランスシステムの運用[Ready Steadi Go!] - PRONEWS : 動画制作のあらゆる情報が集まるトータルガイド](https://jp.pronews.com/column/202304251200395267.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [AI vs 驕れる人類　27年にも人知超え、「暴走」抑止・共存へ分岐点 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUE042YQ0U6A201C2000000/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-01 [人類はAIの進化に、自分でブレーキをかけられるか](https://zenn.dev/laiken/articles/20270101-can-humanity-brake-ai) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [子ノード追加はアドレスだけ：企業AIを一つの制御面で運用する](https://zenn.dev/aiinfralab/articles/7580bd822094dd) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [AI を自分で動かすとは？ふだんのチャット AI との違いと、うれしいこと](https://zenn.dev/genhiroko/articles/ai-selfhost-for-beginners) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [LoRAを入れる層は、モデルの重要な層と同じとは限らない](https://zenn.dev/ai_practitioner/articles/5064c96acef682) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [Transformerの「思考操作」はAttentionのないMambaへゼロショット移植できるのか？](https://zenn.dev/hakaba_channel/articles/2965c877a8e7d2) *(Zenn – トピック LLM)*
+- [ ] 2027-01-01 [オレオレソフトウェアファクトリーを作ってみたら、次のボトルネックが見えてきた話](https://zenn.dev/yoshiooon/articles/f074ed361ed687) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [Geminiで仕様を固め、Antigravityで作った端末側暗号化金庫「Private Safety Locker」の設計](https://zenn.dev/dontokitapp/articles/psl-architecture-anatomy-antigravity) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [2026年ふりかえりと2027年](https://zenn.dev/sixth13/articles/15eb935fc28cbc) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [AIと株の買い時を教えてくれるシステムを作ったのに、買い時が分からない話](https://zenn.dev/marukusu/articles/why-no-recommendations-2026) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [re:Invent2026 のスタンプラリーでもらった「Bee」を1ヶ月使ってみた（技適の届出もしたよ）](https://zenn.dev/maijun/articles/84ee374e2de3d2) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [Claudeの定期実行とMCPで自分のAIに毎日SNSへ投稿させる](https://zenn.dev/apsy/articles/8231c7728127f8) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [2026年 日本のアーリーステージスタートアップ領域動向オープンデータ（全22回・113社、AI活用69.9% / SaaS 53.1%）](https://zenn.dev/vpo_official/articles/30df7a96162cd6) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [クラスタ構築なしでPythonをリモートGPU実行するZakuro（6秒フェイルオーバーデモ付き）](https://zenn.dev/zakuroai/articles/224910f7783dfb) *(Zenn – トピック 機械学習)*
+- [ ] 2027-01-01 [転んだ映像を見て、次は立つ ― 画像フィードバックで学ぶ二重倒立振子と Lean による形式証明](https://zenn.dev/koukoui/articles/lean-double-pendulum-camera) *(Zenn – トピック 機械学習)*
+- [ ] 2027-01-01 [誰でも機械学習モデルを最適化できる「Kiri」CLIとランタイムを公開します](https://zenn.dev/yieldspace/articles/b8edf85f257309) *(Zenn – トピック 機械学習)*
+- [ ] 2027-01-01 [LLM の Attention で使う Q・K・V はどうやって作るのか（Query・Key・Value）](https://zenn.dev/dt6m6t9/articles/llm-attention-qkv) *(Zenn – トピック 機械学習)*
+- [ ] 2027-01-01 [LLM の Attention は Q・K・V で何を計算しているのか（Query・Key・Value）](https://zenn.dev/dt6m6t9/articles/llm-attention-qkv-calculation) *(Zenn – トピック 機械学習)*
+- [ ] 2027-01-01 [ロボットの模倣学習で1ステップ予測と20ステップ予測を比較してみた。16回ずつ学習して見えた成功率のばらつき](https://zenn.dev/aungkaung1928/articles/d59f72c1ce2d58) *(Zenn – トピック 機械学習)*
