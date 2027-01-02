@@ -190978,3 +190978,80 @@
 - [ ] 2027-01-01 [鳥やカエルの鳴き声を聞き分ける Kaggle コンペ「BirdCLEF+ 2026」の解法：CPU だけで動かす](https://zenn.dev/t5kit/articles/birdclef-2026-perch-cpu) *(Zenn – トピック 機械学習)*
 - [ ] 2027-01-01 [法律用語向けに Qwen3-ASR を追加学習した 2 か月の全記録：合成音声 6 万本、聞き取りの崩れ、重みの混ぜ合わせ、TTS の誤読](https://zenn.dev/toridelaw/articles/qwen3-asr-legal-finetune-record) *(Zenn – トピック 機械学習)*
 - [ ] 2027-01-01 [【MiniCPM-o 5.5】見ながら、話しながら、考えてツールも使う AI のアーキテクチャと技術検証](https://zenn.dev/shure/articles/minicpm-o-55-video-explained) *(Zenn – トピック 機械学習)*
+
+## Collected on 2027-01-02T12:41:31.128Z
+- [ ] 2027-01-02 [AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions](https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-02 [The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how \| David Lammy](https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-02 [Black Box: The Chatbots \| What I Saw at the Double Six Ranch \| Ep 6 – podcast](https://www.theguardian.com/news/audio/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-ep-6-podcast) *(The Guardian – Artificial Intelligence)*
+- [ ] 2027-01-02 [Bengaluru Residents Want Potholes Fixed. Their AI Agents are Calling BBMP](https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp) *(Analytics India Magazine)*
+- [ ] 2027-01-02 [China Tightens Oversight of Mini-App Commerce Platforms](https://www.bloomberg.com/news/articles/2027-01-02/china-tightens-oversight-of-mini-app-commerce-platforms) *(Bloomberg Technology)*
+- [ ] 2027-01-02 [China’s Draft AI Law Would Let Beijing Order Dangerous Models Destroyed](https://gizmodo.com/chinas-draft-ai-law-would-let-beijing-order-dangerous-models-destroyed-2000859421) *(Gizmodo – Technology)*
+- [ ] 2027-01-02 [Snap's $350 million settlement includes increased protections from online predators](https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/) *(Engadget)*
+- [ ] 2027-01-01 [膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは](https://www.itmedia.co.jp/business/articles/2701/02/news002.html) *(ITmedia AI＋)*
+- [ ] 2027-01-02 [GitHub - dffydev/dffy: A fast terminal diff viewer and code review tool for git, with the coding agent you already use](https://github.com/dffydev/dffy) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [知性がオワコン化した2026年](https://tamuramble.theletter.jp/posts/6a6da03a-9d86-4fb7-852d-1736c5b1e59b) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [プログラミングも野球も未経験、それでもAIで戦略を立案　「東大野球部」学生アナリスト組織運営の工夫](https://www.itmedia.co.jp/news/article/2701/02/2000004289/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [たった一週間でAIだらけ50体の会社ができるまで｜shi3z](https://note.com/shi3zblog/n/n62d2d5989d0c) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信](https://japan.cnet.com/article/35257203/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [2027年のAI活用は、細かい指示ではなく、依頼の抽象化で認知コストを減らすことにある｜遠藤巧巳 - JapanMarketing合同会社 AIネイティブな会社の作り方](https://note.com/japanmarketing/n/n4a3963338e44) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [コードベースが唯一の正なら関数型ドメインモデリングを採用したい](https://zenn.dev/polyco/articles/cd1c9f6991aa7d) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [常時録音のAIレコーダーは高いので、DIYした](https://attynoda.com/posts/ai/%E5%B8%B8%E6%99%82%E9%8C%B2%E9%9F%B3%E3%81%AEai%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AF%E9%AB%98%E3%81%84%E3%81%AE%E3%81%A7diy%E3%81%97%E3%81%9F/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [DOS・Windows 95/98エミュレーター「Rust-DOS」公開｜Android・Linux携帯ゲーム機にも対応](https://tonchikiroku.com/rust-dos/) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [AIボイスレコーダーPlaudに不正アクセス、音声・文字起こし・要約が第三者に漏洩 \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2027/01/01/6205.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [韓国26年輸出額で日本超え　1兆1931億ドルで世界4位へ \| 毎日新聞](https://mainichi.jp/articles/20270101/k00/00m/030/123000c) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境](https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される](https://internet.watch.impress.co.jp/docs/news/2168816.html) *(はてなブックマーク – AI 人気エントリ)*
+- [ ] 2027-01-02 [自分の個人データをウェブで検索して削除する方法](https://japan.zdnet.com/article/35257100/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [うわっ…私のVitest、遅すぎ…？高速化のためにチェックすべき8個のこと \| maguro​.dev](https://maguro.dev/blog/speed-up-vitest-config/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [米政府、耐量子暗号(PQC)への移行加速を要請　優先すべき暗号を明示](https://www.watch.impress.co.jp/docs/news/2168840.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [【謎】 シェイクスピアの作品、なぜかAmazonのベストセラーに入り始める : ゴールデンタイムズ](https://goldennews.blog.jp/archives/52312043.html) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた \| DevelopersIO](https://dev.classmethod.jp/articles/fastapi-official-mcp-server/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [2027年からエンジニアは不要に対し、一番の当事者（底辺エンジニア）が思うこと｜Maruku](https://note.com/maruku__init__/n/na81e509748ed) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [Cloudflare Email RoutingとWorkers AIを使って問合せを自動triageしてissueに起票する - プププなテクブ](https://blog.inorinrinrin.com/entry/5abbf9d4-2717-a784-6c6e-2613f5ce6e10) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [2027年 kubellの技術戦略：ソフトウェアではなくSoftware Factoryを作る - kubell Creator's Note](https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [あなたの子どもはオープンソースAIのハッカーですか？](https://gigazine.net/news/20270102-opensource-ai-hacker/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [無料でAmazon S3互換の分散ファイルシステムを構築できる「SeaweedFS」、Dockerでセルフホスト可能](https://gigazine.net/news/20270102-seaweedfs/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [GitHub - dividebysandwich/rust-dos: A fast DOS and Windows 9x Emulator with VR support, comprehensive sound (SB16, GUS, MT32 etc), graphics (Hercules/CGA/EGA/VGA/SVGA/S3/Voodoo etc.) and networking support, written in Rust.](https://github.com/dividebysandwich/rust-dos) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説 - Qiita](https://qiita.com/satokan3/items/ad51db0e73351d2ef92d) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [AIと速く作れる時代に、要求と設計をどう確かめるか ーイベントストーミングとSDDの実践ー](https://speakerdeck.com/syobochim/20261125-modeling-forum-eventstorming-and-kiro) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [ChatGPTの「Codex」、学習利用を無効にしても端末内のコードを送信　研究者が報告](https://japan.cnet.com/article/35257206/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [iOS 27搭載iPhoneを狙う攻撃キット「d0wnp0ur」発見　サイト訪問者で実験](https://japan.cnet.com/article/35257202/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [アマゾンナウの集荷拠点一覧｜東京11ステーションの地図と駐輪場](https://amafure-shokai.com/station/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大 \| Forbes JAPAN 公式サイト（フォーブス ジャパン）](https://forbesjapan.com/articles/detail/110281) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能](https://gigazine.net/news/20270101-9router/) *(はてなブックマーク – IT 人気エントリ)*
+- [ ] 2027-01-02 [RAGの精度が低い原因は、検索か回答か ― 3つの測り方で切り分ける【RAG開発 5/10】](https://zenn.dev/skenzo/articles/rag-factory-05-baseline) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [【診断スキル解剖 #2】AI ペンテストツール Strix の診断エンジンを読む（その3）何を検出し、何を報告するか](https://zenn.dev/zuck3r/articles/3e7ee7a49665f3) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [個人開発のAI課金を最適化：定額サブスク（Pro/Max）とAPI従量課金の損益分岐を計算する方法](https://zenn.dev/tech_frontier/articles/ai-api-vs-subscription-breakeven-2027) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [ローカルLLMは本当にコスパがいいのか？（2027/1/1時点）](https://zenn.dev/ms5/articles/6455e1f9fec919) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [MCPサーバー42種をカタログ化して分かったコンテキスト消費の実態と削減策](https://zenn.dev/marketbrief247/articles/dcfd7305e72dd4) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [RTX 5090 1枚でGPT-2の学習をどこまで高速化できるか？](https://zenn.dev/50s_zerotohero/articles/cd9ae0d3be0eb1) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [【TAD解説第15回】AIは何を忘れ、何を残すべきか ― LLMへの応用提案](https://zenn.dev/yasuo_matsui/articles/9b61bcee953a24) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [Anthropicが著作権者に多額の和解金を支払ってまで書籍を学習したのは無駄だったのか？](https://zenn.dev/pdfractal/articles/f38c350e7d8a3f) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [AIエージェントを常時稼働させるインフラを比較するサイトを作った](https://zenn.dev/musemusou/articles/da0d3d4a53a4be) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [RX 7900 XTX 1枚でDeepSeek V4.1 Flashを実測：IQ1_SとIQ2_XXS、128K・256Kではどちらが速い？](https://zenn.dev/mimimi_flapjack/articles/bbdb1fa5c071df) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [SSH越しにLM Studioのモデルを切り替えるTUI「lmsdeck」を作った](https://zenn.dev/ecoop/articles/8fe2b64f9ef106) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [単一スコアを捨てる LLM評価と監査の設計](https://zenn.dev/sinonomelab202/books/llm-3tier-bench-audit) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [OWASP LLM Top 10 2026 で何が変わったか ― 番号の入れ替わりと Hidden Context Exposure](https://zenn.dev/reccedied/articles/owasp-llm-top10-2026-renumbering) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [Claude 5.6・Grok 4.7・PixVerse V7（10% OFF）と Kimi K3.2 Flash 対応](https://zenn.dev/routerbase/articles/9c5aa3e6042f30) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [【LLM自作①】LLMを0から作る](https://zenn.dev/hukusuke/articles/a58b65c60113e7) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [AIの将来予測は、ハードウェアと電力の制約をどこまで織り込むべきか](https://zenn.dev/roytaylor/articles/363dfc6601fcc2) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [Learning Watch 2027-01-02: 検索で答えるAIは学習を支えるか](https://zenn.dev/laiken/articles/20270102-learning-watch) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [終了コード0・件数一致なのに有効チャンクの45%が文字化けしていた — MCPの文字コード対策と入力整合性ガード（v0.11.0）](https://zenn.dev/fumofumo3/articles/a65950f329f895) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [NVIDIA AutoFA と Claude Code で SQL の失敗を分けた。どちらも原因を取り違えるので正解と照らす](https://zenn.dev/maruhana/articles/autofa-sql-failure-analysis) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [AI占い師8人の口調を書き分ける：正本をアプリの紹介文に戻した話](https://zenn.dev/atelierflowlab/articles/ariadne-c200) *(Zenn – トピック LLM)*
+- [ ] 2027-01-02 [取引先のインボイスT番号を国税庁公式API×n8nで自動点検する安全設計](https://zenn.dev/safe_ai_lab/articles/n8n-invoice-tnumber-nta-api-guard) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [MAGI-2.5 と MAGI-2 のハイブリッド動画基盤設計：15秒分岐とWebhook退避](https://zenn.dev/ai_mv_generator/articles/magi-2-5-hybrid-video-pipeline) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [市販100万円超の計測器を19,800円で自作した話 — KiCad未経験の機械系がAntigravityと挑んだ4層基板開発](https://zenn.dev/takuandy/articles/e3d7d5ee4c841a) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [日用品の最安チェッカーをClaudeに頼んだら、想像と違うものができた話](https://zenn.dev/hitomi_mep/articles/daily-goods-price-checker) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [【図解】「AIレビューはサブスクに相乗りさせます」←これ何？AIレビュー代の話](https://zenn.dev/hrn_dev_work/articles/ai-review-subscription-cost-meeting) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [指示書も PR の確認も Claude に任せる。Claude Code を 4 つ並べて開発するコツ](https://zenn.dev/cyborg/articles/parallel-ai-agents) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [僕の原点は、ドラマ『恋におちたら』の鈴木島男だった](https://zenn.dev/pleia_des13/articles/shimao-origin) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [後から紐付けたAIの利用記録を、次の予測には使わない](https://zenn.dev/yusuke_shiki/articles/retroactive-bind-estimation) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [Echo Show 5をMuseの相棒に改造して、呼びかけ・天気・音楽再生まで声で出来るようにした記録](https://zenn.dev/y24be/articles/echo-show-muse-customize) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [オフライン AI 音声入力を Mac と Windows で：オープンソースのローカル音声入力 清語](https://zenn.dev/deveric_ai/articles/61cd9ce70a6220) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [三つの「Swarm」は何が違うのか｜エージェントの実行基盤と協働の記録層](https://zenn.dev/volcane/articles/44fd0fd5059c55) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [AIツールを標的としたサプライチェーン攻撃：TeamPCPの脅威と対策](https://zenn.dev/kmtech/articles/article-2026-04-11-162725) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [【#2 後編】計算と事実を混ぜない「確かさの印」と、メモの山にしない課題一覧：迷わない個人開発の回し方](https://zenn.dev/studio_ninka/articles/0743206722822a) *(Zenn – トピック AI)*
+- [ ] 2027-01-02 [AIが数学を証明するたびに知識が蓄積される仕組み「Aquifer」を作った ― Lean 4でErdos問題を形式化してわかったこと](https://zenn.dev/nyapicom/articles/e976ffc3ea1a5f) *(Zenn – トピック AI)*
+- [ ] 2027-01-01 [行と列の集計だけで8割当たる？ Pythonで評価問題の抜け道を再現する](https://zenn.dev/shinyahayakawa/articles/799e38e0849ed2) *(Zenn – トピック 機械学習)*
